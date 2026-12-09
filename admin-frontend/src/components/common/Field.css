@@ -1,0 +1,40 @@
+/*
+ * FILE: Field.css
+ * PATH: admin-frontend/src/components/common/Field.css
+ * PROJECT: ProJenius Kids
+ * PURPOSE: Styles and responsive presentation for the related UI module.
+ * RELATED MODULE: common
+ * NOTES: Stylesheet; preserve selectors and cascade dependencies when editing.
+ */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+  color: #344256;
+  font-size: 12px;
+  font-weight: 650;
+}
+.field input,
+.field textarea,
+.field select {
+  width: 100%;
+  min-height: 42px;
+  border: 1px solid #dce4ed;
+  border-radius: 9px;
+  padding: 10px 12px;
+  background: #fff;
+  color: #172337;
+  font-size: 13px;
+  font-weight: 400;
+}
+.field textarea {
+  resize: vertical;
+}
+.field input:focus,
+.field textarea:focus,
+.field select:focus {
+  outline: none;
+  border-color: #08bba9;
+  box-shadow: 0 0 0 3px #08bba91f;
+}

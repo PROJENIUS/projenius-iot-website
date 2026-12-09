@@ -1,0 +1,18 @@
+
+# Dependencies
+**/node_modules/
+
+# Build outputs
+**/dist/
+
+# Environment secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Private credentials
+Credentials.md
+
+# Logs
+**/*.log
+npm-debug.log*

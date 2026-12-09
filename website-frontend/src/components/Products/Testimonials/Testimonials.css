@@ -1,0 +1,153 @@
+/*
+ * FILE: Testimonials.css
+ * PATH: website-frontend/src/components/Products/Testimonials/Testimonials.css
+ * PROJECT: ProJenius
+ * PURPOSE: Interactive testimonial carousel in the 3-color brand palette.
+ */
+
+.products-testimonials {
+  padding: 68px 0;
+  background: var(--color-base);
+}
+
+.pt-carousel-shell {
+  max-width: 860px;
+  margin: 0 auto;
+  overflow: hidden;
+  padding-bottom: 16px;
+}
+
+.pt-carousel-track {
+  display: flex;
+  will-change: transform;
+  transition: transform 0.35s var(--ease-out);
+}
+
+.pt-slide {
+  flex: 0 0 100%;
+  padding: 6px;
+}
+
+.pt-card {
+  padding: clamp(24px, 4vw, 40px);
+  border-radius: var(--radius-xl);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  box-shadow: none;
+  transition: border-color 0.35s var(--ease-out);
+}
+
+.pt-slide.is-active .pt-card {
+  border-color: var(--color-blue-border);
+}
+
+.pt-quote-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-md);
+  background: var(--color-blue-tint);
+  color: var(--color-blue);
+  margin-bottom: 18px;
+}
+
+.pt-card blockquote {
+  margin: 0 0 22px;
+  color: var(--color-navy);
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  font-weight: 500;
+  line-height: 1.65;
+}
+
+.pt-author {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.pt-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--color-navy);
+  color: var(--color-surface);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+
+.pt-author strong {
+  display: block;
+  color: var(--color-navy);
+  font-size: 15px;
+}
+
+.pt-author span {
+  display: block;
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+.pt-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 22px;
+  min-height: 44px;
+}
+
+.pt-nav-btn {
+  width: 40px;
+  height: 40px;
+  margin: 0;
+  border-radius: 50%;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-navy);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  opacity: 1 !important;
+  visibility: visible !important;
+  transition: background var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.pt-nav-btn:hover {
+  background: var(--color-blue);
+  border-color: var(--color-blue);
+  color: var(--color-surface);
+}
+
+.pt-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 40px;
+}
+
+.pt-dot {
+  display: block;
+  flex-shrink: 0;
+  width: 10px;
+  min-width: 10px;
+  height: 10px;
+  min-height: 10px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: #1671c8 !important;
+  cursor: pointer;
+  opacity: 1 !important;
+  visibility: visible !important;
+  transition: width 0.25s var(--ease-out), background 0.25s var(--ease-out);
+}
+
+.pt-dot.is-active {
+  width: 28px;
+  background: #1671c8 !important;
+}

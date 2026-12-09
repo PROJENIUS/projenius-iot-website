@@ -1,0 +1,157 @@
+/*
+ * FILE: ContrastTheme.css
+ * PATH: website-frontend/src/styles/ContrastTheme.css
+ * PURPOSE: Multi-color contrast system (Blue + Amber Yellow + Deep Navy)
+ *          applied to dual-button containers and important UI elements
+ *          while keeping all page backgrounds clean light white (#FAF8F5).
+ */
+
+/* ==========================================================================
+   1. DUAL-BUTTON CONTAINER CONTRAST (One Blue, One Yellow)
+   ========================================================================== */
+
+/* Primary button in dual-button groups: Electric Blue */
+.home-page .hero-actions .primary-btn,
+.home-page .popular-card .popular-actions > a:first-child,
+.home-page .courses-section .course-card-actions > a:first-child,
+.courses-page .course-card-actions > a:first-child,
+.course-detail-page .course-card-actions > a:first-child,
+.courses-page .course-hero-primary,
+.courses-page .course-discover__button-primary,
+.course-detail-page .course-detail-cta-button,
+.about-page .about-hero .about-hero-primary,
+.app .cta-section .cta-primary,
+.app .cta-section a:first-of-type {
+  border-color: #1671c8 !important;
+  background: linear-gradient(135deg, #1671c8 0%, #0e5aa7 100%) !important;
+  color: #FAF8F5 !important;
+  box-shadow: 0 8px 22px rgba(22, 113, 200, 0.26) !important;
+}
+
+.home-page .hero-actions .primary-btn:hover,
+.home-page .popular-card .popular-actions > a:first-child:hover,
+.home-page .courses-section .course-card-actions > a:first-child:hover,
+.courses-page .course-card-actions > a:first-child:hover,
+.course-detail-page .course-card-actions > a:first-child:hover,
+.courses-page .course-hero-primary:hover,
+.courses-page .course-discover__button-primary:hover,
+.course-detail-page .course-detail-cta-button:hover,
+.about-page .about-hero .about-hero-primary:hover,
+.app .cta-section .cta-primary:hover,
+.app .cta-section a:first-of-type:hover {
+  border-color: #0F2A3D !important;
+  background: linear-gradient(135deg, #0F2A3D 0%, #173d57 100%) !important;
+  color: #FAF8F5 !important;
+  box-shadow: 0 12px 26px rgba(15, 42, 61, 0.28) !important;
+}
+
+/* Secondary / paired button in dual-button groups: Vibrant Amber Yellow */
+.home-page .hero-actions .secondary-btn,
+.home-page .popular-card .popular-actions > button,
+.home-page .popular-actions a:last-child,
+.home-page .courses-section .course-card-enroll,
+.courses-page .course-card-enroll,
+.course-detail-page .course-card-enroll,
+.courses-page .course-hero-secondary,
+.courses-page .course-discover__button-secondary,
+.about-page .about-hero .about-hero-secondary,
+.app .cta-section .cta-secondary,
+.app .cta-section a:nth-of-type(2),
+.app .footer-whatsapp {
+  border-color: #F5B700 !important;
+  background: linear-gradient(135deg, #FFD447 0%, #F5B700 100%) !important;
+  color: #0F2A3D !important;
+  box-shadow: 0 8px 22px rgba(245, 183, 0, 0.28) !important;
+}
+
+.home-page .hero-actions .secondary-btn:hover,
+.home-page .popular-card .popular-actions > button:hover,
+.home-page .popular-actions a:last-child:hover,
+.home-page .courses-section .course-card-enroll:hover,
+.courses-page .course-card-enroll:hover,
+.course-detail-page .course-card-enroll:hover,
+.courses-page .course-hero-secondary:hover,
+.courses-page .course-discover__button-secondary:hover,
+.about-page .about-hero .about-hero-secondary:hover,
+.app .cta-section .cta-secondary:hover,
+.app .cta-section a:nth-of-type(2):hover,
+.app .footer-whatsapp:hover {
+  border-color: #1671c8 !important;
+  background: linear-gradient(135deg, #1671c8 0%, #0e5aa7 100%) !important;
+  color: #FAF8F5 !important;
+  box-shadow: 0 12px 26px rgba(22, 113, 200, 0.30) !important;
+}
+
+/* ==========================================================================
+   2. MULTI-COLOR CARD & BADGE ACCENTS (Blue and Yellow)
+   ========================================================================== */
+
+.app :is(
+  .course-card, .product-card, .popular-card, .pricing-card, .trust-home-card,
+  .blog-card, .testimonial-card, .project-card, .feature-card, .info-card, .card,
+  .pt-card, .pj-help-card, .faq-question, .ce-location-card,
+  .faq-item, .accordion-item, .capability-card, .what-learn-card,
+  .about-experience-card, .mentor-support-card, .pathway-card,
+  .course-outcome-card, .why-learn-card, .wyb-card, .is-bento-card,
+  .klp-pinned-card, .ps-ring-card, .wg-center-card
+):nth-child(3n+1) {
+  border-top: 3px solid #1671c8 !important;
+}
+
+.app :is(
+  .course-card, .product-card, .popular-card, .pricing-card, .trust-home-card,
+  .blog-card, .testimonial-card, .project-card, .feature-card, .info-card, .card,
+  .pt-card, .pj-help-card, .faq-question, .ce-location-card,
+  .faq-item, .accordion-item, .capability-card, .what-learn-card,
+  .about-experience-card, .mentor-support-card, .pathway-card,
+  .course-outcome-card, .why-learn-card, .wyb-card, .is-bento-card,
+  .klp-pinned-card, .ps-ring-card, .wg-center-card
+):nth-child(3n+2) {
+  border-top: 3px solid #FFD447 !important;
+}
+
+.app :is(
+  .course-card, .product-card, .popular-card, .pricing-card, .trust-home-card,
+  .blog-card, .testimonial-card, .project-card, .feature-card, .info-card, .card,
+  .pt-card, .pj-help-card, .faq-question, .ce-location-card,
+  .faq-item, .accordion-item, .capability-card, .what-learn-card,
+  .about-experience-card, .mentor-support-card, .pathway-card,
+  .course-outcome-card, .why-learn-card, .wyb-card, .is-bento-card,
+  .klp-pinned-card, .ps-ring-card, .wg-center-card
+):nth-child(3n) {
+  border-top: 3px solid #1671c8 !important;
+}
+
+/* Focus-visible accessibility */
+.home-page .hero-actions .secondary-btn:focus-visible,
+.home-page .popular-card .popular-actions > button:focus-visible,
+.home-page .popular-actions a:last-child:focus-visible,
+.home-page .courses-section .course-card-enroll:focus-visible,
+.courses-page .course-hero-primary:focus-visible,
+.courses-page .course-discover__button-secondary:focus-visible,
+.courses-page .course-card-enroll:focus-visible,
+.course-detail-page .course-detail-cta-button:focus-visible,
+.course-detail-page .course-card-enroll:focus-visible,
+.about-page .about-hero .about-hero-secondary:focus-visible,
+.app .cta-section a:focus-visible,
+.app .footer-whatsapp:focus-visible {
+  outline: 3px solid #0F2A3D;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-page .hero-actions .secondary-btn,
+  .home-page .popular-card .popular-actions > button,
+  .home-page .popular-actions a:last-child,
+  .home-page .courses-section .course-card-enroll,
+  .courses-page .course-hero-primary,
+  .courses-page .course-discover__button-secondary,
+  .courses-page .course-card-enroll,
+  .course-detail-page .course-detail-cta-button,
+  .course-detail-page .course-card-enroll,
+  .about-page .about-hero .about-hero-secondary,
+  .app .cta-section a,
+  .app .footer-whatsapp {
+    transition: none;
+  }
+}

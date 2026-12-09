@@ -1,0 +1,235 @@
+/*
+ * FILE: Pricing.css
+ * PATH: website-frontend/src/pages/Pricing/Pricing.css
+ * PROJECT: ProJenius
+ * PURPOSE: Feature Comparison table and Horizontal Animated Enrollment Timeline in the 3-color brand palette.
+ */
+
+.pricing-page {
+  background: var(--color-base);
+}
+
+/* Feature Comparison */
+.pc-section {
+  padding: 58px 0;
+  background: var(--color-surface);
+}
+
+.pc-table-wrap {
+  overflow-x: auto;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  background: var(--color-surface);
+}
+
+.pc-table {
+  width: 100%;
+  min-width: 680px;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.pc-table thead th {
+  padding: 16px 14px;
+  background: var(--color-base);
+  color: var(--color-navy);
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 700;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.pc-table tbody td {
+  padding: 14px;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 13.5px;
+  color: var(--color-navy-700);
+}
+
+.pc-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.pc-table tbody tr:hover td {
+  background: rgba(22, 113, 200, 0.03);
+}
+
+.pc-sticky-col {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  text-align: left;
+  background: var(--color-surface);
+}
+
+.pc-table thead .pc-sticky-col {
+  background: var(--color-base);
+}
+
+.pc-feature-name {
+  font-weight: 600;
+  color: var(--color-navy);
+}
+
+.pc-featured-col {
+  background: rgba(22, 113, 200, 0.06);
+}
+
+.pc-table thead .pc-featured-col {
+  background: var(--color-blue-tint-strong);
+  color: var(--color-blue-dark);
+}
+
+.pc-check {
+  display: inline-grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--color-blue-tint);
+  color: var(--color-blue);
+}
+
+.pc-minus {
+  display: inline-grid;
+  place-items: center;
+  color: var(--color-navy-300);
+}
+
+.pc-text-val {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--color-base);
+  border: 1px solid var(--color-border);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+/* Horizontal Animated Timeline */
+.pe-section {
+  padding: 64px 0;
+  background: var(--color-base);
+}
+
+.pe-timeline-wrap {
+  position: relative;
+  margin-top: 32px;
+}
+
+.pe-line-track {
+  position: relative;
+  height: 4px;
+  border-radius: var(--radius-pill);
+  background: var(--color-border);
+  margin: 0 36px 26px;
+  overflow: hidden;
+}
+
+.pe-line-fill {
+  display: block;
+  height: 100%;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(90deg, var(--color-navy) 0%, var(--color-blue) 100%);
+  transition: width 0.35s var(--ease-out);
+}
+
+.pe-stages {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.pe-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 18px 12px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-lg);
+  background: transparent;
+  cursor: pointer;
+  font-family: var(--font-body);
+  opacity: 1 !important;
+  visibility: visible !important;
+  transition: transform 0.25s var(--ease-out), background 0.25s var(--ease-out), border-color 0.25s var(--ease-out);
+}
+
+.pe-stage:hover,
+.pe-stage.is-active {
+  transform: translateY(-4px);
+  background: var(--color-surface);
+  border-color: var(--color-blue-border);
+  box-shadow: var(--shadow-sm);
+}
+
+.pe-node {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--color-surface);
+  border: 2px solid var(--color-blue-border);
+  color: var(--color-blue);
+  display: grid;
+  place-items: center;
+  margin-bottom: 10px;
+  transition: background var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.pe-stage.is-active .pe-node {
+  background: var(--color-blue);
+  border-color: var(--color-blue);
+  color: var(--color-surface);
+}
+
+.pe-step-num {
+  font-family: var(--font-heading);
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--color-blue);
+  margin-bottom: 4px;
+}
+
+.pe-stage h3 {
+  margin: 0 0 6px;
+  color: var(--color-navy);
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.pe-stage p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 12.2px;
+  line-height: 1.45;
+}
+
+@media (max-width: 1040px) {
+  .pe-stages {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .pe-line-track {
+    display: none;
+  }
+
+  .pe-stages {
+    grid-template-columns: 1fr;
+    padding-left: 20px;
+    border-left: 2px solid var(--color-blue-border);
+    gap: 16px;
+  }
+
+  .pe-stage {
+    align-items: flex-start;
+    text-align: left;
+    background: var(--color-surface);
+    border-color: var(--color-border);
+  }
+}

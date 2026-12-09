@@ -1,0 +1,77 @@
+/*
+ * FILE: Home.css
+ * PATH: website-frontend/src/pages/Home/Home.css
+ * PROJECT: ProJenius Kids
+ * PURPOSE: Home page composition.
+ * RELATED MODULE: Home
+ * NOTES: Stylesheet; preserve selectors and cascade dependencies when editing.
+ */
+
+ .home-page {
+  width: 100%;
+  overflow-x: clip;
+  overflow-y: visible;
+  background: #FAF8F5;
+}
+
+.home-kit-course-link {
+  display: flex;
+  width: min(1120px, calc(100% - 40px));
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: -20px auto 42px;
+  padding: 18px 22px;
+  border: 1px solid #FAF8F5;
+  border-radius: 15px;
+  background: #FAF8F5;
+  color: #1671c8;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.home-kit-course-link a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #1671c8;
+  font-weight: 850;
+  text-decoration: none;
+}
+
+@media (max-width: 520px) {
+  .home-kit-course-link {
+    align-items: flex-start;
+    flex-direction: column;
+    width: calc(100% - 32px);
+  }
+}
+
+.home-reveal {
+  opacity: 0;
+  transform: translateY(34px);
+  transition:
+    opacity 700ms cubic-bezier(.22,1,.36,1),
+    transform 700ms cubic-bezier(.22,1,.36,1);
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+.home-reveal-left { transform: translateX(-34px); }
+.home-reveal-right { transform: translateX(34px); }
+.home-reveal-zoom { transform: scale(.92); }
+.home-reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0,0,0) scale(1);
+}
+
+.home-page button,
+.home-page a { -webkit-tap-highlight-color: transparent; }
+
+@media (prefers-reduced-motion: reduce) {
+  .home-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

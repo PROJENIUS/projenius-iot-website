@@ -1,0 +1,177 @@
+/*
+ * FILE: WhatYouCanBuild.css
+ * PATH: website-frontend/src/components/Products/WhatYouCanBuild/WhatYouCanBuild.css
+ * PROJECT: ProJenius
+ * PURPOSE: Reuses About page Skill card architecture with subtle 3D depth in the 3-color brand palette.
+ */
+
+.what-you-can-build {
+  padding: 58px 0 68px;
+  overflow: hidden;
+  background: linear-gradient(180deg, rgba(250, 248, 245, 0.6) 0%, var(--color-surface) 100%);
+}
+
+.wyb-marquee-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  perspective: 1100px;
+}
+
+.wyb-marquee-row {
+  width: 100%;
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent, #0F2A3D 6%, #0F2A3D 94%, transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #0F2A3D 6%, #0F2A3D 94%, transparent);
+}
+
+.wyb-marquee-track {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+  padding: 8px 0;
+}
+
+.wyb-track-left {
+  animation: wybScrollLeft 38s linear infinite;
+}
+
+.wyb-track-right {
+  animation: wybScrollRight 40s linear infinite;
+}
+
+.wyb-marquee-row:hover .wyb-marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes wybScrollLeft {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes wybScrollRight {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.wyb-card {
+  width: 340px;
+  flex: 0 0 auto;
+  border-radius: var(--radius-xl);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition:
+    transform 0.3s var(--ease-out),
+    box-shadow 0.3s var(--ease-out),
+    border-color 0.3s var(--ease-out);
+}
+
+.wyb-card:hover {
+  transform: translateY(-6px) rotateX(2deg);
+  border-color: var(--color-blue-border);
+  box-shadow: var(--shadow-lg);
+}
+
+.wyb-image-wrap {
+  height: 170px;
+  overflow: hidden;
+  background: var(--color-base);
+}
+
+.wyb-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s var(--ease-out);
+}
+
+.wyb-card:hover .wyb-image {
+  transform: scale(1.06);
+}
+
+.wyb-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 18px;
+}
+
+.wyb-badge {
+  width: 44px;
+  height: 44px;
+  flex: 0 0 auto;
+  border-radius: var(--radius-md);
+  background: var(--color-blue-tint);
+  color: var(--color-blue);
+  display: grid;
+  place-items: center;
+}
+
+.wyb-copy {
+  min-width: 0;
+  flex: 1;
+}
+
+.wyb-copy h3 {
+  margin: 0 0 3px;
+  color: var(--color-navy);
+  font-family: var(--font-heading);
+  font-size: 15.5px;
+  font-weight: 700;
+}
+
+.wyb-copy p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 12.8px;
+  line-height: 1.45;
+}
+
+.wyb-arrow {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: var(--color-base);
+  border: 1px solid var(--color-border);
+  color: var(--color-navy);
+  display: grid;
+  place-items: center;
+  transition: background var(--transition-fast), color var(--transition-fast), transform var(--transition-fast);
+}
+
+.wyb-card:hover .wyb-arrow {
+  background: var(--color-blue);
+  border-color: var(--color-blue);
+  color: var(--color-surface);
+  transform: translateX(2px);
+}
+
+@media (max-width: 640px) {
+  .wyb-card {
+    width: 280px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wyb-track-left,
+  .wyb-track-right {
+    animation: none !important;
+  }
+
+  .wyb-marquee-row {
+    overflow-x: auto;
+    mask-image: none;
+    -webkit-mask-image: none;
+  }
+}

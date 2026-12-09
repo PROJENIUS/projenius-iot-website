@@ -1,0 +1,125 @@
+.program-capabilities {
+  width: min(1240px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: clamp(54px, 7vw, 88px) 0;
+}
+
+.capabilities-heading {
+  max-width: 750px;
+  margin: 0 auto 32px;
+  text-align: center;
+}
+
+.capabilities-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.capability-card {
+  --capability-accent: #1671c8;
+  position: relative;
+  display: flex;
+  min-height: 290px;
+  flex-direction: column;
+  padding: 21px;
+  overflow: hidden;
+  border: 1px solid #FAF8F5;
+  border-radius: 18px;
+  background:
+    radial-gradient(circle at 100% 0, color-mix(in srgb, var(--capability-accent) 11%, transparent), transparent 46%),
+    #FAF8F5;
+  box-shadow: 0 12px 34px rgba(15, 42, 61, 6%);
+}
+
+.capability-violet {
+  --capability-accent: #1671c8;
+  border-radius: 28px 14px 28px 14px;
+}
+
+.capability-mint {
+  --capability-accent: #1671c8;
+  border-radius: 14px 28px 14px 28px;
+}
+
+.capability-amber {
+  --capability-accent: #0F2A3D;
+  border-radius: 22px 22px 14px 14px;
+}
+
+.capability-icon {
+  display: grid;
+  width: 46px;
+  height: 46px;
+  place-items: center;
+  border-radius: 15px;
+  background: color-mix(in srgb, var(--capability-accent) 11%, #FAF8F5);
+  color: var(--capability-accent);
+}
+
+.capability-index {
+  position: absolute;
+  top: 38px;
+  right: 20px;
+  color: #1671c8;
+  font-size: 9px;
+  font-weight: 850;
+  letter-spacing: 0.12em;
+}
+
+.capability-card h3 {
+  margin: 25px 0 8px;
+  color: #0F2A3D;
+  font-size: 19px;
+  letter-spacing: -0.025em;
+}
+
+.capability-card p {
+  margin: 0 0 18px;
+  color: #1671c8;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.capability-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: auto;
+  color: var(--capability-accent);
+  font-size: 11px;
+  font-weight: 850;
+  text-decoration: none;
+}
+
+.capability-link svg {
+  transition: transform 180ms ease;
+}
+
+.capability-link:hover svg {
+  transform: translateX(3px);
+}
+
+@media (max-width: 900px) {
+  .program-capabilities {
+    width: calc(100% - 36px);
+  }
+
+  .capabilities-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .program-capabilities {
+    width: calc(100% - 32px);
+  }
+
+  .capabilities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .capability-card {
+    min-height: 240px;
+  }
+}

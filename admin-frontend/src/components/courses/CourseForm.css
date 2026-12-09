@@ -1,0 +1,20 @@
+/*
+ * FILE: CourseForm.css
+ * PATH: admin-frontend/src/components/courses/CourseForm.css
+ * PROJECT: ProJenius Kids
+ * PURPOSE: Course data-entry form.
+ * RELATED MODULE: courses
+ * NOTES: Stylesheet; preserve selectors and cascade dependencies when editing.
+ */
+
+ .course-form .checkbox-field {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+.course-form .checkbox-field input {
+  width: 16px;
+  min-height: 16px;
+  accent-color: #08bba9;
+}

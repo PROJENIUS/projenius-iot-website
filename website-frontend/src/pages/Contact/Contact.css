@@ -1,0 +1,137 @@
+/*
+ * FILE: Contact.css
+ * PATH: website-frontend/src/pages/Contact/Contact.css
+ * PROJECT: ProJenius
+ * PURPOSE: Campus location & FAQ section styles in the 3-color brand palette.
+ */
+
+.contact-page {
+  background: var(--color-base);
+}
+
+.contact-extras {
+  padding: 20px 0 72px;
+}
+
+.ce-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.3fr;
+  gap: 22px;
+  align-items: start;
+}
+
+.ce-location-card {
+  padding: 26px;
+  border-radius: var(--radius-xl);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+}
+
+.ce-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 11px;
+  border-radius: var(--radius-pill);
+  background: var(--color-blue-tint);
+  color: var(--color-blue-dark);
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.ce-location-card h2 {
+  margin: 0 0 8px;
+  color: var(--color-navy);
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+}
+
+.ce-location-card p {
+  margin: 0 0 16px;
+  color: var(--text-secondary);
+  font-size: 13.8px;
+  line-height: 1.55;
+}
+
+.ce-map-link {
+  color: var(--color-blue);
+  font-size: 13.5px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.ce-map-link:hover {
+  text-decoration: underline;
+}
+
+.ce-faq-panel {
+  padding: 26px;
+  border-radius: var(--radius-xl);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+}
+
+.ce-faq-panel h3 {
+  margin: 0 0 14px;
+  color: var(--color-navy);
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+}
+
+.ce-faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ce-faq-item {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: var(--color-base);
+  overflow: hidden;
+}
+
+.ce-faq-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 16px;
+  border: 0;
+  background: transparent;
+  color: var(--color-navy);
+  font-family: var(--font-body);
+  font-size: 13.8px;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+  opacity: 1 !important;
+}
+
+.ce-faq-trigger svg {
+  flex-shrink: 0;
+  color: var(--color-blue);
+  transition: transform 0.22s var(--ease-out);
+}
+
+.ce-faq-item.is-open .ce-faq-trigger svg {
+  transform: rotate(180deg);
+}
+
+.ce-faq-answer {
+  margin: 0;
+  padding: 0 16px 14px;
+  color: var(--text-secondary);
+  font-size: 13.2px;
+  line-height: 1.55;
+}
+
+@media (max-width: 860px) {
+  .ce-grid {
+    grid-template-columns: 1fr;
+  }
+}

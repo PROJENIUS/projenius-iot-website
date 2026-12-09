@@ -1,0 +1,25 @@
+/*
+ * FILE: CoursesPage.css
+ * PATH: admin-frontend/src/components/courses/CoursesPage.css
+ * PROJECT: ProJenius Kids
+ * PURPOSE: Courses page or management screen.
+ * RELATED MODULE: courses
+ * NOTES: Stylesheet; preserve selectors and cascade dependencies when editing.
+ */
+
+ .courses-page .panel,
+.courses-page .table-panel {
+  margin-top: 20px;
+}
+.courses-page .search-input {
+  margin: 10px 0;
+}
+.courses-page .page-heading {
+  margin-bottom: 22px;
+}
+.courses-page .course-thumb {
+  width: 42px;
+  height: 42px;
+  object-fit: cover;
+  border-radius: 8px;
+}

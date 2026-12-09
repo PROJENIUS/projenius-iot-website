@@ -1,0 +1,718 @@
+/*
+ * Final public-site brand layer.
+ * Blue primary actions, yellow highlights, navy text, and warm-white surfaces
+ * form the shared palette across the public site.
+ */
+
+:root {
+  --color-navy: #0F2A3D;
+  --color-navy-900: #0F2A3D;
+  --color-navy-800: #0F2A3D;
+  --color-navy-700: #0F2A3D;
+  --color-navy-600: rgba(15, 42, 61, 0.78);
+  --color-navy-500: rgba(15, 42, 61, 0.62);
+  --color-navy-300: rgba(15, 42, 61, 0.34);
+  --color-navy-200: rgba(15, 42, 61, 0.19);
+  --color-navy-100: rgba(15, 42, 61, 0.10);
+  --color-navy-50: rgba(15, 42, 61, 0.05);
+  --color-blue: #1671c8;
+  --color-blue-hover: #0E4E8B;
+  --color-blue-dark: #0E4E8B;
+  --color-blue-light: #5198DF;
+  --color-blue-tint: rgba(22, 113, 200, 0.10);
+  --color-blue-tint-strong: rgba(22, 113, 200, 0.18);
+  --color-blue-border: rgba(22, 113, 200, 0.30);
+  --color-yellow: #FFD447;
+  --color-yellow-tint: rgba(255, 212, 71, 0.2);
+  --color-yellow-border: rgba(229, 185, 46, 0.72);
+  --color-base: #FAF8F5;
+  --color-surface: #FAF8F5;
+  --color-border: rgba(15, 42, 61, 0.14);
+  --text-primary: #0F2A3D;
+  --text-secondary: rgba(15, 42, 61, 0.78);
+  --text-muted: rgba(15, 42, 61, 0.62);
+  --bg-page: #FAF8F5;
+  --bg-card: #FAF8F5;
+  --shadow-sm: 0 3px 10px rgba(15, 42, 61, 0.07);
+  --shadow-md: 0 12px 30px rgba(15, 42, 61, 0.11);
+  --shadow-lg: 0 24px 54px rgba(15, 42, 61, 0.15);
+  --shadow-blue: 0 12px 26px rgba(22, 113, 200, 0.24);
+}
+
+body,
+.home-page,
+.about-page,
+.courses-page,
+.products-page,
+.pricing-page,
+.blog-page,
+.contact-page,
+.faq-page,
+.help-center-page,
+.legal-page {
+  background: #FAF8F5;
+  color: #0F2A3D;
+}
+
+/* A quiet, tactile surface replaces the previous mix of blue and lavender washes. */
+.home-hero,
+.products-hero,
+.course-hero,
+.about-hero,
+.contact-hero,
+.pricing-hero,
+.faq-hero {
+  background:
+    radial-gradient(circle at 8% 12%, rgba(22, 113, 200, 0.14), transparent 27rem),
+    radial-gradient(circle at 92% 18%, rgba(255, 212, 71, 0.22), transparent 24rem),
+    radial-gradient(circle at 88% 87%, rgba(13, 148, 136, 0.10), transparent 28rem),
+    #FAF8F5 !important;
+}
+
+/* Shared content surfaces, form fields and light panels. */
+.app :is(
+  .card, .course-card, .product-card, .blog-card, .pricing-card,
+  .popular-card, .testimonial-card, .faq-item, .accordion-item,
+  .contact-form, .contact-form-card, .form-card, .page-hero-stat,
+  .scene-node, .scene-hub, .circuit-component, .detail-floating-chip,
+  .learn-card, .project-card, .feature-card, .info-card
+) {
+  border-color: rgba(15, 42, 61, 0.14) !important;
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.98) 0%,
+    rgba(239, 246, 255, 0.97) 62%,
+    rgba(255, 248, 227, 0.94) 100%
+  ) !important;
+  box-shadow:
+    0 16px 38px rgba(15, 42, 61, 0.09),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.app :is(
+  .card, .course-card, .product-card, .blog-card, .pricing-card,
+  .popular-card, .testimonial-card, .faq-item, .accordion-item,
+  .learn-card, .project-card, .feature-card, .info-card
+):nth-child(3n + 1) {
+  background: linear-gradient(145deg, #FFFFFF, #EAF4FF 88%) !important;
+}
+
+.app :is(
+  .card, .course-card, .product-card, .blog-card, .pricing-card,
+  .popular-card, .testimonial-card, .faq-item, .accordion-item,
+  .learn-card, .project-card, .feature-card, .info-card
+):nth-child(3n + 2) {
+  background: linear-gradient(145deg, #FFFFFF, #EAF7F2 88%) !important;
+}
+
+.app :is(
+  .card, .course-card, .product-card, .blog-card, .pricing-card,
+  .popular-card, .testimonial-card, .faq-item, .accordion-item,
+  .learn-card, .project-card, .feature-card, .info-card
+):nth-child(3n) {
+  background: linear-gradient(145deg, #FFFFFF, #F1EBFF 88%) !important;
+}
+
+.app :is(input, textarea, select) {
+  border-color: rgba(15, 42, 61, 0.22) !important;
+  background: #FAF8F5 !important;
+  color: #0F2A3D !important;
+}
+
+.app :is(input, textarea, select):focus {
+  border-color: #1671c8 !important;
+  box-shadow: 0 0 0 4px rgba(22, 113, 200, 0.14) !important;
+}
+
+/* Keep primary actions blue and use yellow for complementary actions. */
+.app :is(
+  .pj-btn-primary, .page-hero-primary,
+  .primary-btn, .cta-button, .course-hero-primary,
+  .course-detail-cta-button, .footer-main-website-button,
+  button[type="submit"], input[type="submit"]
+) {
+  border-color: #1671c8 !important;
+  background: linear-gradient(135deg, #1671c8 0%, #0e5aa7 100%) !important;
+  color: #FAF8F5 !important;
+  box-shadow: 0 10px 24px rgba(22, 113, 200, 0.24) !important;
+}
+
+.app :is(
+  .pj-btn-primary, .page-hero-primary,
+  .primary-btn, .cta-button, .course-hero-primary,
+  .course-detail-cta-button, .footer-main-website-button,
+  button[type="submit"], input[type="submit"]
+):hover {
+  border-color: #0F2A3D !important;
+  background: linear-gradient(135deg, #0F2A3D 0%, #173d57 100%) !important;
+  color: #FAF8F5 !important;
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(15, 42, 61, 0.22) !important;
+}
+
+.app :is(.pj-btn-secondary, .secondary-btn, .page-hero-secondary) {
+  border-color: #FFD447 !important;
+  background: #FFD447 !important;
+  color: #0F2A3D !important;
+}
+
+.app :is(
+  .navbar-cta, .navbar-drawer-cta, .navbar-drawer-secondary,
+  .course-discover__button-secondary, .about-hero-secondary,
+  .boc-btn-secondary, .boc-btn-ghost, .faq-contact-secondary,
+  .course-card-enroll, .footer-whatsapp, .pj-btn-secondary,
+  .secondary-btn, .page-hero-secondary
+) {
+  border-color: #F5B700 !important;
+  background: linear-gradient(135deg, #FFD447 0%, #F5B700 100%) !important;
+  color: #0F2A3D !important;
+  box-shadow: 0 8px 22px rgba(245, 183, 0, 0.24) !important;
+}
+
+.app :is(
+  .navbar-cta, .navbar-drawer-cta, .navbar-drawer-secondary,
+  .course-discover__button-secondary, .about-hero-secondary,
+  .boc-btn-secondary, .boc-btn-ghost, .faq-contact-secondary,
+  .course-card-enroll, .footer-whatsapp, .pj-btn-secondary,
+  .secondary-btn, .page-hero-secondary
+):hover {
+  border-color: #1671c8 !important;
+  background: linear-gradient(135deg, #1671c8 0%, #0e5aa7 100%) !important;
+  color: #FAF8F5 !important;
+  box-shadow: 0 12px 26px rgba(22, 113, 200, 0.28) !important;
+}
+
+.app .course-card-actions .course-card-enroll {
+  border-color: #F5B700 !important;
+  background: linear-gradient(135deg, #FFD447 0%, #F5B700 100%) !important;
+  color: #0F2A3D !important;
+  box-shadow: 0 8px 18px rgba(245, 183, 0, 0.24) !important;
+}
+
+.app .course-card-actions .course-card-enroll:hover {
+  border-color: #1671c8 !important;
+  background: linear-gradient(135deg, #1671c8 0%, #0e5aa7 100%) !important;
+  color: #FAF8F5 !important;
+  box-shadow: 0 10px 22px rgba(22, 113, 200, 0.26) !important;
+}
+
+.app :is(.pj-btn-secondary, .secondary-btn, .page-hero-secondary):hover {
+  border-color: #1671c8 !important;
+  background: #1671c8 !important;
+  color: #FAF8F5 !important;
+}
+
+.app :is(
+  .navbar-drawer-secondary, .about-hero-secondary, .boc-btn-secondary,
+  .boc-btn-ghost, .course-discover__button-secondary, .faq-contact-secondary
+) {
+  border-color: #FFD447 !important;
+  background: #FFD447 !important;
+  color: #0F2A3D !important;
+}
+
+.app :is(
+  .navbar-drawer-secondary, .about-hero-secondary, .boc-btn-secondary,
+  .boc-btn-ghost, .course-discover__button-secondary, .faq-contact-secondary
+):hover {
+  border-color: #1671c8 !important;
+  background: #1671c8 !important;
+  color: #FAF8F5 !important;
+}
+
+/* Accent chips, decorative icons, progress elements and status markers. */
+.app :is(
+  .icon, .icon-box, .feature-icon, .hero-highlight-icon, .page-hero-stat-icon,
+  .scene-node-icon, .section-eyebrow, .eyebrow, .badge, .tag, .chip,
+  .category-pill, .filter-pill, .faq-icon, .accordion-icon
+) {
+  color: #1671c8;
+}
+
+.app :is(.icon-box, .feature-icon, .hero-highlight-icon, .page-hero-stat-icon, .scene-node-icon, .badge, .tag, .chip) {
+  background-color: rgba(255, 212, 71, 0.2) !important;
+  border-color: rgba(255, 212, 71, 0.55) !important;
+}
+
+.app :is(.section-title span, .section-eyebrow, .eyebrow, .text-accent, .accent) {
+  color: #1671c8 !important;
+}
+
+.app :is(.section-title span, .text-accent, .accent, .text-highlight, .highlight-text, .highlight) {
+  background: none !important;
+  text-decoration: none !important;
+}
+
+.app :is(.capabilities-heading h2 strong, .section-title strong) {
+  color: #1671c8;
+  background: none !important;
+  text-decoration: none !important;
+}
+
+.app :is(.text-highlight, .highlight-text, .highlight) {
+  color: #1671c8 !important;
+  background: none !important;
+  text-decoration: none !important;
+}
+
+.app :is(
+  .filter-pill.active, .category-pill.active,
+  .filter-pill[aria-pressed="true"], .category-pill[aria-pressed="true"]
+) {
+  border-color: #FFD447 !important;
+  background: #FFD447 !important;
+  color: #0F2A3D !important;
+}
+
+.app :focus-visible {
+  outline-color: #FFD447;
+}
+
+.app ::selection {
+  background: #FFD447;
+  color: #0F2A3D;
+}
+
+.app .page-hero-eyebrow {
+  border-color: rgba(255, 212, 71, 0.7);
+  background: rgba(255, 212, 71, 0.22);
+  color: #0F2A3D;
+}
+
+.app :is(.navbar-link:hover, .navbar-drawer-link:hover) {
+  border-color: rgba(255, 212, 71, 0.7);
+  background: rgba(255, 212, 71, 0.2);
+  color: #0F2A3D;
+}
+
+.app :is(.navbar-link-active, .navbar-drawer-link-active) {
+  background: #FFD447 !important;
+  color: #0F2A3D !important;
+}
+
+.app .trust-home-card:nth-child(even) .trust-icon {
+  border-color: rgba(255, 212, 71, 0.6) !important;
+  background: rgba(255, 212, 71, 0.24) !important;
+  color: #0F2A3D !important;
+}
+
+.app .capabilities-grid > .capability-card:nth-child(even) .capability-icon {
+  border: 1px solid rgba(255, 212, 71, 0.72);
+  background: rgba(255, 212, 71, 0.2);
+  color: #0F2A3D;
+}
+
+.app .capabilities-grid > .capability-card:nth-child(even) .capability-link {
+  color: #0F2A3D;
+}
+
+.app .capabilities-grid > .capability-card:nth-child(even) .capability-link svg {
+  color: #C29400;
+}
+
+.app .capabilities-grid > .capability-card:nth-child(even) .capability-index {
+  color: #0F2A3D;
+  text-decoration: underline;
+  text-decoration-color: #FFD447;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+/* Yellow marker accents keep emphasized headings readable on existing surfaces. */
+.app :is(
+  .transform-header h2 span, .audience-pathways-heading h2 strong,
+  .course-outcomes-heading h2 strong, .why-learn-heading h2 strong,
+  .products-section-heading h2 em, .pt-header h2 em,
+  .about-experience-heading h2 strong, .mentor-support-heading h2 strong,
+  .pricing-page .page-hero h1 span, .faq-page h1 span,
+  .pj-help-page .page-hero h1 span, .contact-hero-content h1 span
+) {
+  color: #1671c8 !important;
+  background: none !important;
+  text-decoration: none !important;
+}
+
+.app .products-section-heading .section-kicker {
+  padding: 6px 12px;
+  border: 1px solid rgba(255, 212, 71, 0.65);
+  border-radius: 999px;
+  background: rgba(255, 212, 71, 0.16);
+  color: #0F2A3D;
+}
+
+.app .products-section-heading .section-kicker i {
+  background: #E5B92E;
+}
+
+.app .wg-center-card {
+  transition:
+    transform 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 280ms ease,
+    border-color 280ms ease;
+}
+
+.app .transform-connector path {
+  stroke: #E5B92E;
+  stroke-opacity: 0.68;
+}
+
+/* Existing 2D/3D card motion gets a warmer blue-and-yellow edge and shadow. */
+.app .motion-card:hover,
+.app .motion-card:focus-within {
+  border-color: rgba(22, 113, 200, 0.4) !important;
+  box-shadow:
+    0 20px 42px rgba(15, 42, 61, 0.12),
+    0 7px 18px rgba(245, 183, 0, 0.14) !important;
+}
+
+.app .motion-card:nth-child(even):hover,
+.app .motion-card:nth-child(even):focus-within {
+  border-color: var(--color-yellow-border) !important;
+}
+
+.app :is(
+  .mentor-support-card, .about-experience-card, .pathway-card,
+  .course-outcome-card, .why-learn-card, .wyb-card, .is-bento-card,
+  .klp-pinned-card, .ps-ring-card, .wg-photo-tile, .wg-center-card,
+  .capability-card
+):hover {
+  border-color: rgba(22, 113, 200, 0.42) !important;
+  box-shadow:
+    0 18px 38px rgba(15, 42, 61, 0.11),
+    0 6px 16px rgba(245, 183, 0, 0.12) !important;
+}
+
+.app :is(
+  .mentor-support-card, .about-experience-card, .pathway-card,
+  .course-outcome-card, .why-learn-card, .wyb-card, .is-bento-card,
+  .klp-pinned-card, .ps-ring-card, .wg-photo-tile, .wg-center-card,
+  .capability-card
+):nth-child(even):hover {
+  border-color: var(--color-yellow-border) !important;
+}
+
+.app .mentor-support-card:hover,
+.app .wg-center-card:hover {
+  transform: perspective(900px) translateY(-5px) rotateX(1deg);
+}
+
+.app :is(
+  .mentor-support-card:nth-child(even) > span,
+  .pathway-card:nth-child(even) .pathway-icon,
+  .course-outcome-card:nth-child(even) .course-outcome-icon,
+  .why-learn-card:nth-child(even) .why-learn-icon-badge,
+  .transform-step:nth-child(even) .transform-icon-inner,
+  .about-experience-card:nth-child(even) .about-experience-icon,
+  .is-support-icon, .wg-center-icon
+) {
+  border-color: rgba(255, 212, 71, 0.72);
+  background: rgba(255, 212, 71, 0.2);
+  color: #0F2A3D;
+}
+
+.app .transform-step:nth-child(even) .transform-icon-ring {
+  border-color: rgba(255, 212, 71, 0.85);
+}
+
+.app .product-filter.active {
+  border-color: #F5B700 !important;
+  background: #FFD447 !important;
+  color: #0F2A3D !important;
+  box-shadow: 0 8px 18px rgba(245, 183, 0, 0.2);
+}
+
+.app .products-page .kit-showcase-card:hover .kit-card-surface {
+  border-color: var(--color-yellow-border) !important;
+  box-shadow:
+    0 20px 42px rgba(15, 42, 61, 0.14),
+    0 8px 20px rgba(245, 183, 0, 0.18) !important;
+}
+
+.app .products-page .kit-showcase-card:nth-child(3n + 2) .kit-card-level,
+.app .products-page .kit-showcase-card:nth-child(3n + 2) .kit-card-projects {
+  background: rgba(255, 212, 71, 0.2);
+  color: #0F2A3D;
+}
+
+.app .products-page .kit-showcase-card:nth-child(even) .kit-outcome-block {
+  border-left-color: #E5B92E;
+}
+
+.app .kit-explore-cta:hover,
+.app .wyb-card:hover .wyb-arrow,
+.app .ps-nav-btn:hover {
+  border-color: #F5B700 !important;
+  background: #FFD447 !important;
+  color: #0F2A3D !important;
+  box-shadow: 0 8px 20px rgba(245, 183, 0, 0.2);
+}
+
+.app .products-page .klp-pinned-card.is-active,
+.app .products-page .ps-ring-card.is-current,
+.app .products-page .ps-ring-card:hover {
+  border-color: var(--color-yellow-border) !important;
+}
+
+.app .products-page .klp-pinned-card.is-active .klp-note-num,
+.app .products-page .wyb-card:nth-child(even) .wyb-badge,
+.app .products-page .wg-audience-badge {
+  border-color: rgba(255, 212, 71, 0.72);
+  background: rgba(255, 212, 71, 0.2);
+  color: #0F2A3D;
+}
+
+.app .products-page .kit-showcase-card:nth-child(3n + 2) .kit-card-surface,
+.app .products-page .kit-showcase-card:nth-child(3n + 2) .kit-card-surface:hover {
+  border-top-color: #FFD447;
+}
+
+.app .pj-kit-sections-grid > .pj-kit-box:nth-child(even) {
+  border-top: 3px solid #FFD447;
+}
+
+/* Pricing: featured plan, checks and active timeline nodes use yellow accents. */
+.app .pt-card.is-selected {
+  border-color: var(--color-yellow-border) !important;
+  box-shadow:
+    0 16px 36px rgba(15, 42, 61, 0.1),
+    0 7px 18px rgba(245, 183, 0, 0.16) !important;
+}
+
+.app .pt-popular-badge {
+  border-color: #F5B700;
+  background: #FFD447;
+  color: #0F2A3D;
+}
+
+.app .pt-grid > .pt-card:nth-child(even) .pt-icon-box {
+  border: 1px solid rgba(255, 212, 71, 0.72);
+  background: rgba(255, 212, 71, 0.2);
+  color: #0F2A3D;
+}
+
+.app .pt-card.is-selected .pt-cta-btn,
+.app .pt-grid > .pt-card:nth-child(even) .pt-cta-btn {
+  background: linear-gradient(135deg, #FFD447 0%, #F5B700 100%);
+  color: #0F2A3D;
+}
+
+.app .pt-card.is-selected .pt-cta-btn:hover,
+.app .pt-grid > .pt-card:nth-child(even) .pt-cta-btn:hover {
+  background: #1671c8;
+  color: #FAF8F5;
+}
+
+.app .pe-stage.is-active {
+  border-color: var(--color-yellow-border);
+  box-shadow: 0 10px 24px rgba(245, 183, 0, 0.14);
+}
+
+.app .pe-stage.is-active .pe-node {
+  border-color: #F5B700;
+  background: #FFD447;
+  color: #0F2A3D;
+}
+
+.app .pe-line-fill {
+  background: linear-gradient(90deg, #1671c8 0%, #FFD447 100%);
+}
+
+.app .pc-check {
+  background: rgba(255, 212, 71, 0.24);
+  color: #0F2A3D;
+}
+
+.app .pc-table tbody tr:hover td {
+  background: rgba(255, 212, 71, 0.12);
+}
+
+/* FAQ and Help Center selected categories, open answers and article cards. */
+.app .faq-category-active {
+  border-color: var(--color-yellow-border);
+  background: rgba(255, 212, 71, 0.14);
+}
+
+.app .faq-category-active .faq-category-icon,
+.app .faq-question-open .faq-question-mark,
+.app .faq-answer-mark {
+  border-color: rgba(255, 212, 71, 0.72);
+  background: rgba(255, 212, 71, 0.22);
+  color: #0F2A3D;
+}
+
+.app .faq-category-active .faq-category-arrow,
+.app .faq-question-open .faq-question-chevron {
+  color: #C29400;
+}
+
+.app .faq-panel-eyebrow,
+.app .faq-category-active .faq-category-copy strong,
+.app .pj-help-page .page-hero-eyebrow {
+  text-decoration: underline;
+  text-decoration-color: #FFD447;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.app .faq-question-open {
+  border-color: var(--color-yellow-border);
+}
+
+.app .pj-help-cat-btn.is-active {
+  border-color: #F5B700;
+  background: #FFD447;
+  color: #0F2A3D;
+}
+
+.app .pj-help-card:hover,
+.app .pj-help-detail-card:hover,
+.app .ce-location-card:hover,
+.app .ce-faq-panel:hover {
+  border-color: var(--color-yellow-border);
+  box-shadow:
+    0 18px 38px rgba(15, 42, 61, 0.11),
+    0 6px 16px rgba(245, 183, 0, 0.14);
+}
+
+.app .pj-help-card-cat,
+.app .ce-badge {
+  background: rgba(255, 212, 71, 0.2);
+  color: #0F2A3D;
+}
+
+.app .pj-help-steps {
+  border-left: 3px solid #FFD447;
+}
+
+.app .pj-help-steps li svg,
+.app .ce-faq-trigger[aria-expanded="true"] svg {
+  color: #C29400;
+}
+
+.app .cf-left-panel .cf-detail-icon {
+  border-color: rgba(255, 212, 71, 0.7);
+  background: rgba(255, 212, 71, 0.2);
+  color: #FFD447 !important;
+}
+
+.app .ce-location-card,
+.app .ce-faq-panel {
+  transition:
+    transform 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 280ms ease,
+    border-color 280ms ease;
+}
+
+.app .ce-location-card:hover {
+  transform: perspective(900px) translateY(-4px) rotateX(1deg);
+}
+
+.app .ce-faq-item:focus-within,
+.app .ce-faq-item.is-open {
+  border-color: var(--color-yellow-border);
+}
+
+.app .faq-contact-icon-card {
+  border-color: rgba(255, 212, 71, 0.72);
+  box-shadow: 0 14px 32px rgba(245, 183, 0, 0.18);
+}
+
+/* Keep foregrounds readable when brand sections use deep navy surfaces. */
+.app .boc-surface :is(.boc-kicker, .boc-content h2, .boc-content p, .boc-floating-chip),
+.app .cf-left-panel :is(.cf-kicker, .cf-kicker svg, .cf-left-inner h2, .cf-left-inner p, .cf-detail-item small, .cf-detail-icon, .cf-detail-icon svg),
+.app .pj-help-support-box :is(h3, p),
+.app .is-bento-featured :is(.is-bento-tag, .is-bento-tag svg, h3, p, .is-bento-list, .is-bento-list li) {
+  color: #FAF8F5 !important;
+}
+
+.footer {
+  background: #0F2A3D !important;
+  color: #FAF8F5;
+}
+
+.footer :is(h1, h2, h3, h4, h5, h6, p, a, small, span, svg) {
+  color: #FAF8F5;
+}
+
+.footer h4::after,
+.footer .footer-links-contact svg {
+  background-color: #FFD447;
+  color: #FFD447;
+}
+
+.footer .socials a:hover {
+  background: #FFD447 !important;
+  border-color: #FFD447 !important;
+  color: #0F2A3D !important;
+}
+
+.footer .socials a:hover svg {
+  color: #0F2A3D !important;
+}
+
+/* Gives linked UI a crisp, consistent micro-interaction without competing with scroll reveals. */
+@media (hover: hover) {
+  .app :is(
+    a, button, .card, .course-card, .product-card, .blog-card, .pricing-card,
+    .popular-card, .testimonial-card, .faq-item, .accordion-item, .project-card,
+    .feature-card, .info-card, .capability-card, .learning-step-card,
+    .what-learn-card, .pt-card, .pj-help-card, .faq-category, .faq-question,
+    .ce-location-card, .ce-faq-panel
+  ) {
+    transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .app :is(
+    .card, .course-card, .product-card, .blog-card, .pricing-card,
+    .popular-card, .testimonial-card, .faq-item, .accordion-item,
+    .project-card, .feature-card, .info-card, .capability-card,
+    .learning-step-card, .what-learn-card, .pt-card, .pj-help-card,
+    .faq-category, .faq-question, .ce-location-card, .ce-faq-panel
+  ):hover {
+    border-color: rgba(22, 113, 200, 0.42) !important;
+    box-shadow: 0 19px 40px rgba(15, 42, 61, 0.14) !important;
+  }
+
+  .app :is(
+    .card, .course-card, .product-card, .blog-card, .pricing-card,
+    .popular-card, .testimonial-card, .faq-item, .accordion-item,
+    .project-card, .feature-card, .info-card, .capability-card,
+    .learning-step-card, .what-learn-card, .pt-card, .pj-help-card,
+    .faq-category, .faq-question, .ce-location-card, .ce-faq-panel
+  ):nth-child(even):hover {
+    border-color: var(--color-yellow-border) !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app :is(.pj-btn-primary, .navbar-cta, .navbar-drawer-cta, .page-hero-primary, .primary-btn, .cta-button):hover {
+    transform: none;
+  }
+
+  .app .wg-center-card:hover {
+    transform: none;
+  }
+
+  .app .mentor-support-card:hover {
+    transform: none;
+  }
+}
+
+.app .course-outcome-card .course-outcome-icon {
+  border-color: color-mix(in srgb, var(--outcome-accent) 20%, transparent) !important;
+  background: color-mix(in srgb, var(--outcome-accent) 12%, white) !important;
+  color: var(--outcome-accent) !important;
+}
+
+.app .why-learn-card:not(:hover):not(:focus-within) .why-learn-icon-badge {
+  border-color: color-mix(in srgb, var(--card-color) 20%, transparent) !important;
+  background: var(--card-tint) !important;
+  color: var(--card-color) !important;
+}
+
+.app .why-learn-card:hover .why-learn-icon-badge,
+.app .why-learn-card:focus-within .why-learn-icon-badge {
+  border-color: var(--card-color) !important;
+  background: var(--card-color) !important;
+  color: #FFFFFF !important;
+}

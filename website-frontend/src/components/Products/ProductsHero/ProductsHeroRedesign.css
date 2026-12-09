@@ -1,0 +1,356 @@
+.iot-products-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 0.96fr) minmax(360px, 1.04fr);
+  align-items: center;
+  gap: clamp(24px, 5vw, 72px);
+  min-height: 610px;
+  padding-top: clamp(104px, 12vw, 150px);
+  padding-bottom: clamp(58px, 7vw, 88px);
+  isolation: isolate;
+}
+
+.iph-copy {
+  position: relative;
+  z-index: 1;
+  max-width: 650px;
+}
+
+.iph-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 13px;
+  border: 1px solid #FAF8F5;
+  border-radius: 999px;
+  background: rgba(250, 248, 245, 78%);
+  color: #1671c8;
+  font-size: 11px;
+  font-weight: 850;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.iph-eyebrow-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #1671c8;
+  box-shadow: 0 0 0 4px #1671c81c;
+}
+
+.iph-copy h1 {
+  margin: 22px 0 17px;
+  color: #0F2A3D;
+  font-size: clamp(2.6rem, 5.2vw, 5.25rem);
+  font-weight: 800;
+  letter-spacing: -0.065em;
+  line-height: 0.99;
+}
+
+.iph-copy h1 span {
+  color: #1671c8;
+}
+
+.iph-copy > p {
+  max-width: 580px;
+  margin: 0;
+  color: #1671c8;
+  font-size: clamp(15px, 1.4vw, 18px);
+  line-height: 1.75;
+}
+
+.iph-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 11px;
+  margin-top: 28px;
+}
+
+.iph-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 50px;
+  padding: 0 18px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+}
+
+.iph-button:hover {
+  transform: translateY(-2px);
+}
+
+.iph-button-primary {
+  background: #1671c8;
+  color: #FAF8F5;
+  box-shadow: 0 12px 24px #1671c82b;
+}
+
+.iph-button-primary:hover {
+  background: #1671c8;
+  box-shadow: 0 15px 28px #1671c838;
+}
+
+.iph-button-secondary {
+  border-color: #FAF8F5;
+  background: rgba(250, 248, 245, 75%);
+  color: #0F2A3D;
+}
+
+.iph-button-secondary:hover {
+  border-color: #FAF8F5;
+  background: #FAF8F5;
+}
+
+.iph-proof-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 26px;
+  color: #1671c8;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.iph-proof-line span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.iph-proof-line svg {
+  color: #1671c8;
+}
+
+.iph-visual {
+  position: relative;
+  min-height: 440px;
+  display: grid;
+  place-items: center;
+}
+
+.iph-halo {
+  position: absolute;
+  width: min(94%, 490px);
+  aspect-ratio: 1;
+  border: 1px solid #FAF8F580;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 54% 46%, #FAF8F5 0 16%, #FAF8F5 17% 48%, #FAF8F582 66%, transparent 68%),
+    repeating-radial-gradient(circle, transparent 0 39px, #1671c82b 40px 41px);
+  box-shadow: 0 34px 90px #1671c821;
+}
+
+.iph-kit-frame {
+  position: relative;
+  z-index: 1;
+  width: min(82%, 405px);
+  aspect-ratio: 1 / 0.93;
+  overflow: hidden;
+  border: 8px solid rgba(250, 248, 245, 82%);
+  border-radius: 28px;
+  background: #FAF8F5;
+  box-shadow: 0 24px 70px #0F2A3D2a;
+  transform: rotate(-3deg);
+  transition: transform 400ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.iph-visual:hover .iph-kit-frame {
+  transform: rotate(0) translateY(-5px);
+}
+
+.iph-kit-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.iph-image-fallback {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  place-content: center;
+  justify-items: center;
+  gap: 12px;
+  background: linear-gradient(145deg, #FAF8F5, #FAF8F5);
+  color: #1671c8;
+  font-weight: 800;
+}
+
+.iph-floating-tag {
+  position: absolute;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 15px;
+  border: 1px solid #FAF8F5;
+  border-radius: 14px;
+  background: rgba(250, 248, 245, 94%);
+  box-shadow: 0 14px 36px #0F2A3D1c;
+  color: #0F2A3D;
+  font-size: 11px;
+  font-weight: 850;
+}
+
+.iph-floating-tag svg {
+  color: #1671c8;
+}
+
+.iph-tag-iot {
+  top: 16%;
+  left: 0;
+  animation: iph-float 5s ease-in-out infinite;
+}
+
+.iph-tag-robot {
+  right: 0;
+  bottom: 17%;
+  animation: iph-float 5s ease-in-out -2.2s infinite;
+}
+
+.iph-doodle {
+  position: absolute;
+  z-index: 2;
+  top: 13%;
+  right: 12%;
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 19px;
+  background: #FAF8F5;
+  color: #1671c8;
+  transform: rotate(12deg);
+}
+
+.iph-circuit-node {
+  position: absolute;
+  z-index: 1;
+  width: 12px;
+  height: 12px;
+  border: 3px solid #FAF8F5;
+  border-radius: 50%;
+  background: #1671c8;
+  box-shadow: 0 0 0 4px #1671c82b;
+}
+
+.iph-node-one {
+  top: 34%;
+  right: 6%;
+}
+
+.iph-node-two {
+  bottom: 20%;
+  left: 8%;
+  background: #1671c8;
+  box-shadow: 0 0 0 4px #1671c82b;
+}
+
+.iph-orb {
+  position: absolute;
+  z-index: -1;
+  width: 220px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  filter: blur(1px);
+  pointer-events: none;
+}
+
+.iph-orb-left {
+  top: 14%;
+  left: -9%;
+  background: radial-gradient(circle, #FAF8F575, transparent 70%);
+}
+
+.iph-orb-right {
+  right: -8%;
+  bottom: 5%;
+  background: radial-gradient(circle, #FAF8F580, transparent 70%);
+}
+
+@keyframes iph-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-9px); }
+}
+
+@media (max-width: 850px) {
+  .iot-products-hero {
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 0.8fr);
+    gap: 22px;
+    min-height: 540px;
+  }
+
+  .iph-visual {
+    min-height: 360px;
+  }
+
+  .iph-floating-tag {
+    padding: 10px 12px;
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 650px) {
+  .iot-products-hero {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding-top: 108px;
+    padding-bottom: 48px;
+  }
+
+  .iph-copy h1 {
+    max-width: 12ch;
+    font-size: clamp(2.55rem, 12vw, 4rem);
+  }
+
+  .iph-visual {
+    min-height: min(88vw, 390px);
+    margin-top: 8px;
+  }
+
+  .iph-kit-frame {
+    width: min(76%, 340px);
+  }
+
+  .iph-tag-iot {
+    top: 12%;
+    left: 1%;
+  }
+
+  .iph-tag-robot {
+    right: 0;
+    bottom: 12%;
+  }
+
+  .iph-doodle {
+    top: 9%;
+    right: 8%;
+    width: 48px;
+    height: 48px;
+  }
+}
+
+@media (max-width: 430px) {
+  .iph-proof-line {
+    gap: 9px 14px;
+    font-size: 10px;
+  }
+
+  .iph-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .iph-floating-tag {
+    animation: none;
+  }
+}

@@ -1,0 +1,18 @@
+/*
+ * FILE: Toggle.css
+ * PATH: admin-frontend/src/components/common/Toggle.css
+ * PROJECT: ProJenius Kids
+ * PURPOSE: Styles and responsive presentation for the related UI module.
+ * RELATED MODULE: common
+ * NOTES: Stylesheet; preserve selectors and cascade dependencies when editing.
+ */
+.toggle-control {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 0;
+}
+.toggle-control input {
+  accent-color: #08bba9;
+}

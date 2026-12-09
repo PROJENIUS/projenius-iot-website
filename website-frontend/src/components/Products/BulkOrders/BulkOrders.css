@@ -1,0 +1,166 @@
+/*
+ * FILE: BulkOrders.css
+ * PATH: website-frontend/src/components/Products/BulkOrders/BulkOrders.css
+ * PROJECT: ProJenius
+ * PURPOSE: Final conversion CTA section strictly using the 3-color brand palette.
+ */
+
+.bulk-orders-cta {
+  padding: 56px 0 84px;
+  background: var(--color-surface);
+}
+
+.boc-surface {
+  position: relative;
+  padding: clamp(36px, 6vw, 68px) clamp(22px, 5vw, 56px);
+  border-radius: var(--radius-xl);
+  background: linear-gradient(135deg, var(--color-navy) 0%, #0F2A3D 55%, var(--color-blue-dark) 100%);
+  color: var(--color-surface);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.boc-grid-bg {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(22, 113, 200, 0.14) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(22, 113, 200, 0.14) 1px, transparent 1px);
+  background-size: 28px 28px;
+  pointer-events: none;
+}
+
+.boc-floating-chip {
+  position: absolute;
+  width: 54px;
+  height: 54px;
+  border-radius: var(--radius-lg);
+  background: rgba(22, 113, 200, 0.22);
+  border: 1px solid rgba(250, 248, 245, 0.28);
+  color: #1671c8;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  animation: bocFloat 6s ease-in-out infinite;
+}
+
+.boc-chip-1 {
+  top: 24px;
+  right: 34px;
+}
+
+.boc-chip-2 {
+  bottom: 24px;
+  right: 110px;
+  animation-delay: -3s;
+}
+
+@keyframes bocFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(3deg);
+  }
+}
+
+.boc-content {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+}
+
+.boc-kicker {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: rgba(22, 113, 200, 0.26);
+  color: #1671c8;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.boc-content h2 {
+  margin: 0 0 12px;
+  color: var(--color-surface);
+  font-family: var(--font-heading);
+  font-size: clamp(1.75rem, 3.6vw, 2.75rem);
+  font-weight: 800;
+  line-height: 1.12;
+}
+
+.boc-content p {
+  margin: 0 0 28px;
+  color: rgba(250, 248, 245, 0.85);
+  font-size: clamp(1rem, 1.3vw, 1.12rem);
+  line-height: 1.6;
+}
+
+.boc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.boc-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 22px;
+  border-radius: var(--radius-pill);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform var(--transition-fast), background var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.boc-btn-primary {
+  background: var(--color-blue);
+  color: var(--color-surface);
+  box-shadow: var(--shadow-blue);
+}
+
+.boc-btn-primary:hover {
+  background: var(--color-blue-light);
+  transform: translateY(-2px);
+}
+
+.boc-btn-secondary {
+  background: var(--color-surface);
+  color: var(--color-navy);
+}
+
+.boc-btn-secondary:hover {
+  background: var(--color-base);
+  transform: translateY(-2px);
+}
+
+.boc-btn-ghost {
+  background: rgba(250, 248, 245, 0.1);
+  border: 1px solid rgba(250, 248, 245, 0.26);
+  color: var(--color-surface);
+}
+
+.boc-btn-ghost:hover {
+  background: rgba(250, 248, 245, 0.18);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 680px) {
+  .boc-floating-chip {
+    display: none;
+  }
+
+  .boc-btn {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .boc-floating-chip {
+    animation: none !important;
+  }
+}

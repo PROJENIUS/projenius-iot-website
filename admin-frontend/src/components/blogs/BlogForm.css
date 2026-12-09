@@ -1,0 +1,19 @@
+/*
+ * FILE: BlogForm.css
+ * PATH: admin-frontend/src/components/blogs/BlogForm.css
+ * PROJECT: ProJenius Kids
+ * PURPOSE: Blog data-entry form.
+ * RELATED MODULE: blogs
+ * NOTES: Stylesheet; preserve selectors and cascade dependencies when editing.
+ */
+.blog-form .checkbox-field {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+.blog-form .checkbox-field input {
+  width: 16px;
+  min-height: 16px;
+  accent-color: #08bba9;
+}

@@ -1,0 +1,24 @@
+/*
+ * FILE: BlogsPage.css
+ * PATH: admin-frontend/src/components/blogs/BlogsPage.css
+ * PROJECT: ProJenius Kids
+ * PURPOSE: Blogs page or management screen.
+ * RELATED MODULE: blogs
+ * NOTES: Stylesheet; preserve selectors and cascade dependencies when editing.
+ */
+
+.blogs-page .panel {
+  margin-top: 18px;
+}
+.blogs-page .search-input {
+  margin: 8px 0;
+}
+.blogs-page .status-badge {
+  display: inline-flex;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: #e5faf6;
+  color: #087f6e;
+  font-size: 10px;
+  font-weight: 700;
+}

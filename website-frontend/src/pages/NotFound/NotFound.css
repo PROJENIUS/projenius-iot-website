@@ -1,0 +1,43 @@
+.pj-not-found {
+  padding: 150px 0 96px;
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  background: var(--color-base);
+}
+
+.pj-not-found-inner {
+  max-width: 640px;
+  text-align: center;
+}
+
+.pj-not-found-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: var(--radius-pill);
+  background: var(--color-blue-tint);
+  color: var(--color-blue);
+  font-family: var(--font-heading);
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.pj-not-found-inner h1 {
+  font-size: var(--text-h1);
+  margin-bottom: 14px;
+}
+
+.pj-not-found-inner p {
+  color: var(--text-secondary);
+  margin-bottom: 28px;
+}
+
+.pj-not-found-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}

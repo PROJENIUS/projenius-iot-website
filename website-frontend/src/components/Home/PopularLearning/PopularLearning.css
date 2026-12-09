@@ -1,0 +1,3047 @@
+/*
+ * FILE: PopularLearning.css
+ * PATH: website-frontend/src/components/Home/PopularLearning/PopularLearning.css
+ * PROJECT: ProJenius Kids
+ * PURPOSE: Styles and responsive presentation for the related UI module.
+ * RELATED MODULE: PopularLearning
+ * NOTES: Stylesheet; preserve selectors and cascade dependencies when editing.
+ */
+
+ /* =========================================================
+
+
+
+   POPULAR LEARNING
+
+
+
+\\========================================================= */
+
+.popular-learning {
+  position: relative;
+
+  overflow: hidden;
+
+  padding: 70px 0 75px;
+
+  background: #FAF8F5;
+}
+
+/* =========================================================
+
+
+
+   BACKGROUND BLOBS
+
+
+
+\\========================================================= */
+
+.popular-blob {
+  position: absolute;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  z-index: 0;
+}
+
+.blob-one {
+  width: 360px;
+
+  height: 250px;
+
+  left: -190px;
+
+  top: -90px;
+
+  background: #FAF8F5;
+}
+
+.blob-two {
+  width: 300px;
+
+  height: 220px;
+
+  right: -150px;
+
+  bottom: -100px;
+
+  background: #FAF8F5;
+}
+
+/* =========================================================
+
+
+
+   CONTAINER
+
+
+
+\\========================================================= */
+
+.popular-container {
+  position: relative;
+
+  z-index: 2;
+
+  width: min(1430px, calc(100% - 40px));
+
+  margin: 0 auto;
+}
+
+/* =========================================================
+
+
+
+   SECTION HEADING
+
+
+
+\\========================================================= */
+
+.popular-heading {
+  margin-bottom: 34px;
+
+  text-align: center;
+}
+
+.popular-heading > span {
+  display: inline-block;
+
+  color: #1671c8;
+
+  font-size: 16px;
+
+  font-weight: 900;
+
+  letter-spacing: 0.18em;
+}
+
+.popular-heading h2 {
+  margin: 11px 0 14px;
+
+  color: #0F2A3D;
+
+  font-size: clamp(42px, 4.2vw, 58px);
+
+  font-weight: 900;
+
+  line-height: 1.08;
+
+  letter-spacing: -0.045em;
+}
+
+.popular-heading h2 strong {
+  color: #1671c8;
+}
+
+.popular-heading p {
+  margin: 0;
+
+  color: #1671c8;
+
+  font-size: 18px;
+
+  line-height: 1.55;
+}
+
+/* =========================================================
+
+
+
+   GRID
+
+
+
+\\========================================================= */
+
+.popular-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  gap: 22px;
+}
+
+/* =========================================================
+
+
+
+   COURSE CARD
+
+
+
+\\========================================================= */
+
+.popular-card {
+  position: relative;
+
+  min-height: 390px;
+
+  padding: 22px 25px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  border: 1px solid #FAF8F5;
+
+  border-radius: 22px;
+
+  background: rgba(250, 248, 245, 0.97);
+
+  box-shadow: 0 10px 30px rgba(22, 113, 200, 0.08);
+
+  overflow: hidden;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.popular-card::after {
+  content: "";
+
+  position: absolute;
+
+  width: 150px;
+
+  height: 150px;
+
+  right: -55px;
+
+  top: 70px;
+
+  border-radius: 50%;
+
+  opacity: 0.55;
+
+  filter: blur(3px);
+
+  background: #FAF8F5;
+
+  pointer-events: none;
+}
+
+.popular-card:hover {
+  transform: translateY(-7px);
+
+  border-color: #FAF8F5;
+
+  box-shadow: 0 20px 42px rgba(22, 113, 200, 0.13);
+}
+
+/* =========================================================
+
+
+
+   TOP ROW
+
+
+
+\\========================================================= */
+
+.popular-top {
+  min-height: 58px;
+
+  display: flex;
+
+  align-items: flex-start;
+
+  justify-content: space-between;
+
+  gap: 12px;
+
+  position: relative;
+
+  z-index: 3;
+}
+
+.popular-icon {
+  width: 58px;
+
+  height: 58px;
+
+  flex: 0 0 58px;
+
+  display: grid;
+
+  place-items: center;
+
+  border-radius: 16px;
+}
+
+.popular-icon svg {
+  width: 27px;
+
+  height: 27px;
+}
+
+.popular-top > span {
+  padding: 9px 15px;
+
+  border-radius: 999px;
+
+  font-size: 15px;
+
+  font-weight: 900;
+
+  line-height: 1.2;
+
+  white-space: nowrap;
+}
+
+/* =========================================================
+
+
+
+   CARD COLORS
+
+
+
+\\========================================================= */
+
+.blue .popular-icon {
+  color: #1671c8;
+
+  background: #FAF8F5;
+}
+
+.blue .popular-top > span {
+  color: #1671c8;
+
+  background: #FAF8F5;
+}
+
+.green .popular-icon {
+  color: #1671c8;
+
+  background: #FAF8F5;
+}
+
+.green .popular-top > span {
+  color: #1671c8;
+
+  background: #FAF8F5;
+}
+
+.purple .popular-icon {
+  color: #1671c8;
+
+  background: #FAF8F5;
+}
+
+.purple .popular-top > span {
+  color: #1671c8;
+
+  background: #FAF8F5;
+}
+
+.yellow .popular-icon {
+  color: #FAF8F5;
+
+  background: #FAF8F5;
+}
+
+.yellow .popular-top > span {
+  color: #0F2A3D;
+
+  background: #FAF8F5;
+}
+
+.pink .popular-icon {
+  color: #0F2A3D;
+
+  background: #FAF8F5;
+}
+
+.pink .popular-top > span {
+  color: #0F2A3D;
+
+  background: #FAF8F5;
+}
+
+.mint .popular-icon {
+  color: #1671c8;
+
+  background: #FAF8F5;
+}
+
+.mint .popular-top > span {
+  color: #1671c8;
+
+  background: #FAF8F5;
+}
+
+/* =========================================================
+
+
+
+   MAIN COURSE CONTENT
+
+
+
+\\========================================================= */
+
+.popular-main {
+  min-height: 165px;
+
+  display: grid;
+
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+
+  gap: 10px;
+
+  align-items: center;
+
+  position: relative;
+
+  z-index: 2;
+
+  flex: 1;
+
+  margin-top: 8px;
+}
+
+.popular-copy {
+  min-width: 0;
+}
+
+.popular-copy h3 {
+  margin: 0 0 9px;
+
+  color: #0F2A3D;
+
+  font-size: 27px;
+
+  font-weight: 900;
+
+  line-height: 1.15;
+
+  letter-spacing: -0.03em;
+
+  overflow-wrap: break-word;
+}
+
+.popular-copy p {
+  margin: 0;
+
+  color: #1671c8;
+
+  font-size: 16px;
+
+  line-height: 1.55;
+}
+
+/* =========================================================
+
+
+
+   COURSE IMAGE
+
+
+
+\\========================================================= */
+
+.popular-image {
+  height: 155px;
+
+  display: grid;
+
+  place-items: center;
+
+  min-width: 0;
+}
+
+.popular-image img {
+  width: 100%;
+
+  max-width: 225px;
+
+  height: 150px;
+
+  object-fit: contain;
+
+  mix-blend-mode: multiply;
+
+  transition: transform 0.35s ease;
+}
+
+.popular-card:hover .popular-image img {
+  transform: scale(1.08) rotate(-2deg);
+}
+
+/* =========================================================
+
+
+
+   COURSE META
+
+
+
+\\========================================================= */
+
+.popular-meta {
+  display: grid;
+
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  gap: 9px;
+
+  margin-top: 13px;
+
+  position: relative;
+
+  z-index: 3;
+}
+
+.popular-meta span {
+  min-width: 0;
+
+  min-height: 50px;
+
+  padding: 0 8px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 6px;
+
+  border-radius: 11px;
+
+  background: #FAF8F5;
+
+  color: #0F2A3D;
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  line-height: 1.25;
+
+  white-space: nowrap;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+}
+
+.popular-meta svg {
+  width: 17px;
+
+  height: 17px;
+
+  flex: 0 0 auto;
+
+  color: #1671c8;
+}
+
+/* =========================================================
+
+
+
+   ACTION BUTTONS
+
+
+
+\\========================================================= */
+
+.popular-actions {
+  display: flex;
+
+  gap: 11px;
+
+  margin-top: 16px;
+
+  position: relative;
+
+  z-index: 3;
+}
+
+.popular-actions a {
+  height: 50px;
+
+  flex: 1;
+
+  min-width: 0;
+
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 7px;
+
+  padding: 0 12px;
+
+  border-radius: 12px;
+
+  text-decoration: none;
+
+  font-size: 15px;
+
+  font-weight: 900;
+
+  white-space: nowrap;
+
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+
+.popular-actions a:first-child {
+  color: #1671c8;
+
+  background: #FAF8F5;
+}
+
+.popular-actions a:last-child {
+  color: #0F2A3D;
+
+  background: #FAF8F5;
+}
+
+.popular-actions a:hover {
+  transform: translateY(-2px);
+}
+
+.popular-actions svg {
+  width: 17px;
+
+  height: 17px;
+
+  flex: 0 0 auto;
+}
+
+/* =========================================================
+
+
+
+   LARGE TABLET
+
+
+
+\\========================================================= */
+
+@media (max-width: 1200px) {
+  .popular-container {
+    width: calc(100% - 36px);
+  }
+
+  .popular-grid {
+    gap: 18px;
+  }
+
+  .popular-card {
+    padding: 21px;
+  }
+
+  .popular-copy h3 {
+    font-size: 25px;
+  }
+
+  .popular-copy p {
+    font-size: 15px;
+  }
+
+  .popular-meta span {
+    font-size: 13px;
+  }
+
+  .popular-actions a {
+    font-size: 14px;
+  }
+}
+
+/* =========================================================
+
+
+
+   TABLET
+
+
+
+\\========================================================= */
+
+@media (max-width: 1000px) {
+  .popular-learning {
+    padding: 60px 0 65px;
+  }
+
+  .popular-container {
+    width: calc(100% - 32px);
+  }
+
+  .popular-heading h2 {
+    font-size: 46px;
+  }
+
+  .popular-heading p {
+    font-size: 17px;
+  }
+
+  .popular-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 18px;
+  }
+
+  .popular-card {
+    min-height: 380px;
+
+    padding: 20px;
+  }
+
+  .popular-main {
+    grid-template-columns: minmax(0, 1fr) 0.9fr;
+
+    gap: 8px;
+  }
+
+  .popular-copy h3 {
+    font-size: 24px;
+  }
+
+  .popular-copy p {
+    font-size: 15px;
+  }
+
+  .popular-image {
+    height: 145px;
+  }
+
+  .popular-image img {
+    height: 140px;
+  }
+
+  .popular-meta span {
+    font-size: 13px;
+  }
+
+  .popular-actions a {
+    height: 48px;
+
+    font-size: 14px;
+  }
+}
+
+/* =========================================================
+
+
+
+   MOBILE
+
+
+
+\\========================================================= */
+
+@media (max-width: 700px) {
+  .popular-learning {
+    padding: 50px 0 55px;
+  }
+
+  .popular-container {
+    width: calc(100% - 28px);
+  }
+
+  /* -------------------------------
+
+
+
+     HEADING
+
+
+
+  ------------------------------- */
+
+  .popular-heading {
+    margin-bottom: 26px;
+  }
+
+  .popular-heading > span {
+    font-size: 15px;
+
+    letter-spacing: 0.14em;
+  }
+
+  .popular-heading h2 {
+    margin: 9px 0 12px;
+
+    font-size: 39px;
+
+    line-height: 1.08;
+  }
+
+  .popular-heading p {
+    font-size: 16px;
+
+    line-height: 1.55;
+  }
+
+  /* -------------------------------
+
+
+
+     GRID
+
+
+
+  ------------------------------- */
+
+  .popular-grid {
+    grid-template-columns: 1fr;
+
+    gap: 17px;
+  }
+
+  /* -------------------------------
+
+
+
+     CARD
+
+
+
+  ------------------------------- */
+
+  .popular-card {
+    min-height: 0;
+
+    padding: 19px;
+
+    border-radius: 19px;
+  }
+
+  /* -------------------------------
+
+
+
+     TOP
+
+
+
+  ------------------------------- */
+
+  .popular-top {
+    min-height: 53px;
+
+    gap: 10px;
+  }
+
+  .popular-icon {
+    width: 53px;
+
+    height: 53px;
+
+    flex-basis: 53px;
+
+    border-radius: 14px;
+  }
+
+  .popular-icon svg {
+    width: 25px;
+
+    height: 25px;
+  }
+
+  .popular-top > span {
+    padding: 8px 13px;
+
+    font-size: 14px;
+  }
+
+  /* -------------------------------
+
+
+
+     CONTENT
+
+
+
+  ------------------------------- */
+
+  .popular-main {
+    grid-template-columns: minmax(0, 1fr) 0.82fr;
+
+    gap: 12px;
+
+    margin-top: 10px;
+  }
+
+  .popular-copy h3 {
+    margin-bottom: 8px;
+
+    font-size: 24px;
+
+    line-height: 1.18;
+  }
+
+  .popular-copy p {
+    font-size: 15px;
+
+    line-height: 1.55;
+  }
+
+  /* -------------------------------
+
+
+
+     IMAGE
+
+
+
+  ------------------------------- */
+
+  .popular-image {
+    height: 130px;
+  }
+
+  .popular-image img {
+    max-width: 180px;
+
+    height: 125px;
+  }
+
+  /* -------------------------------
+
+
+
+     META
+
+
+
+  ------------------------------- */
+
+  .popular-meta {
+    gap: 8px;
+
+    margin-top: 14px;
+  }
+
+  .popular-meta span {
+    min-height: 47px;
+
+    padding: 0 6px;
+
+    gap: 5px;
+
+    font-size: 13px;
+  }
+
+  .popular-meta svg {
+    width: 15px;
+
+    height: 15px;
+  }
+
+  /* -------------------------------
+
+
+
+     BUTTONS
+
+
+
+  ------------------------------- */
+
+  .popular-actions {
+    gap: 9px;
+
+    margin-top: 14px;
+  }
+
+  .popular-actions a {
+    height: 48px;
+
+    padding: 0 9px;
+
+    border-radius: 11px;
+
+    font-size: 14px;
+
+    gap: 6px;
+  }
+
+  .popular-actions svg {
+    width: 15px;
+
+    height: 15px;
+  }
+}
+
+/* =========================================================
+
+
+
+   SMALL MOBILE
+
+
+
+\\========================================================= */
+
+@media (max-width: 480px) {
+  .popular-learning {
+    padding: 45px 0 50px;
+  }
+
+  .popular-container {
+    width: calc(100% - 22px);
+  }
+
+  /* -------------------------------
+
+
+
+     HEADING
+
+
+
+  ------------------------------- */
+
+  .popular-heading {
+    margin-bottom: 23px;
+  }
+
+  .popular-heading > span {
+    font-size: 13px;
+
+    letter-spacing: 0.12em;
+  }
+
+  .popular-heading h2 {
+    font-size: 34px;
+
+    line-height: 1.08;
+  }
+
+  .popular-heading p {
+    font-size: 15px;
+
+    line-height: 1.55;
+  }
+
+  /* -------------------------------
+
+
+
+     CARD
+
+
+
+  ------------------------------- */
+
+  .popular-grid {
+    gap: 15px;
+  }
+
+  .popular-card {
+    padding: 17px;
+
+    border-radius: 18px;
+  }
+
+  /* -------------------------------
+
+
+
+     TOP
+
+
+
+  ------------------------------- */
+
+  .popular-top {
+    min-height: 50px;
+  }
+
+  .popular-icon {
+    width: 50px;
+
+    height: 50px;
+
+    flex-basis: 50px;
+  }
+
+  .popular-icon svg {
+    width: 23px;
+
+    height: 23px;
+  }
+
+  .popular-top > span {
+    padding: 8px 11px;
+
+    font-size: 13px;
+  }
+
+  /* -------------------------------
+
+
+
+     CONTENT
+
+
+
+  ------------------------------- */
+
+  .popular-main {
+    grid-template-columns: minmax(0, 1fr) 120px;
+
+    gap: 9px;
+
+    margin-top: 9px;
+  }
+
+  .popular-copy h3 {
+    font-size: 22px;
+
+    line-height: 1.18;
+  }
+
+  .popular-copy p {
+    font-size: 14px;
+
+    line-height: 1.5;
+  }
+
+  /* -------------------------------
+
+
+
+     IMAGE
+
+
+
+  ------------------------------- */
+
+  .popular-image {
+    height: 115px;
+  }
+
+  .popular-image img {
+    max-width: 120px;
+
+    height: 110px;
+  }
+
+  /* -------------------------------
+
+
+
+     META
+
+
+
+  ------------------------------- */
+
+  .popular-meta {
+    gap: 6px;
+
+    margin-top: 12px;
+  }
+
+  .popular-meta span {
+    min-height: 44px;
+
+    padding: 0 5px;
+
+    gap: 4px;
+
+    font-size: 12px;
+  }
+
+  .popular-meta svg {
+    width: 14px;
+
+    height: 14px;
+  }
+
+  /* -------------------------------
+
+
+
+     BUTTONS
+
+
+
+  ------------------------------- */
+
+  .popular-actions {
+    gap: 8px;
+
+    margin-top: 12px;
+  }
+
+  .popular-actions a {
+    height: 46px;
+
+    padding: 0 7px;
+
+    border-radius: 10px;
+
+    font-size: 13px;
+
+    gap: 5px;
+  }
+
+  .popular-actions svg {
+    width: 14px;
+
+    height: 14px;
+  }
+}
+
+/* =========================================================
+
+
+
+   VERY SMALL MOBILE
+
+
+
+\\========================================================= */
+
+@media (max-width: 360px) {
+  .popular-container {
+    width: calc(100% - 18px);
+  }
+
+  .popular-card {
+    padding: 15px;
+  }
+
+  /* -------------------------------
+
+
+
+     HEADING
+
+
+
+  ------------------------------- */
+
+  .popular-heading > span {
+    font-size: 12px;
+  }
+
+  .popular-heading h2 {
+    font-size: 30px;
+  }
+
+  .popular-heading p {
+    font-size: 14px;
+  }
+
+  /* -------------------------------
+
+
+
+     TOP
+
+
+
+  ------------------------------- */
+
+  .popular-top {
+    min-height: 47px;
+  }
+
+  .popular-icon {
+    width: 47px;
+
+    height: 47px;
+
+    flex-basis: 47px;
+  }
+
+  .popular-icon svg {
+    width: 21px;
+
+    height: 21px;
+  }
+
+  .popular-top > span {
+    padding: 7px 9px;
+
+    font-size: 12px;
+  }
+
+  /* -------------------------------
+
+
+
+     CONTENT
+
+
+
+  ------------------------------- */
+
+  .popular-main {
+    grid-template-columns: minmax(0, 1fr) 105px;
+
+    gap: 7px;
+  }
+
+  .popular-copy h3 {
+    font-size: 20px;
+  }
+
+  .popular-copy p {
+    font-size: 13px;
+
+    line-height: 1.5;
+  }
+
+  /* -------------------------------
+
+
+
+     IMAGE
+
+
+
+  ------------------------------- */
+
+  .popular-image {
+    height: 95px;
+  }
+
+  .popular-image img {
+    max-width: 105px;
+
+    height: 92px;
+  }
+
+  /* -------------------------------
+
+
+
+     META
+
+
+
+  ------------------------------- */
+
+  .popular-meta {
+    gap: 5px;
+  }
+
+  .popular-meta span {
+    min-height: 40px;
+
+    padding: 0 3px;
+
+    gap: 3px;
+
+    font-size: 10.5px;
+  }
+
+  .popular-meta svg {
+    width: 12px;
+
+    height: 12px;
+  }
+
+  /* -------------------------------
+
+
+
+     BUTTONS
+
+
+
+  ------------------------------- */
+
+  .popular-actions {
+    gap: 6px;
+  }
+
+  .popular-actions a {
+    height: 42px;
+
+    padding: 0 5px;
+
+    font-size: 11.5px;
+
+    gap: 4px;
+  }
+
+  .popular-actions svg {
+    width: 13px;
+
+    height: 13px;
+  }
+}
+
+\#popular-learning {
+  scroll-margin-top: 100px;
+}
+
+/* =========================================
+
+
+
+   REVEAL EVERY TIME SECTION ENTERS VIEW
+
+
+
+\\========================================= */
+
+.popular-learning .popular-heading,
+.popular-learning .popular-grid > * {
+  opacity: 0;
+}
+
+/* Reveal heading */
+
+.popular-learning.popular-in-view .popular-heading {
+  animation: popularHeadingReveal 0.7s ease both;
+}
+
+/* Reveal course cards one by one */
+
+.popular-learning.popular-in-view .popular-grid > * {
+  animation: popularCardReveal 0.65s ease both;
+}
+
+.popular-learning.popular-in-view .popular-grid > *:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.popular-learning.popular-in-view .popular-grid > *:nth-child(2) {
+  animation-delay: 0.18s;
+}
+
+.popular-learning.popular-in-view .popular-grid > *:nth-child(3) {
+  animation-delay: 0.26s;
+}
+
+.popular-learning.popular-in-view .popular-grid > *:nth-child(4) {
+  animation-delay: 0.34s;
+}
+
+.popular-learning.popular-in-view .popular-grid > *:nth-child(5) {
+  animation-delay: 0.42s;
+}
+
+.popular-learning.popular-in-view .popular-grid > *:nth-child(6) {
+  animation-delay: 0.5s;
+}
+
+@keyframes popularHeadingReveal {
+  from {
+    opacity: 0;
+
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}
+
+@keyframes popularCardReveal {
+  from {
+    opacity: 0;
+
+    transform: translateY(30px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .popular-learning.popular-in-view .popular-heading,
+  .popular-learning.popular-in-view .popular-grid > * {
+    animation: none;
+
+    opacity: 1;
+
+    transform: none;
+  }
+}
+
+\#popular-learning {
+  scroll-margin-top: 100px;
+}
+
+/* =========================================
+
+
+
+   POPULAR LEARNING SECTION HEADING
+
+
+
+   Match the WHAT WE TEACH reference.
+
+
+
+   Add this block at the END of PopularLearning.css.
+
+
+
+\\========================================= */
+
+.popular-heading {
+  margin-bottom: 34px;
+
+  text-align: center;
+}
+
+.popular-heading .popular-eyebrow {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 18px;
+
+  margin: 0 0 14px;
+
+  color: #1671c8;
+
+  font-size: 19px;
+
+  font-weight: 900;
+
+  letter-spacing: 0.16em;
+
+  line-height: 1;
+
+  text-transform: uppercase;
+}
+
+.popular-heading .popular-eyebrow-line {
+  display: block;
+
+  flex: 0 0 42px;
+
+  width: 42px;
+
+  height: 2px;
+
+  border-radius: 10px;
+
+  background: #FAF8F5;
+}
+
+.popular-heading h2 {
+  width: 100%;
+
+  max-width: 1000px;
+
+  margin: 0 auto;
+
+  color: #0F2A3D;
+
+  font-size: clamp(38px, 4vw, 57px);
+
+  font-weight: 900;
+
+  line-height: 1.04;
+
+  letter-spacing: -0.045em;
+
+  text-align: center;
+
+  overflow-wrap: break-word;
+}
+
+.popular-heading h2 strong {
+  color: #1671c8;
+
+  font-weight: 900;
+}
+
+.popular-heading p {
+  margin: 14px auto 0;
+
+  color: #1671c8;
+
+  font-size: 18px;
+
+  line-height: 1.55;
+}
+
+/* Tablet: retain the reference style while fitting narrower screens. */
+
+@media (max-width: 1000px) {
+  .popular-heading h2 {
+    font-size: clamp(34px, 5vw, 46px);
+  }
+
+  .popular-heading p {
+    font-size: 17px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+  .popular-heading {
+    margin-bottom: 26px;
+  }
+
+  .popular-heading .popular-eyebrow {
+    gap: 10px;
+
+    font-size: 13px;
+
+    letter-spacing: 0.12em;
+  }
+
+  .popular-heading .popular-eyebrow-line {
+    flex-basis: 25px;
+
+    width: 25px;
+  }
+
+  .popular-heading h2 {
+    margin: 0 auto;
+
+    font-size: clamp(30px, 7.8vw, 39px);
+
+    line-height: 1.08;
+
+    letter-spacing: -0.04em;
+  }
+
+  .popular-heading p {
+    margin-top: 12px;
+
+    font-size: 15px;
+
+    line-height: 1.55;
+  }
+}
+
+/* Very narrow phones */
+
+@media (max-width: 360px) {
+  .popular-heading .popular-eyebrow {
+    gap: 7px;
+
+    font-size: 11px;
+
+    letter-spacing: 0.1em;
+  }
+
+  .popular-heading .popular-eyebrow-line {
+    flex-basis: 18px;
+
+    width: 18px;
+  }
+
+  .popular-heading h2 {
+    font-size: 30px;
+  }
+
+  .popular-heading p {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+
+
+
+   PREMIUM COURSE CARDS
+
+
+
+   Existing section alignment and typography
+
+
+
+   remain unchanged.
+
+
+
+\\========================================= */
+
+.popular-card {
+  position: relative;
+
+  isolation: isolate;
+
+  overflow: hidden;
+
+  background: linear-gradient(
+    145deg,
+    #FAF8F5 0%,
+
+    #FAF8F5 100%
+  );
+
+  border: 1px solid #FAF8F5;
+
+  border-radius: 18px;
+
+  box-shadow: 0 10px 28px rgba(22, 113, 200, 0.08);
+
+  transition:
+    box-shadow 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.popular-card:hover {
+  border-color: #FAF8F5;
+
+  box-shadow: 0 18px 38px rgba(22, 113, 200, 0.15);
+
+  transform: translateY(-4px);
+}
+
+/* Course icon */
+
+.popular-card .popular-icon {
+  border: 1px solid rgba(22, 113, 200, 0.15);
+
+  border-radius: 14px;
+
+  box-shadow: 0 4px 12px rgba(22, 113, 200, 0.07);
+}
+
+/* Course level badge */
+
+.popular-card .popular-top > span {
+  border: 1px solid #FAF8F5;
+
+  border-radius: 8px;
+
+  background: #FAF8F5;
+
+  color: #1671c8;
+}
+
+/* Course image — admin image only */
+
+.popular-card .popular-image {
+  overflow: hidden;
+
+  border: 1px solid #FAF8F5;
+
+  border-radius: 12px;
+
+  background: #FAF8F5;
+}
+
+.popular-card .popular-image img {
+  display: block;
+
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: contain;
+
+  transition: transform 0.3s ease;
+}
+
+.popular-card:hover .popular-image img {
+  transform: scale(1.04);
+}
+
+/* Age and duration boxes */
+
+.popular-card .popular-meta > span {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 7px;
+
+  min-width: 0;
+
+  padding: 11px 12px;
+
+  border: 1px solid #FAF8F5;
+
+  border-radius: 9px;
+
+  background: #FAF8F5;
+
+  color: #0F2A3D;
+
+  box-sizing: border-box;
+}
+
+.popular-card .popular-meta > span svg {
+  flex-shrink: 0;
+
+  color: #1671c8;
+}
+
+/* Course fee — no small amount box */
+
+.popular-card .popular-price {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 12px;
+
+  margin-top: 16px;
+
+  padding: 14px 2px;
+
+  border-top: 1px solid #FAF8F5;
+
+  border-bottom: 1px solid #FAF8F5;
+
+  background: transparent;
+}
+
+.popular-card .popular-price-label {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  color: #1671c8;
+
+  font-size: 12px;
+
+  font-weight: 700;
+}
+
+.popular-card .popular-price-label svg {
+  flex-shrink: 0;
+
+  color: #1671c8;
+}
+
+.popular-card .popular-price strong {
+  color: #0F2A3D;
+
+  font-size: 27px;
+
+  font-weight: 900;
+
+  line-height: 1.2;
+
+  overflow-wrap: anywhere;
+
+  text-align: right;
+}
+
+/* Action buttons */
+
+.popular-card .popular-actions > a,
+.popular-card .popular-actions > button {
+  min-height: 48px;
+
+  border-radius: 10px;
+
+  font-family: inherit;
+
+  font-weight: 800;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
+}
+
+/* View details */
+
+.popular-card .popular-actions > a {
+  border: 1px solid #FAF8F5;
+
+  background: #FAF8F5;
+
+  color: #1671c8;
+}
+
+.popular-card .popular-actions > a:hover {
+  border-color: #1671c8;
+
+  background: #1671c8;
+
+  color: #FAF8F5;
+
+  box-shadow: 0 6px 15px rgba(22, 113, 200, 0.2);
+
+  transform: translateY(-2px);
+}
+
+/* Enroll Now — yellow */
+
+.popular-card .popular-actions > button {
+  border: 1px solid #FAF8F5;
+
+  background: linear-gradient(
+    135deg,
+    #FAF8F5 0%,
+
+    #FAF8F5 100%
+  );
+
+  color: #0F2A3D;
+
+  box-shadow: 0 4px 10px rgba(15, 42, 61, 0.13);
+
+  cursor: pointer;
+}
+
+.popular-card .popular-actions > button:hover {
+  border-color: #FAF8F5;
+
+  background: linear-gradient(
+    135deg,
+    #FAF8F5 0%,
+
+    #FAF8F5 100%
+  );
+
+  color: #0F2A3D;
+
+  box-shadow: 0 7px 16px rgba(15, 42, 61, 0.24);
+
+  transform: translateY(-2px);
+}
+
+/* Keyboard accessibility */
+
+.popular-card .popular-actions > a:focus-visible,
+.popular-card .popular-actions > button:focus-visible {
+  outline: 3px solid #FAF8F5;
+
+  outline-offset: 3px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .popular-card .popular-price {
+    gap: 10px;
+
+    padding: 12px 2px;
+  }
+
+  .popular-card .popular-price strong {
+    font-size: 24px;
+  }
+
+  .popular-card .popular-actions > a,
+  .popular-card .popular-actions > button {
+    min-height: 46px;
+  }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .popular-card,
+  .popular-card .popular-image img,
+  .popular-card .popular-actions > a,
+  .popular-card .popular-actions > button {
+    transition: none;
+  }
+}
+
+/* =========================================================
+
+   COURSE CARD LAYOUT UPDATE
+
+   Age and duration occupy equal-width, full-width columns.
+
+   Card heights remain consistent across each grid.
+
+\========================================================= */
+
+.popular-header-row {
+  position: relative;
+
+  width: 100%;
+}
+
+.popular-header-row .popular-heading {
+  width: 100%;
+
+  margin-bottom: 34px;
+}
+
+.popular-explore-link {
+  position: absolute;
+
+  top: 6px;
+
+  right: 0;
+
+  z-index: 4;
+
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 7px;
+
+  color: #1671c8;
+
+  font-size: 15px;
+
+  font-weight: 800;
+
+  text-decoration: none;
+
+  white-space: nowrap;
+
+  transition:
+    color 0.2s ease,
+    gap 0.2s ease;
+}
+
+.popular-explore-link:hover {
+  color: #1671c8;
+
+  gap: 11px;
+}
+
+.popular-explore-link:focus-visible,
+.popular-category-button:focus-visible {
+  outline: 3px solid #FAF8F5;
+
+  outline-offset: 3px;
+}
+
+.popular-category-filter {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  justify-content: center;
+
+  gap: 10px;
+
+  margin: 0 0 28px;
+}
+
+.popular-category-button {
+  min-height: 42px;
+
+  padding: 9px 18px;
+
+  border: 1px solid #FAF8F5;
+
+  border-radius: 999px;
+
+  background: #FAF8F5;
+
+  color: #1671c8;
+
+  font: inherit;
+
+  font-size: 14px;
+
+  font-weight: 800;
+
+  cursor: pointer;
+
+  transition:
+    color 0.2s ease,
+    background 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.popular-category-button:hover,
+.popular-category-button.active {
+  border-color: #1671c8;
+
+  background: #1671c8;
+
+  color: #FAF8F5;
+
+  box-shadow: 0 5px 14px rgba(22, 113, 200, 0.15);
+}
+
+.popular-grid {
+  align-items: stretch;
+
+  grid-auto-rows: 1fr;
+}
+
+.popular-grid > * {
+  min-width: 0;
+
+  height: 100%;
+}
+
+.popular-card {
+  box-sizing: border-box;
+
+  height: 100%;
+
+  min-height: 430px;
+
+  display: flex;
+
+  flex-direction: column;
+}
+
+.popular-card .popular-main {
+  flex: 1 1 auto;
+
+  min-height: 165px;
+}
+
+.popular-card .popular-meta {
+  display: grid;
+
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  gap: 10px;
+
+  width: 100%;
+
+  margin-top: 14px;
+}
+
+.popular-card .popular-meta > .popular-meta-item {
+  box-sizing: border-box;
+
+  display: flex;
+
+  width: 100%;
+
+  min-width: 0;
+
+  min-height: 62px;
+
+  height: 62px;
+
+  padding: 10px 12px;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 9px;
+
+  border: 1px solid #FAF8F5;
+
+  border-radius: 11px;
+
+  background: #FAF8F5;
+
+  color: #0F2A3D;
+
+  font-size: 16px;
+
+  font-weight: 800;
+
+  line-height: 1.25;
+
+  white-space: normal;
+
+  overflow: hidden;
+}
+
+.popular-card .popular-meta > .popular-meta-item > span {
+  display: block;
+
+  min-width: 0;
+
+  min-height: 0;
+
+  padding: 0;
+
+  overflow: hidden;
+
+  background: transparent;
+
+  color: inherit;
+
+  font-size: inherit;
+
+  font-weight: inherit;
+
+  line-height: inherit;
+
+  text-overflow: ellipsis;
+
+  white-space: normal;
+}
+
+.popular-card .popular-meta > .popular-meta-item svg {
+  width: 20px;
+
+  height: 20px;
+
+  flex: 0 0 20px;
+
+  color: #1671c8;
+}
+
+.popular-card .popular-meta.single-meta {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.popular-card .popular-meta.single-meta > .popular-meta-item {
+  grid-column: 1 / -1;
+}
+
+.popular-card .popular-price {
+  flex: 0 0 auto;
+
+  min-height: 62px;
+}
+
+.popular-card .popular-price strong {
+  font-variant-numeric: tabular-nums;
+}
+
+.popular-card .popular-actions {
+  flex: 0 0 auto;
+}
+
+@media (max-width: 1200px) {
+  .popular-explore-link {
+    font-size: 14px;
+  }
+
+  .popular-card {
+    min-height: 430px;
+  }
+
+  .popular-card .popular-meta > .popular-meta-item {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .popular-header-row .popular-heading {
+    padding-top: 22px;
+  }
+
+  .popular-explore-link {
+    top: 0;
+  }
+
+  .popular-card {
+    min-height: 420px;
+  }
+}
+
+@media (max-width: 700px) {
+  .popular-header-row .popular-heading {
+    padding-top: 0;
+
+    margin-bottom: 20px;
+  }
+
+  .popular-explore-link {
+    position: static;
+
+    display: flex;
+
+    width: fit-content;
+
+    margin: -8px 0 22px auto;
+  }
+
+  .popular-card {
+    min-height: 0;
+  }
+
+  .popular-card .popular-main {
+    min-height: 145px;
+  }
+
+  .popular-card .popular-meta {
+    gap: 8px;
+  }
+
+  .popular-card .popular-meta > .popular-meta-item {
+    min-height: 58px;
+
+    height: 58px;
+
+    padding: 8px;
+
+    gap: 7px;
+
+    font-size: 15px;
+  }
+
+  .popular-category-filter {
+    justify-content: flex-start;
+
+    gap: 8px;
+
+    margin-bottom: 22px;
+  }
+
+  .popular-category-button {
+    min-height: 39px;
+
+    padding: 8px 14px;
+
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .popular-card .popular-meta > .popular-meta-item {
+    min-height: 54px;
+
+    height: 54px;
+
+    padding: 7px 6px;
+
+    gap: 5px;
+
+    font-size: 13px;
+  }
+
+  .popular-card .popular-meta > .popular-meta-item svg {
+    width: 17px;
+
+    height: 17px;
+
+    flex-basis: 17px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .popular-explore-link,
+  .popular-category-button {
+    transition: none;
+  }
+}
+
+/* =========================================================
+   HOME PAGE - EXPLORE MORE COURSES LINK
+   Append this block to the END of PopularLearning.css.
+   The link stays as text with an arrow, not a filled button.
+   It sits below the centered heading and aligns with the
+   right edge of the course grid.
+========================================================= */
+
+.popular-header-row.home-page-header {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.popular-header-row.home-page-header .popular-heading {
+  width: 100%;
+  margin-bottom: 14px;
+}
+
+.popular-header-row.home-page-header .popular-explore-link {
+  position: relative;
+  top: auto;
+  right: auto;
+  z-index: 4;
+  align-self: flex-end;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  gap: 10px;
+  margin: -2px 0 20px auto;
+  padding: 8px 2px 8px 14px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #1671c8;
+  font-size: 16px;
+  font-weight: 900;
+  letter-spacing: 0.005em;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: none;
+  transition:
+    color 0.22s ease,
+    gap 0.22s ease,
+    transform 0.22s ease;
+}
+
+.popular-header-row.home-page-header .popular-explore-link::after {
+  content: "";
+  position: absolute;
+  left: 14px;
+  right: 43px;
+  bottom: 2px;
+  height: 2px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #1671c8, #FAF8F5);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.22s ease;
+}
+
+.popular-header-row.home-page-header .popular-explore-link svg {
+  box-sizing: content-box;
+  width: 18px;
+  height: 18px;
+  padding: 8px;
+  border: 1px solid #FAF8F5;
+  border-radius: 50%;
+  background: #FAF8F5;
+  color: #1671c8;
+  transition:
+    color 0.22s ease,
+    background-color 0.22s ease,
+    border-color 0.22s ease,
+    transform 0.22s ease;
+}
+
+.popular-header-row.home-page-header .popular-explore-link:hover {
+  gap: 13px;
+  color: #1671c8;
+  transform: translateY(-1px);
+}
+
+.popular-header-row.home-page-header .popular-explore-link:hover::after {
+  transform: scaleX(1);
+}
+
+.popular-header-row.home-page-header .popular-explore-link:hover svg {
+  border-color: #1671c8;
+  background: #1671c8;
+  color: #FAF8F5;
+  transform: translateX(2px);
+}
+
+.popular-header-row.home-page-header .popular-explore-link:focus-visible {
+  outline: 3px solid #FAF8F5;
+  outline-offset: 4px;
+  border-radius: 5px;
+}
+
+@media (max-width: 700px) {
+  .popular-header-row.home-page-header .popular-heading {
+    margin-bottom: 14px;
+  }
+
+  .popular-header-row.home-page-header .popular-explore-link {
+    align-self: flex-end;
+    margin: -2px 0 18px auto;
+    padding: 6px 1px 6px 10px;
+    gap: 8px;
+    font-size: 14px;
+  }
+
+  .popular-header-row.home-page-header .popular-explore-link svg {
+    width: 15px;
+    height: 15px;
+    padding: 7px;
+  }
+
+  .popular-header-row.home-page-header .popular-explore-link::after {
+    left: 10px;
+    right: 38px;
+  }
+}
+
+@media (max-width: 380px) {
+  .popular-header-row.home-page-header .popular-explore-link {
+    font-size: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .popular-header-row.home-page-header .popular-explore-link,
+  .popular-header-row.home-page-header .popular-explore-link::after,
+  .popular-header-row.home-page-header .popular-explore-link svg {
+    transition: none;
+  }
+}
+
+/* Keep course category buttons visible during the filter state update. */
+.popular-category-filter,
+.popular-category-filter .popular-category-button {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Course-card View Details action: the requested blue fill and #FAF8F5 text. */
+.popular-card .popular-actions > a {
+  border-color: #1671c8;
+  background: #1671c8;
+  color: #FAF8F5;
+}
+
+.popular-card .popular-actions > a:hover {
+  border-color: #1671c8;
+  background: #1671c8;
+  color: #FAF8F5;
+}
+
+.popular-grid {
+  grid-auto-rows: auto;
+  align-items: stretch;
+}
+
+.popular-grid > .home-reveal {
+  display: flex;
+  min-width: 0;
+  height: auto;
+}
+
+.popular-card {
+  width: 100%;
+  min-width: 0;
+  height: auto;
+  min-height: 390px;
+  box-sizing: border-box;
+}
+
+.popular-card .popular-main {
+  min-width: 0;
+  min-height: 145px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.78fr);
+  align-items: center;
+}
+
+.popular-card .popular-copy {
+  min-width: 0;
+}
+
+.popular-card .popular-copy h3,
+.popular-card .popular-copy p {
+  overflow-wrap: anywhere;
+}
+
+.popular-card .popular-copy h3 {
+  font-size: clamp(19px, 1.6vw, 23px);
+}
+
+.popular-card .popular-copy p {
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.popular-card .popular-image {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.popular-card .popular-image img {
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.popular-card .popular-price strong {
+  overflow-wrap: anywhere;
+}
+
+.popular-card .popular-actions > a,
+.popular-card .popular-actions > button {
+  min-width: 0;
+  font-size: 13px;
+}
+
+.home-page .popular-learning .popular-card .popular-actions > button {
+  border: 1px solid #1671c8;
+  background: #1671c8;
+  color: #FAF8F5;
+}
+
+.home-page .popular-learning .popular-card .popular-actions > button:hover {
+  border-color: #1671c8;
+  background: #1671c8;
+  color: #FAF8F5;
+}
+
+@media (max-width: 1000px) {
+  .popular-card {
+    min-height: 390px;
+  }
+}
+
+@media (max-width: 700px) {
+  .popular-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .popular-card {
+    min-height: 0;
+  }
+
+  .popular-card .popular-main {
+    min-height: 130px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .popular-card,
+  .popular-card .popular-image img {
+    transition: none;
+  }
+}
+
+.popular-card {
+  isolation: isolate;
+}
+
+.popular-card::before {
+  position: absolute;
+  z-index: 1;
+  inset: -20% auto -20% -75%;
+  width: 46%;
+  background: linear-gradient(
+    108deg,
+    transparent 12%,
+    rgba(250, 248, 245, 5%) 35%,
+    rgba(250, 248, 245, 46%) 50%,
+    rgba(250, 248, 245, 7%) 65%,
+    transparent 88%
+  );
+  content: "";
+  opacity: 0;
+  pointer-events: none;
+  transform: skewX(-14deg);
+  transition:
+    transform 780ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 240ms ease;
+}
+
+.popular-card > * {
+  position: relative;
+  z-index: 2;
+}
+
+.popular-card:hover::before,
+.popular-card:focus-within::before {
+  opacity: 1;
+  transform: translateX(390%) skewX(-14deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .popular-card::before {
+    display: none;
+    transition: none;
+  }
+}
+
+.popular-card {
+  border: 1px solid rgba(22, 113, 200, 14%);
+  border-radius: 25px 25px 25px 8px;
+  background:
+    linear-gradient(145deg, rgba(250, 248, 245, 98%), rgba(250, 248, 245, 96%)),
+    #FAF8F5;
+  box-shadow:
+    0 18px 42px rgba(15, 42, 61, 8%),
+    inset 0 1px 0 #FAF8F5;
+  transform-style: preserve-3d;
+  transition:
+    border-color 280ms ease,
+    box-shadow 280ms ease,
+    transform 340ms cubic-bezier(0.2, 0.75, 0.25, 1);
+}
+
+.popular-card:hover {
+  transform: perspective(1200px) translateY(-8px) rotateX(1.4deg) rotateY(-0.5deg);
+  border-color: rgba(22, 113, 200, 38%);
+  box-shadow:
+    0 28px 54px rgba(15, 42, 61, 13%),
+    inset 0 1px 0 #FAF8F5;
+}
+
+.popular-card .popular-icon {
+  border: 1px solid rgba(22, 113, 200, 12%);
+  border-radius: 16px;
+  background: rgba(22, 113, 200, 9%);
+  color: #1671c8;
+  transform: translateZ(18px);
+  transition: transform 280ms ease, background-color 280ms ease;
+}
+
+.popular-card:hover .popular-icon {
+  transform: translateZ(25px) rotate(-5deg);
+  background: rgba(22, 113, 200, 13%);
+}
+
+.popular-card .popular-top > span {
+  border: 1px solid rgba(22, 113, 200, 14%);
+  border-radius: 999px;
+  background: rgba(22, 113, 200, 7%);
+  color: #1671c8;
+}
+
+.popular-card .popular-copy h3 {
+  color: #0F2A3D;
+  letter-spacing: -0.035em;
+}
+
+.popular-card .popular-copy p {
+  color: #1671c8;
+}
+
+.popular-card .popular-meta > .popular-meta-item {
+  border-color: rgba(22, 113, 200, 12%);
+  border-radius: 12px;
+  background: rgba(22, 113, 200, 5%);
+  color: #0F2A3D;
+}
+
+.popular-card .popular-meta > .popular-meta-item svg,
+.popular-card .popular-price-label svg {
+  color: #1671c8;
+}
+
+.popular-card .popular-price {
+  border-top: 1px solid rgba(15, 42, 61, 9%);
+  border-bottom: 1px solid rgba(15, 42, 61, 9%);
+}
+
+.popular-card .popular-price-label,
+.popular-card .popular-price strong {
+  color: #0F2A3D;
+}
+
+.popular-card .popular-price strong {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.035em;
+}
+
+.popular-card .popular-actions > a,
+.popular-card .popular-actions > button {
+  border-radius: 11px;
+  transition:
+    background-color 220ms ease,
+    border-color 220ms ease,
+    box-shadow 220ms ease,
+    transform 220ms ease;
+}
+
+.popular-card .popular-actions > a {
+  border-color: #1671c8;
+  background: #1671c8;
+  color: #FAF8F5;
+  box-shadow: 0 7px 16px rgba(22, 113, 200, 15%);
+}
+
+.popular-card .popular-actions > a:hover {
+  border-color: #1671c8;
+  background: #1671c8;
+  box-shadow: 0 10px 20px rgba(22, 113, 200, 22%);
+}
+
+.popular-card .popular-actions > button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid rgba(22, 113, 200, 18%);
+  background: #FAF8F5;
+  color: #1671c8;
+  line-height: 1;
+}
+
+.popular-card .popular-actions > button > svg {
+  display: block;
+  flex: 0 0 auto;
+  align-self: center;
+}
+
+.popular-card .popular-actions > button > span {
+  display: inline-flex;
+  align-items: center;
+  line-height: 1;
+}
+
+.popular-card .popular-actions > button:hover {
+  border-color: #1671c8;
+  background: rgba(22, 113, 200, 6%);
+}
+
+.home-page .popular-learning .popular-grid {
+  align-items: stretch;
+  grid-auto-rows: 1fr;
+  perspective: 1400px;
+  perspective-origin: center;
+}
+
+.home-page .popular-learning .popular-grid > .home-reveal {
+  height: 100%;
+}
+
+.home-page .popular-learning .popular-grid > .home-reveal:nth-child(1),
+.home-page .popular-learning .popular-grid > .home-reveal:nth-child(3) {
+  position: relative;
+  z-index: 1;
+}
+
+.home-page .popular-learning .popular-grid > .home-reveal:nth-child(2) {
+  position: relative;
+  z-index: 2;
+}
+
+.home-page .popular-learning .popular-grid .popular-card {
+  height: 100%;
+}
+
+.home-page .popular-learning .popular-grid > .home-reveal:nth-child(1) .popular-card {
+  transform: perspective(1200px) rotateY(1.5deg);
+}
+
+.home-page .popular-learning .popular-grid > .home-reveal:nth-child(2) .popular-card {
+  transform: perspective(1200px) translateZ(8px);
+}
+
+.home-page .popular-learning .popular-grid > .home-reveal:nth-child(3) .popular-card {
+  transform: perspective(1200px) rotateY(-1.5deg);
+}
+
+.home-page .popular-learning .popular-grid > .home-reveal:nth-child(1) .popular-card:hover {
+  transform: perspective(1200px) rotateY(1.5deg) translateY(-6px);
+}
+
+.home-page .popular-learning .popular-grid > .home-reveal:nth-child(2) .popular-card:hover {
+  transform: perspective(1200px) translateY(-6px) translateZ(8px);
+}
+
+.home-page .popular-learning .popular-grid > .home-reveal:nth-child(3) .popular-card:hover {
+  transform: perspective(1200px) rotateY(-1.5deg) translateY(-6px);
+}
+
+@media (max-width: 1000px) {
+  .home-page .popular-learning .popular-grid > .home-reveal .popular-card,
+  .home-page .popular-learning .popular-grid > .home-reveal .popular-card:hover {
+    transform: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .popular-card,
+  .popular-card:hover {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .popular-card,
+  .popular-card:hover,
+  .home-page .popular-learning .popular-grid > .home-reveal .popular-card,
+  .home-page .popular-learning .popular-grid > .home-reveal .popular-card:hover,
+  .popular-card .popular-icon,
+  .popular-card:hover .popular-icon,
+  .popular-card .popular-actions > a,
+  .popular-card .popular-actions > button {
+    transform: none;
+    transition: none;
+  }
+}
+
+/* 3D Stacked Coverflow Carousel */
+.popular-carousel-shell {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  padding: 12px 0 16px;
+}
+
+.popular-carousel-stage {
+  position: relative;
+  width: 100%;
+  height: 540px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1200px;
+  overflow: hidden;
+}
+
+.popular-carousel-item {
+  position: absolute;
+  width: min(370px, calc(100% - 84px));
+  transition:
+    transform 480ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 420ms ease,
+    box-shadow 420ms ease;
+  will-change: transform, opacity;
+}
+
+.popular-carousel-item .popular-card {
+  width: 100%;
+  margin: 0;
+  box-shadow: 0 18px 42px rgba(15, 42, 61, 0.12);
+}
+
+.popular-carousel-item.is-center {
+  transform: translateX(0) scale(1);
+  z-index: 5;
+  opacity: 1;
+}
+
+.popular-carousel-item.is-left-1 {
+  transform: translateX(-54%) scale(0.87);
+  z-index: 4;
+  opacity: 0.9;
+  cursor: pointer;
+}
+
+.popular-carousel-item.is-right-1 {
+  transform: translateX(54%) scale(0.87);
+  z-index: 4;
+  opacity: 0.9;
+  cursor: pointer;
+}
+
+.popular-carousel-item.is-left-2 {
+  transform: translateX(-98%) scale(0.75);
+  z-index: 3;
+  opacity: 0.65;
+  cursor: pointer;
+}
+
+.popular-carousel-item.is-right-2 {
+  transform: translateX(98%) scale(0.75);
+  z-index: 3;
+  opacity: 0.65;
+  cursor: pointer;
+}
+
+.popular-carousel-item.is-hidden {
+  transform: scale(0.65);
+  z-index: 1;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.popular-carousel-nav {
+  position: absolute;
+  top: 50%;
+  z-index: 10;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(15, 42, 61, 0.14);
+  background: #FAF8F5;
+  color: #0F2A3D;
+  cursor: pointer;
+  box-shadow: 0 8px 22px rgba(15, 42, 61, 0.12);
+  transition:
+    transform 240ms ease,
+    background-color 240ms ease,
+    color 240ms ease,
+    border-color 240ms ease;
+}
+
+.popular-carousel-nav:hover {
+  background: #1671c8;
+  border-color: #1671c8;
+  color: #FAF8F5;
+  transform: translateY(-50%) scale(1.06);
+}
+
+.popular-carousel-nav.is-prev {
+  left: 8px;
+}
+
+.popular-carousel-nav.is-next {
+  right: 8px;
+}
+
+.popular-carousel-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.popular-carousel-dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(15, 42, 61, 0.2);
+  cursor: pointer;
+  transition: width 260ms ease, background-color 260ms ease;
+}
+
+.popular-carousel-dot.is-active {
+  width: 22px;
+  background: #1671c8;
+}
+
+@media (max-width: 768px) {
+  .popular-carousel-stage {
+    height: 520px;
+  }
+
+  .popular-carousel-item.is-left-1 {
+    transform: translateX(-32%) scale(0.88);
+  }
+
+  .popular-carousel-item.is-right-1 {
+    transform: translateX(32%) scale(0.88);
+  }
+
+  .popular-carousel-item.is-left-2,
+  .popular-carousel-item.is-right-2 {
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+
+/* Enhanced Premium Course Card UI */
+.popular-grid .popular-card {
+  border-radius: 22px;
+  border: 1px solid rgba(15, 42, 61, 0.08);
+  background: #FAF8F5;
+  box-shadow:
+    0 12px 30px rgba(15, 42, 61, 0.06),
+    0 2px 6px rgba(15, 42, 61, 0.03);
+  transition:
+    transform 320ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 320ms ease,
+    border-color 320ms ease;
+}
+
+.popular-grid .popular-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(22, 113, 200, 0.32);
+  box-shadow:
+    0 22px 46px rgba(15, 42, 61, 0.11),
+    0 4px 12px rgba(22, 113, 200, 0.08);
+}
+
+.popular-grid .popular-card .popular-icon {
+  background: rgba(22, 113, 200, 0.1);
+  color: #1671c8;
+  transition: background-color 280ms ease, color 280ms ease;
+}
+
+.popular-grid .popular-card:hover .popular-icon {
+  background: #1671c8;
+  color: #FAF8F5;
+}

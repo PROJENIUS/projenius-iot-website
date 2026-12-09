@@ -1,0 +1,199 @@
+/*
+ * FILE: animations.css
+ * PATH: website-frontend/src/styles/animations.css
+ * PROJECT: ProJenius
+ * PURPOSE: Distinct, purposeful card, button, and hero animations with reduced-motion support.
+ */
+
+/* Keyframes */
+@keyframes pj-float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes pj-pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(255, 212, 71, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(255, 212, 71, 0);
+  }
+}
+
+@keyframes ambient-particle-drift {
+  to {
+    background-position: 220px -220px, center;
+  }
+}
+
+@keyframes ambient-particle-glide {
+  to {
+    transform: translate3d(0, -18px, 0);
+    opacity: 0.62;
+  }
+}
+
+@keyframes ambient-circuit-flow {
+  to {
+    stroke-dashoffset: -180;
+  }
+}
+
+/* Subtle floating motion for hero visuals & floating chips */
+.app :is(.hero-visual, .page-hero-visual, .detail-floating-chip, .boc-floating-chip) {
+  animation: pj-float 5.5s ease-in-out infinite;
+}
+
+/* Tactile button sheen sweep on hover */
+.app :is(
+  .pj-btn-primary, .pj-btn-secondary, .primary-btn, .secondary-btn,
+  .page-hero-primary, .page-hero-secondary, .course-hero-primary,
+  .course-hero-secondary, .about-hero-primary, .about-hero-secondary,
+  .cta-button, .course-card-enroll, .footer-whatsapp
+) {
+  position: relative;
+  overflow: hidden;
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 240ms cubic-bezier(0.22, 1, 0.36, 1),
+              background 240ms ease,
+              border-color 240ms ease,
+              color 240ms ease;
+}
+
+.app :is(
+  .pj-btn-primary, .pj-btn-secondary, .primary-btn, .secondary-btn,
+  .page-hero-primary, .page-hero-secondary, .course-hero-primary,
+  .course-hero-secondary, .about-hero-primary, .about-hero-secondary,
+  .cta-button, .course-card-enroll, .footer-whatsapp
+)::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.32), transparent);
+  transform: skewX(-20deg);
+  transition: left 520ms cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+@media (hover: hover) {
+  .app :is(
+    .pj-btn-primary, .pj-btn-secondary, .primary-btn, .secondary-btn,
+    .page-hero-primary, .page-hero-secondary, .course-hero-primary,
+    .course-hero-secondary, .about-hero-primary, .about-hero-secondary,
+    .cta-button, .course-card-enroll, .footer-whatsapp
+  ):hover::after {
+    left: 140%;
+  }
+}
+
+/* A. Course Cards: Subtle 3D perspective depth & image zoom */
+.course-card,
+.pj-course-card {
+  transform-style: preserve-3d;
+  perspective: 900px;
+  transition: transform 280ms var(--ease-out), box-shadow 280ms var(--ease-out), border-color 280ms var(--ease-out);
+}
+
+@media (hover: hover) {
+  .course-card:hover,
+  .pj-course-card:hover {
+    transform: translateY(-6px) rotateX(1.5deg) rotateY(-1.5deg);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--color-blue-border);
+  }
+
+  .course-card:hover img,
+  .pj-course-card:hover img {
+    transform: scale(1.04);
+  }
+}
+
+.course-card img,
+.pj-course-card img {
+  transition: transform 360ms var(--ease-out);
+}
+
+/* B. Product Cards: Depth-based lift */
+.product-card,
+.pj-product-card {
+  transition: transform 260ms var(--ease-out), box-shadow 260ms var(--ease-out);
+}
+
+@media (hover: hover) {
+  .product-card:hover,
+  .pj-product-card:hover {
+    transform: translateY(-5px) scale(1.01);
+    box-shadow: var(--shadow-lg);
+  }
+}
+
+/* C. Blog Cards: Editorial elevation */
+.blog-card {
+  transition: transform 240ms var(--ease-out), box-shadow 240ms var(--ease-out);
+}
+
+@media (hover: hover) {
+  .blog-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+  }
+
+  .blog-card:hover img {
+    transform: scale(1.03);
+  }
+}
+
+.blog-card img {
+  transition: transform 340ms var(--ease-out);
+}
+
+/* D. Pricing Cards: Clean comparison-focused elevation (no rotation) */
+.pricing-card {
+  transition: transform 220ms var(--ease-out), box-shadow 220ms var(--ease-out), border-color 220ms var(--ease-out);
+}
+
+@media (hover: hover) {
+  .pricing-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--color-blue);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-particles,
+  .site-particles::before,
+  .site-particles::after,
+  .site-circuit-art path,
+  .site-tech-float {
+    animation: none !important;
+  }
+
+  .app :is(.hero-visual, .page-hero-visual, .detail-floating-chip, .boc-floating-chip),
+  .course-card,
+  .pj-course-card,
+  .product-card,
+  .pj-product-card,
+  .blog-card,
+  .pricing-card {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+
+  .app :is(
+    .pj-btn-primary, .pj-btn-secondary, .primary-btn, .secondary-btn,
+    .page-hero-primary, .page-hero-secondary, .course-hero-primary,
+    .course-hero-secondary, .about-hero-primary, .about-hero-secondary,
+    .cta-button, .course-card-enroll, .footer-whatsapp
+  )::after {
+    display: none;
+  }
+}

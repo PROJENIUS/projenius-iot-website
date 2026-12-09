@@ -1,0 +1,22 @@
+/*
+ * FILE: Legal.css
+ * PATH: website-frontend/src/pages/Legal/Legal.css
+ * PROJECT: ProJenius Kids
+ * PURPOSE: Legal information page.
+ * RELATED MODULE: Legal
+ * NOTES: Stylesheet; preserve selectors and cascade dependencies when editing.
+ */
+
+ .legal-page {
+  width: min(850px, calc(100% - 36px));
+  margin: 70px auto;
+}
+.legal-page h2 {
+  color: #0F2A3D;
+  font-size: 30px;
+}
+.legal-page p {
+  color: #1671c8;
+  line-height: 1.9;
+  font-size: 14px;
+}

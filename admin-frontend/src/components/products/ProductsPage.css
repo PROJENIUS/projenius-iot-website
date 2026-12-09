@@ -1,0 +1,23 @@
+.product-admin-name {
+  display: grid;
+  gap: 4px;
+}
+
+.product-admin-name strong {
+  color: #1d2e43;
+}
+
+.product-admin-name small {
+  color: #75849a;
+  font-size: 10px;
+}
+
+.product-form {
+  margin-bottom: 24px;
+}
+
+@media (max-width: 650px) {
+  .product-form {
+    padding: 18px;
+  }
+}

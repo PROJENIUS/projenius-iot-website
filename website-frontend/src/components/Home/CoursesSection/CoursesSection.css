@@ -1,0 +1,430 @@
+/*
+ * FILE: CoursesSection.css
+ * PATH: website-frontend/src/components/Home/CoursesSection/CoursesSection.css
+ * PROJECT: ProJenius Kids
+ * PURPOSE: Styles and responsive presentation for the related UI module.
+ * RELATED MODULE: CoursesSection
+ * NOTES: Stylesheet; preserve selectors and cascade dependencies when editing.
+ */
+
+ /* =========================================
+   PROJENIUS PREMIUM COURSES SECTION
+========================================= */
+
+.courses-section {
+  width: 100%;
+  margin-top: 70px;
+  padding: 85px 24px;
+
+  background: #FAF8F5;
+  box-sizing: border-box;
+}
+
+.courses-section-inner {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   COURSE GRID
+========================================= */
+
+.courses-section .course-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 25px;
+
+  width: 100%;
+  margin-top: 38px;
+}
+
+/* Premium card alignment */
+.courses-section .course-grid > .course-card {
+  min-width: 0;
+  height: 100%;
+}
+
+/* =========================================
+   PREMIUM CARD OVERRIDES
+   Works with CourseCard.css
+========================================= */
+
+.courses-section .course-card {
+  background: #FAF8F5;
+  border: 1px solid #FAF8F5;
+  border-radius: 8px;
+
+  box-shadow: 0 6px 24px rgba(15, 42, 61, 0.055);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.courses-section .course-card:hover {
+  transform: translateY(-5px);
+  border-color: #FAF8F5;
+
+  box-shadow: 0 16px 35px rgba(15, 42, 61, 0.12);
+}
+
+/* Image */
+
+.courses-section .course-card-image {
+  height: 215px;
+  border-radius: 0;
+  background: #0F2A3D;
+}
+
+.courses-section .course-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Course title */
+
+.courses-section .course-card-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+
+  padding: 22px;
+  background: #FAF8F5;
+}
+
+.courses-section .course-card-main h3 {
+  color: #0F2A3D;
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.courses-section .course-card-description {
+  color: #1671c8;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Course details */
+
+.courses-section .course-card-details {
+  gap: 9px;
+  margin-bottom: 20px;
+}
+
+.courses-section .course-card-detail {
+  min-width: 0;
+  background: #FAF8F5;
+  border: 1px solid #FAF8F5;
+  border-radius: 4px;
+}
+
+.courses-section .course-card-detail svg {
+  color: #1671c8;
+}
+
+/* Price section */
+
+.courses-section .course-card-bottom {
+  gap: 16px;
+  margin-top: auto;
+  padding-top: 17px;
+
+  border-top: 1px solid #FAF8F5;
+}
+
+.courses-section .course-card-price > span {
+  color: #1671c8;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.courses-section .course-card-price > strong {
+  color: #0F2A3D;
+  font-size: 23px;
+  font-weight: 850;
+}
+
+/* =========================================
+   ACTION BUTTONS
+========================================= */
+
+.courses-section .course-card-actions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 10px;
+  width: 100%;
+}
+
+.courses-section .course-card-view,
+.courses-section .course-card-enroll {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  min-width: 0;
+  min-height: 46px;
+  padding: 11px 9px;
+
+  border: 1px solid transparent;
+  border-radius: 4px;
+
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+
+  box-sizing: border-box;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+/* Blue View Details button */
+
+.courses-section .course-card-view {
+  color: #FAF8F5;
+  background: #1671c8;
+  border-color: #1671c8;
+}
+
+.courses-section .course-card-view:hover {
+  color: #FAF8F5;
+  background: #1671c8;
+  border-color: #1671c8;
+  transform: translateY(-2px);
+}
+
+/* Yellow Enroll Now button */
+
+.courses-section .course-card-enroll {
+  color: #0F2A3D;
+  background: #FAF8F5;
+  border-color: #FAF8F5;
+}
+
+.courses-section .course-card-enroll:hover {
+  color: #0F2A3D;
+  background: #FAF8F5;
+  border-color: #FAF8F5;
+  transform: translateY(-2px);
+}
+
+.courses-section .course-card-enroll svg {
+  flex-shrink: 0;
+}
+
+/* Keyboard accessibility */
+
+.courses-section .course-card-view:focus-visible,
+.courses-section .course-card-enroll:focus-visible,
+.courses-section .courses-view-all a:focus-visible {
+  outline: 3px solid #1671c8;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   VIEW ALL COURSES
+========================================= */
+
+.courses-view-all {
+  display: flex;
+  justify-content: center;
+  margin-top: 38px;
+}
+
+.courses-view-all a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  min-height: 48px;
+  padding: 0 22px;
+
+  color: #0F2A3D;
+  background: #FAF8F5;
+  border: 1px solid #FAF8F5;
+  border-radius: 4px;
+
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+
+  transition:
+    color 0.2s ease,
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.courses-view-all a svg {
+  color: #1671c8;
+  transition: transform 0.2s ease;
+}
+
+.courses-view-all a:hover {
+  color: #FAF8F5;
+  background: #0F2A3D;
+  border-color: #0F2A3D;
+  transform: translateY(-2px);
+}
+
+.courses-view-all a:hover svg {
+  color: #FAF8F5;
+  transform: translateX(3px);
+}
+
+/* =========================================
+   LOADING AND EMPTY STATES
+========================================= */
+
+.course-section-message {
+  grid-column: 1 / -1;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 190px;
+  padding: 30px;
+
+  background: #FAF8F5;
+  border: 1px solid #FAF8F5;
+  border-radius: 6px;
+
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.course-section-message h3 {
+  margin: 0 0 9px;
+
+  color: #0F2A3D;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.course-section-message p {
+  max-width: 500px;
+  margin: 0;
+
+  color: #1671c8;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.course-loader {
+  width: 34px;
+  height: 4px;
+  margin-bottom: 15px;
+
+  background: #1671c8;
+  animation: course-loading 0.8s ease-in-out infinite alternate;
+}
+
+@keyframes course-loading {
+  from {
+    width: 25px;
+    opacity: 0.55;
+  }
+
+  to {
+    width: 65px;
+    opacity: 1;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+  .courses-section {
+    padding: 70px 24px;
+  }
+
+  .courses-section .course-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .courses-section .course-card-image {
+    height: 195px;
+  }
+
+  .courses-section .course-card-content {
+    padding: 19px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .courses-section {
+    margin-top: 45px;
+    padding: 50px 16px;
+  }
+
+  .courses-section .course-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    margin-top: 28px;
+  }
+
+  .courses-section .course-card-image {
+    height: 210px;
+  }
+
+  .courses-section .course-card-content {
+    padding: 19px;
+  }
+
+  .courses-section .course-card-main h3 {
+    font-size: 20px;
+  }
+
+  .courses-section .course-card-actions {
+    gap: 8px;
+  }
+
+  .courses-section .course-card-view,
+  .courses-section .course-card-enroll {
+    min-height: 45px;
+    padding: 10px 7px;
+    font-size: 10px;
+  }
+
+  .courses-view-all {
+    margin-top: 28px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .courses-section .course-card,
+  .courses-section .course-card-image img,
+  .courses-section .course-card-view,
+  .courses-section .course-card-enroll,
+  .courses-section .courses-view-all a,
+  .courses-section .courses-view-all a svg,
+  .course-loader {
+    animation: none;
+    transition: none;
+  }
+}

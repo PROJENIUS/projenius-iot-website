@@ -1,0 +1,13 @@
+/*
+ * FILE: FAQs.css
+ * PATH: website-frontend/src/pages/FAQs/FAQs.css
+ * PROJECT: ProJenius Kids
+ * PURPOSE: Frequently asked questions page.
+ * RELATED MODULE: FAQs
+ * NOTES: Stylesheet; preserve selectors and cascade dependencies when editing.
+ */
+
+ .faqs-page {
+  width: min(1000px, calc(100% - 36px));
+  margin: 80px auto 0;
+}

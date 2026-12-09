@@ -1,0 +1,982 @@
+/*
+ * FILE: ProjectLab.css
+ * PATH: website-frontend/src/components/Home/ProjectLab/ProjectLab.css
+ * PROJECT: ProJenius Kids
+ * PURPOSE: Styles and responsive presentation for the related UI module.
+ * RELATED MODULE: ProjectLab
+ * NOTES: Stylesheet; preserve selectors and cascade dependencies when editing.
+ */
+
+ /* =========================================
+   PROJECT LAB SECTION
+========================================= */
+
+.project-lab {
+  position: relative;
+  overflow: hidden;
+  padding: 60px 0 65px;
+  background: #FAF8F5;
+}
+
+.project-container {
+  position: relative;
+  z-index: 2;
+  width: min(1430px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.project-heading {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.project-heading > span {
+  color: #1671c8;
+  font-size: 15px;
+  font-weight: 900;
+  letter-spacing: 0.18em;
+}
+
+.project-heading h2 {
+  margin: 10px 0;
+  color: #0F2A3D;
+  font-size: clamp(40px, 4.2vw, 56px);
+  line-height: 1.02;
+  letter-spacing: -0.045em;
+}
+
+.project-heading h2 strong {
+  color: #1671c8;
+}
+
+.project-heading p {
+  max-width: 800px;
+  margin: 0 auto;
+  color: #1671c8;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   BACKGROUND DECORATIONS
+========================================= */
+
+.project-decor {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  background: #FAF8F5;
+}
+
+.decor-left {
+  width: 300px;
+  height: 260px;
+  left: -180px;
+  top: 70px;
+}
+
+.decor-right {
+  width: 260px;
+  height: 220px;
+  right: -150px;
+  bottom: 20px;
+  background: #FAF8F5;
+}
+
+/* =========================================
+   PROJECT FILTERS
+========================================= */
+
+.project-filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 14px 0 20px;
+}
+
+.project-filters button {
+  border: 0;
+  padding: 11px 24px;
+  border-radius: 30px;
+  color: #0F2A3D;
+  background: #FAF8F5;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.project-filters button:hover {
+  transform: translateY(-2px);
+  background: #FAF8F5;
+}
+
+.project-filters button.active {
+  color: #FAF8F5;
+  background: #1671c8;
+  box-shadow: 0 9px 20px rgba(22, 113, 200, 0.2);
+}
+
+/* =========================================
+   PROJECT GRID
+========================================= */
+
+.project-grid-home {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+/* =========================================
+   PROJECT CARD
+========================================= */
+
+.project-home-card {
+  height: 100%;
+  padding: 10px 10px 14px;
+  border: 1px solid #FAF8F5;
+  border-radius: 19px;
+  background: #FAF8F5;
+  box-shadow: 0 8px 22px rgba(22, 113, 200, 0.05);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.project-home-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 35px rgba(22, 113, 200, 0.11);
+}
+
+/* =========================================
+   PROJECT IMAGE
+========================================= */
+
+.project-home-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 185px;
+  overflow: hidden;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #FAF8F5, #FAF8F5);
+}
+
+.project-home-art img {
+  width: 88%;
+  height: 175px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  transition: transform 0.4s ease;
+}
+
+.project-home-card:hover .project-home-art img {
+  transform: scale(1.08);
+}
+
+/* =========================================
+   PROJECT ICON
+========================================= */
+
+.project-art-icon {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  color: #1671c8;
+}
+
+.art-2,
+.art-3 {
+  background: linear-gradient(135deg, #FAF8F5, #FAF8F5);
+}
+
+.art-2 .project-art-icon,
+.art-3 .project-art-icon {
+  color: #FAF8F5;
+}
+
+.art-4,
+.art-5 {
+  background: linear-gradient(135deg, #FAF8F5, #FAF8F5);
+}
+
+.art-4 .project-art-icon,
+.art-5 .project-art-icon {
+  color: #1671c8;
+}
+
+.art-6,
+.art-7 {
+  background: linear-gradient(135deg, #FAF8F5, #FAF8F5);
+}
+
+.art-6 .project-art-icon,
+.art-7 .project-art-icon {
+  color: #1671c8;
+}
+
+/* =========================================
+   PROJECT TITLE
+========================================= */
+
+.project-home-card h3 {
+  margin: 11px 7px 5px;
+  color: #0F2A3D;
+  font-size: 18px;
+  line-height: 1.2;
+}
+
+/* =========================================
+   PROJECT DESCRIPTION
+========================================= */
+
+.project-home-card p {
+  min-height: 47px;
+  margin: 0 7px;
+  color: #1671c8;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+/* =========================================
+   VIEW PROJECT LINK
+========================================= */
+
+.project-home-card > a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  height: 44px;
+  margin: 11px 7px 0;
+  border-radius: 11px;
+  color: #1671c8;
+  background: #FAF8F5;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 900;
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+
+.project-home-card > a:hover {
+  transform: translateY(-2px);
+  background: #FAF8F5;
+}
+
+/* =========================================
+   VIEW ALL PROJECTS BUTTON
+========================================= */
+
+.all-projects-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 22px;
+}
+
+.all-projects {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 29px;
+  border-radius: 30px;
+  color: #FAF8F5;
+  background: #1671c8;
+  text-decoration: none;
+  font-weight: 900;
+  box-shadow: 0 12px 25px rgba(22, 113, 200, 0.22);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.all-projects:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 17px 30px rgba(22, 113, 200, 0.28);
+}
+
+/* =========================================
+   REVEAL ANIMATIONS
+   REPLAY WHEN SCROLLING BACK TO THE SECTION
+========================================= */
+
+/* Reset animation when the section leaves view */
+
+.project-lab:not(.project-in-view) .project-heading,
+.project-lab:not(.project-in-view) .project-filters,
+.project-lab:not(.project-in-view) .project-grid-home > *,
+.project-lab:not(.project-in-view) .all-projects-wrap {
+  animation: none;
+  opacity: 0;
+}
+
+/* Reveal heading */
+
+.project-lab.project-in-view .project-heading {
+  animation: projectHeadingReveal 0.7s ease both;
+}
+
+/* Reveal filters */
+
+.project-lab.project-in-view .project-filters {
+  animation: projectHeadingReveal 0.7s ease 0.1s both;
+}
+
+/* Reveal project cards */
+
+.project-lab.project-in-view .project-grid-home > * {
+  animation: projectCardReveal 0.65s ease both;
+}
+
+.project-lab.project-in-view .project-grid-home > *:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.project-lab.project-in-view .project-grid-home > *:nth-child(2) {
+  animation-delay: 0.18s;
+}
+
+.project-lab.project-in-view .project-grid-home > *:nth-child(3) {
+  animation-delay: 0.26s;
+}
+
+.project-lab.project-in-view .project-grid-home > *:nth-child(4) {
+  animation-delay: 0.34s;
+}
+
+.project-lab.project-in-view .project-grid-home > *:nth-child(5) {
+  animation-delay: 0.42s;
+}
+
+.project-lab.project-in-view .project-grid-home > *:nth-child(6) {
+  animation-delay: 0.5s;
+}
+
+.project-lab.project-in-view .project-grid-home > *:nth-child(7) {
+  animation-delay: 0.58s;
+}
+
+.project-lab.project-in-view .project-grid-home > *:nth-child(8) {
+  animation-delay: 0.66s;
+}
+
+/* Reveal bottom button */
+
+.project-lab.project-in-view .all-projects-wrap {
+  animation: projectCardReveal 0.65s ease 0.5s both;
+}
+
+/* =========================================
+   KEYFRAMES
+========================================= */
+
+@keyframes projectHeadingReveal {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes projectCardReveal {
+  from {
+    opacity: 0;
+    transform: translateY(28px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1050px) {
+  .project-grid-home {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+  .project-lab {
+    padding: 45px 0 50px;
+  }
+
+  .project-container {
+    width: calc(100% - 28px);
+  }
+
+  .project-heading {
+    margin-bottom: 20px;
+  }
+
+  .project-heading > span {
+    font-size: 12px;
+  }
+
+  .project-heading h2 {
+    font-size: 38px;
+  }
+
+  .project-heading p {
+    font-size: 14px;
+  }
+
+  .project-grid-home {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .project-filters {
+    gap: 7px;
+  }
+
+  .project-filters button {
+    padding: 9px 15px;
+    font-size: 12px;
+  }
+
+  .project-home-art {
+    height: 200px;
+  }
+
+  .project-home-art img {
+    height: 190px;
+  }
+
+  .project-home-card p {
+    min-height: auto;
+  }
+
+  .all-projects {
+    padding: 12px 23px;
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .project-lab .project-heading,
+  .project-lab .project-filters,
+  .project-lab .project-grid-home > *,
+  .project-lab .all-projects-wrap {
+    animation: none !important;
+    opacity: 1;
+  }
+
+  .project-home-card {
+    transition: none;
+  }
+
+  .project-home-art img,
+  .project-filters button,
+  .project-home-card > a,
+  .all-projects {
+    transition: none;
+  }
+}
+
+#project-lab {
+  scroll-margin-top: 100px;
+}
+
+/* =========================================
+   PROJECT LAB SECTION HEADING
+   Match the WHAT WE TEACH reference.
+   Append this block to the END of ProjectLab.css.
+========================================= */
+
+.project-heading {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.project-heading .project-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin: 0 0 14px;
+  color: #1671c8;
+  font-size: 19px;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.project-heading .project-eyebrow-line {
+  display: block;
+  flex: 0 0 42px;
+  width: 42px;
+  height: 2px;
+  border-radius: 10px;
+  background: #FAF8F5;
+}
+
+.project-heading h2 {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  color: #0F2A3D;
+  font-size: clamp(38px, 4vw, 57px);
+  font-weight: 900;
+  line-height: 1.04;
+  letter-spacing: -0.045em;
+  text-align: center;
+  overflow-wrap: break-word;
+}
+
+.project-heading h2 strong {
+  color: #1671c8;
+  font-weight: 900;
+}
+
+/* Keep the reference heading responsive on tablets and phones. */
+@media (max-width: 1000px) {
+  .project-heading h2 {
+    font-size: clamp(34px, 5vw, 46px);
+  }
+}
+
+@media (max-width: 600px) {
+  .project-heading .project-eyebrow {
+    gap: 10px;
+    font-size: 13px;
+    letter-spacing: 0.12em;
+  }
+
+  .project-heading .project-eyebrow-line {
+    flex-basis: 25px;
+    width: 25px;
+  }
+
+  .project-heading h2 {
+    font-size: clamp(30px, 7.8vw, 38px);
+    line-height: 1.08;
+    letter-spacing: -0.04em;
+  }
+}
+
+@media (max-width: 360px) {
+  .project-heading .project-eyebrow {
+    gap: 7px;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+  }
+
+  .project-heading .project-eyebrow-line {
+    flex-basis: 18px;
+    width: 18px;
+  }
+
+  .project-heading h2 {
+    font-size: 30px;
+  }
+}
+
+
+/* Category filters must remain visible while the project list changes. */
+.project-lab .project-filters,
+.project-lab:not(.project-in-view) .project-filters {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: none !important;
+  animation: none !important;
+}
+
+.project-lab .project-home-card > a {
+  color: #FAF8F5;
+  background: #0F2A3D;
+}
+
+.project-lab .project-home-card > a:hover {
+  color: #FAF8F5;
+  background: #0F2A3D;
+}
+
+.project-home-no-image {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  min-height: 160px;
+  place-items: center;
+  color: #1671c8;
+  background: linear-gradient(135deg, #FAF8F5, #FAF8F5);
+}
+
+.project-home-category {
+  display: inline-flex;
+  margin: 12px 7px 0;
+  padding: 5px 11px;
+  border-radius: 999px;
+  color: #1671c8;
+  background: #FAF8F5;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.project-grid-home {
+  position: relative;
+  perspective: 1300px;
+  perspective-origin: center;
+}
+
+.project-grid-home > .home-reveal {
+  min-width: 0;
+  transform-style: preserve-3d;
+}
+
+.project-home-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-color: rgba(22, 113, 200, 16%);
+  border-radius: 22px 22px 22px 7px;
+  background: linear-gradient(145deg, #FAF8F5, #FAF8F5);
+  box-shadow:
+    0 16px 38px rgba(15, 42, 61, 7%),
+    inset 0 1px 0 #FAF8F5;
+  transform-style: preserve-3d;
+  transition:
+    border-color 260ms ease,
+    box-shadow 300ms ease,
+    transform 320ms cubic-bezier(0.2, 0.75, 0.25, 1);
+}
+
+.project-home-card::before {
+  position: absolute;
+  z-index: 1;
+  inset: -25% auto -25% -75%;
+  width: 46%;
+  background: linear-gradient(108deg, transparent 10%, rgba(250, 248, 245, 58%) 50%, transparent 90%);
+  content: "";
+  opacity: 0;
+  pointer-events: none;
+  transform: skewX(-15deg);
+  transition:
+    transform 780ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 240ms ease;
+}
+
+.project-home-card > * {
+  position: relative;
+  z-index: 2;
+}
+
+.project-home-card:hover {
+  transform: perspective(1100px) translateY(-8px) rotateX(1.5deg) rotateY(-0.7deg);
+  border-color: rgba(22, 113, 200, 38%);
+  box-shadow: 0 27px 48px rgba(15, 42, 61, 13%);
+}
+
+.project-home-card:hover::before,
+.project-home-card:focus-within::before {
+  opacity: 1;
+  transform: translateX(390%) skewX(-15deg);
+}
+
+.project-home-art,
+.art-2,
+.art-3,
+.art-4,
+.art-5,
+.art-6,
+.art-7 {
+  border: 1px solid rgba(22, 113, 200, 11%);
+  background: linear-gradient(145deg, #FAF8F5, #FAF8F5);
+  transform: translateZ(16px);
+}
+
+.project-art-icon,
+.art-2 .project-art-icon,
+.art-3 .project-art-icon,
+.art-4 .project-art-icon,
+.art-5 .project-art-icon,
+.art-6 .project-art-icon,
+.art-7 .project-art-icon {
+  color: #1671c8;
+}
+
+.project-home-card h3 {
+  color: #0F2A3D;
+}
+
+.project-home-card p {
+  color: #1671c8;
+}
+
+.project-home-card > a {
+  position: relative;
+  z-index: 3;
+  color: #FAF8F5;
+  background: #1671c8;
+}
+
+.project-home-card > a:hover {
+  background: #1671c8;
+}
+
+.project-home-card > a svg,
+.all-projects svg:last-child {
+  transition: transform 220ms ease;
+}
+
+.project-home-card > a:hover svg,
+.all-projects:hover svg:last-child {
+  transform: translateX(4px);
+}
+
+.project-grid-home.project-card-stack {
+  display: block;
+  height: 475px;
+  min-height: 475px;
+  isolation: isolate;
+  overflow: visible;
+  transform-style: preserve-3d;
+}
+
+.project-card-stack .project-stack-card {
+  position: absolute;
+  top: 50%;
+  display: flex;
+  width: min(31%, 420px);
+  height: 88%;
+  min-height: 400px;
+  flex-direction: column;
+  padding: 11px 11px 14px;
+  transform-style: preserve-3d;
+}
+
+.project-card-stack .project-stack-front {
+  left: 50%;
+  z-index: 3;
+  width: min(35%, 450px);
+  transform: translate(-50%, -50%) translateZ(28px);
+}
+
+.project-card-stack .project-stack-front:hover {
+  transform: translate(-50%, -52%) translateZ(38px);
+}
+
+.project-card-stack .project-stack-left {
+  left: 14%;
+  z-index: 1;
+  transform: translateY(-50%) perspective(1100px) rotateY(8deg) scale(0.94);
+}
+
+.project-card-stack .project-stack-left:hover {
+  transform: translateY(-52%) perspective(1100px) rotateY(8deg) scale(0.96);
+}
+
+.project-card-stack .project-stack-right {
+  right: 14%;
+  z-index: 1;
+  transform: translateY(-50%) perspective(1100px) rotateY(-8deg) scale(0.94);
+}
+
+.project-card-stack .project-stack-right:hover {
+  transform: translateY(-52%) perspective(1100px) rotateY(-8deg) scale(0.96);
+}
+
+.project-card-stack .project-stack-card .project-home-art {
+  height: 50%;
+  min-height: 170px;
+  flex: 0 0 50%;
+}
+
+.project-card-stack .project-stack-card h3 {
+  margin-top: 9px;
+}
+
+.project-card-stack .project-stack-card p {
+  min-height: 0;
+  margin-bottom: 5px;
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.project-stack-select {
+  position: absolute !important;
+  z-index: 4 !important;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.project-stack-select:focus-visible {
+  outline: 3px solid #1671c8;
+  outline-offset: -6px;
+}
+
+.project-stack-controls {
+  display: none;
+}
+
+.project-lab.project-in-view .project-grid-home.project-card-stack > .project-stack-card {
+  animation: projectStackFade 540ms ease both;
+}
+
+.project-lab.project-in-view .project-grid-home.project-card-stack > .project-stack-left {
+  animation-delay: 80ms;
+}
+
+.project-lab.project-in-view .project-grid-home.project-card-stack > .project-stack-front {
+  animation-delay: 160ms;
+}
+
+.project-lab.project-in-view .project-grid-home.project-card-stack > .project-stack-right {
+  animation-delay: 240ms;
+}
+
+@keyframes projectStackFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.project-decor.decor-right {
+  background: rgba(22, 113, 200, 8%);
+}
+
+@media (max-width: 1050px) {
+  .project-grid-home.project-card-stack {
+    height: 450px;
+    min-height: 450px;
+  }
+
+  .project-card-stack .project-stack-card {
+    width: 34%;
+  }
+
+  .project-card-stack .project-stack-front {
+    width: 42%;
+  }
+
+  .project-card-stack .project-stack-left {
+    left: 5%;
+  }
+
+  .project-card-stack .project-stack-right {
+    right: 5%;
+  }
+}
+
+@media (max-width: 600px) {
+  .project-grid-home.project-card-stack {
+    height: auto;
+    min-height: 0;
+  }
+
+  .project-card-stack .project-stack-card:not(.project-stack-front) {
+    display: none;
+  }
+
+  .project-card-stack .project-stack-front {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: min(100%, 430px);
+    height: auto;
+    min-height: 410px;
+    margin: 0 auto;
+    transform: none;
+  }
+
+  .project-card-stack .project-stack-front .project-home-art {
+    min-height: 190px;
+  }
+
+  .project-stack-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 15px;
+    color: #0F2A3D;
+    font-size: 12px;
+    font-weight: 750;
+  }
+
+  .project-stack-controls button {
+    display: grid;
+    width: 38px;
+    height: 38px;
+    place-items: center;
+    border: 1px solid rgba(22, 113, 200, 20%);
+    border-radius: 50%;
+    background: #FAF8F5;
+    color: #1671c8;
+    cursor: pointer;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-home-card::before,
+  .project-home-card > a svg,
+  .all-projects svg:last-child {
+    transform: none;
+    transition: none;
+  }
+
+  .project-card-stack .project-stack-front:hover {
+    transform: translate(-50%, -50%) translateZ(28px);
+  }
+
+  .project-card-stack .project-stack-left:hover {
+    transform: translateY(-50%) perspective(1100px) rotateY(8deg) scale(0.94);
+  }
+
+  .project-card-stack .project-stack-right:hover {
+    transform: translateY(-50%) perspective(1100px) rotateY(-8deg) scale(0.94);
+  }
+
+  .project-home-card::before {
+    display: none;
+  }
+
+  .project-card-stack .project-stack-card,
+  .project-card-stack .project-stack-card:hover {
+    transition: none;
+  }
+
+  .project-lab.project-in-view .project-grid-home.project-card-stack > .project-stack-card {
+    animation: none;
+    opacity: 1;
+  }
+}
+
+@media (max-width: 600px) and (prefers-reduced-motion: reduce) {
+  .project-card-stack .project-stack-front:hover {
+    transform: none;
+  }
+}
