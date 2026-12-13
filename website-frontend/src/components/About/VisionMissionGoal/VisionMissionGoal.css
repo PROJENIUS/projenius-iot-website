@@ -57,14 +57,14 @@
   background:
     linear-gradient(
       110deg,
-      #FAF8F5 0%,
-      #FAF8F5 52%,
-      #FAF8F5 100%
+      #F9F6EE 0%,
+      #F9F6EE 52%,
+      #F9F6EE 100%
     );
 
   box-shadow:
     0 12px 35px
-    rgba(22, 113, 200, 0.08);
+    rgba(37, 37, 37, 0.08);
 }
 
 
@@ -224,11 +224,11 @@
   border-radius: 15px;
 
   background:
-    rgba(250, 248, 245, 0.68);
+    rgba(249, 246, 238, 0.68);
 
   box-shadow:
     0 7px 18px
-    rgba(22, 113, 200, 0.07);
+    rgba(37, 37, 37, 0.07);
 }
 
 
@@ -237,17 +237,17 @@
 ========================================================= */
 
 .theme-vision {
-  color: #1671c8;
+  color: #252525;
 }
 
 
 .theme-mission {
-  color: #FAF8F5;
+  color: #F9F6EE;
 }
 
 
 .theme-goal {
-  color: #1671c8;
+  color: #252525;
 }
 
 
@@ -260,7 +260,7 @@
 
   margin: 0 0 14px;
 
-  color: #0F2A3D;
+  color: #252525;
 
   font-size:
     clamp(
@@ -282,7 +282,7 @@
 ========================================================= */
 
 .vmg-content h2 span {
-  color: #1671c8;
+  color: #252525;
 }
 
 
@@ -291,7 +291,7 @@
 ========================================================= */
 
 .vmg-content h2 .purple-text {
-  color: #1671c8;
+  color: #252525;
 }
 
 
@@ -304,7 +304,7 @@
 
   margin: 0;
 
-  color: #1671c8;
+  color: #252525;
 
   font-size: 17px;
 
@@ -361,13 +361,13 @@
 
   border:
     1px solid
-    rgba(250, 248, 245, 0.95);
+    rgba(249, 246, 238, 0.95);
 
   border-radius: 15px;
 
   box-shadow:
     0 7px 18px
-    rgba(22, 113, 200, 0.06);
+    rgba(37, 37, 37, 0.06);
 }
 
 
@@ -389,7 +389,7 @@
   border-radius: 10px;
 
   background:
-    rgba(250, 248, 245, 0.60);
+    rgba(249, 246, 238, 0.60);
 }
 
 
@@ -415,7 +415,7 @@
 .vmg-feature-text strong {
   display: block;
 
-  color: #0F2A3D;
+  color: #252525;
 
   font-size: 15px;
 
@@ -432,7 +432,7 @@
 .vmg-feature-text small {
   display: block;
 
-  color: #1671c8;
+  color: #252525;
 
   font-size: 13px;
 
@@ -448,37 +448,37 @@
 
 .vision-yellow {
   background:
-    rgba(250, 248, 245, 0.94);
+    rgba(249, 246, 238, 0.94);
 }
 
 
 .vision-yellow
 .vmg-feature-icon {
-  color: #FAF8F5;
+  color: #F9F6EE;
 }
 
 
 .vision-purple {
   background:
-    rgba(250, 248, 245, 0.94);
+    rgba(249, 246, 238, 0.94);
 }
 
 
 .vision-purple
 .vmg-feature-icon {
-  color: #1671c8;
+  color: #252525;
 }
 
 
 .vision-green {
   background:
-    rgba(250, 248, 245, 0.94);
+    rgba(249, 246, 238, 0.94);
 }
 
 
 .vision-green
 .vmg-feature-icon {
-  color: #1671c8;
+  color: #252525;
 }
 
 
@@ -488,37 +488,37 @@
 
 .mission-blue {
   background:
-    rgba(250, 248, 245, 0.94);
+    rgba(249, 246, 238, 0.94);
 }
 
 
 .mission-blue
 .vmg-feature-icon {
-  color: #1671c8;
+  color: #252525;
 }
 
 
 .mission-cyan {
   background:
-    rgba(250, 248, 245, 0.94);
+    rgba(249, 246, 238, 0.94);
 }
 
 
 .mission-cyan
 .vmg-feature-icon {
-  color: #1671c8;
+  color: #252525;
 }
 
 
 .mission-orange {
   background:
-    rgba(250, 248, 245, 0.94);
+    rgba(249, 246, 238, 0.94);
 }
 
 
 .mission-orange
 .vmg-feature-icon {
-  color: #FAF8F5;
+  color: #F9F6EE;
 }
 
 
@@ -528,37 +528,37 @@
 
 .goal-purple {
   background:
-    rgba(250, 248, 245, 0.94);
+    rgba(249, 246, 238, 0.94);
 }
 
 
 .goal-purple
 .vmg-feature-icon {
-  color: #1671c8;
+  color: #252525;
 }
 
 
 .goal-blue {
   background:
-    rgba(250, 248, 245, 0.94);
+    rgba(249, 246, 238, 0.94);
 }
 
 
 .goal-blue
 .vmg-feature-icon {
-  color: #1671c8;
+  color: #252525;
 }
 
 
 .goal-yellow {
   background:
-    rgba(250, 248, 245, 0.94);
+    rgba(249, 246, 238, 0.94);
 }
 
 
 .goal-yellow
 .vmg-feature-icon {
-  color: #FAF8F5;
+  color: #F9F6EE;
 }
 
 
@@ -610,7 +610,7 @@
   object-position: center;
 
   /*
-    Blends #FAF8F5 image background
+    Blends #F9F6EE image background
     with the carousel background.
   */
   mix-blend-mode: multiply;
@@ -618,7 +618,7 @@
   filter:
     drop-shadow(
       0 12px 20px
-      rgba(22, 113, 200, 0.06)
+      rgba(37, 37, 37, 0.06)
     );
 
   user-select: none;
@@ -667,13 +667,13 @@
 
   border-radius: 50%;
 
-  color: #1671c8;
+  color: #252525;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 
   box-shadow:
     0 8px 22px
-    rgba(22, 113, 200, 0.10);
+    rgba(37, 37, 37, 0.10);
 
   cursor: pointer;
 
@@ -689,7 +689,7 @@
 
   box-shadow:
     0 12px 25px
-    rgba(22, 113, 200, 0.15);
+    rgba(37, 37, 37, 0.15);
 }
 
 
@@ -739,11 +739,11 @@
 
   border-right:
     2px solid
-    rgba(22, 113, 200, 0.5);
+    rgba(37, 37, 37, 0.5);
 
   background: transparent;
 
-  color: #1671c8;
+  color: #252525;
 
   cursor: pointer;
 
@@ -778,7 +778,7 @@
 ========================================================= */
 
 .vmg-indicator.active {
-  color: #1671c8;
+  color: #252525;
 }
 
 
@@ -796,7 +796,7 @@
 
   border-radius: 10px;
 
-  background: #1671c8;
+  background: #252525;
 }
 
 
@@ -1624,7 +1624,7 @@
   position: relative;
   overflow: hidden;
   cursor: default;
-  border: 1px solid rgba(250, 248, 245, 0.95);
+  border: 1px solid rgba(249, 246, 238, 0.95);
 
   transition:
     transform 0.25s ease,
@@ -1634,8 +1634,8 @@
 
 .vmg-feature:hover {
   transform: translateY(-5px);
-  box-shadow: 0 12px 24px rgba(22, 113, 200, 0.15);
-  border-color: rgba(250, 248, 245, 1);
+  box-shadow: 0 12px 24px rgba(37, 37, 37, 0.15);
+  border-color: rgba(249, 246, 238, 1);
 }
 
 .vmg-feature-icon {
@@ -1646,40 +1646,40 @@
 
 .vmg-feature:hover .vmg-feature-icon {
   transform: scale(1.08);
-  background-color: rgba(250, 248, 245, 0.9);
+  background-color: rgba(249, 246, 238, 0.9);
 }
 
 /* Blue card */
 .vmg-feature.mission-blue:hover,
 .vmg-feature.goal-blue:hover {
-  box-shadow: 0 12px 25px rgba(22, 113, 200, 0.2);
+  box-shadow: 0 12px 25px rgba(37, 37, 37, 0.2);
 }
 
 /* Yellow card */
 .vmg-feature.vision-yellow:hover,
 .vmg-feature.goal-yellow:hover {
-  box-shadow: 0 12px 25px rgba(250, 248, 245, 0.2);
+  box-shadow: 0 12px 25px rgba(249, 246, 238, 0.2);
 }
 
 /* Purple card */
 .vmg-feature.vision-purple:hover,
 .vmg-feature.goal-purple:hover {
-  box-shadow: 0 12px 25px rgba(22, 113, 200, 0.2);
+  box-shadow: 0 12px 25px rgba(37, 37, 37, 0.2);
 }
 
 /* Green card */
 .vmg-feature.vision-green:hover {
-  box-shadow: 0 12px 25px rgba(22, 113, 200, 0.2);
+  box-shadow: 0 12px 25px rgba(37, 37, 37, 0.2);
 }
 
 /* Cyan card */
 .vmg-feature.mission-cyan:hover {
-  box-shadow: 0 12px 25px rgba(22, 113, 200, 0.2);
+  box-shadow: 0 12px 25px rgba(37, 37, 37, 0.2);
 }
 
 /* Orange card */
 .vmg-feature.mission-orange:hover {
-  box-shadow: 0 12px 25px rgba(250, 248, 245, 0.2);
+  box-shadow: 0 12px 25px rgba(249, 246, 238, 0.2);
 }
 
 /* =========================================
@@ -1821,7 +1821,7 @@
 
 /* =========================================================
    VISION / MISSION / GOAL NAVIGATION
-   Each number and label are INSIDE the #0F2A3D tab button.
+   Each number and label are INSIDE the #252525 tab button.
 ========================================================= */
 
 .vision-mission-goal .vmg-navigation {
@@ -1853,7 +1853,7 @@
 }
 
 .vision-mission-goal .vmg-indicator-item {
-  --indicator-accent: #1671c8;
+  --indicator-accent: #252525;
   display: flex;
   flex: 0 0 auto;
   min-width: 112px;
@@ -1870,10 +1870,10 @@
   justify-content: center;
   gap: 5px;
   box-sizing: border-box;
-  border: 1px solid #0F2A3D;
+  border: 1px solid #252525;
   border-radius: 10px;
-  background: #0F2A3D;
-  color: #FAF8F5;
+  background: #252525;
+  color: #F9F6EE;
   font-family: inherit;
   cursor: pointer;
   transition:
@@ -1885,7 +1885,7 @@
 
 .vision-mission-goal .vmg-indicator-number {
   display: block;
-  color: #FAF8F5;
+  color: #F9F6EE;
   font-size: 22px;
   font-weight: 900;
   line-height: 1;
@@ -1899,7 +1899,7 @@
 
 .vision-mission-goal .vmg-indicator-label {
   display: block;
-  color: #FAF8F5;
+  color: #F9F6EE;
   font-size: 12px;
   font-weight: 800;
   line-height: 1.15;
@@ -1938,7 +1938,7 @@
 }
 
 .vision-mission-goal .vmg-indicator-button:hover {
-  background: #0F2A3D;
+  background: #252525;
   border-color: var(--indicator-accent);
   transform: translateY(-2px);
 }
@@ -2043,7 +2043,7 @@
   gap: 18px;
   width: 100%;
   margin: 0 auto 20px;
-  color: #1671c8;
+  color: #252525;
   font-size: 19px;
   font-weight: 900;
   line-height: 1;
@@ -2058,7 +2058,7 @@
   width: 42px;
   height: 2px;
   border-radius: 10px;
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 @media (max-width: 700px) {

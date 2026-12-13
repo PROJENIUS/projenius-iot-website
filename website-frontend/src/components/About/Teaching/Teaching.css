@@ -23,7 +23,7 @@
   width: 100%;
   padding: clamp(42px, 5vw, 68px) 0;
   overflow: hidden;
-  background: linear-gradient(135deg, #FAF8F5 0%, #FAF8F5 48%, #FAF8F5 100%);
+  background: linear-gradient(135deg, #F9F6EE 0%, #F9F6EE 48%, #F9F6EE 100%);
 }
 
 .teaching-decoration {
@@ -39,7 +39,7 @@
   left: -80px;
   width: 260px;
   aspect-ratio: 1;
-  background: rgba(22, 113, 200, 0.16);
+  background: rgba(37, 37, 37, 0.16);
 }
 
 .teaching-decoration-right {
@@ -47,7 +47,7 @@
   right: -95px;
   width: 300px;
   aspect-ratio: 1;
-  background: rgba(250, 248, 245, 0.12);
+  background: rgba(249, 246, 238, 0.12);
 }
 
 .teaching-container {
@@ -71,7 +71,7 @@
   justify-content: center;
   gap: 16px;
   margin-bottom: 15px;
-  color: #1671c8;
+  color: #252525;
   font-size: clamp(12px, 1.15vw, 16px);
   font-weight: 900;
   letter-spacing: 0.16em;
@@ -84,12 +84,12 @@
   height: 2px;
   flex: 0 0 auto;
   border-radius: 10px;
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .teaching-heading h2 {
   margin: 0;
-  color: #0F2A3D;
+  color: #252525;
   font-size: clamp(32px, 4vw, 57px);
   font-weight: 900;
   line-height: 1.08;
@@ -98,7 +98,7 @@
 }
 
 .teaching-heading h2 strong {
-  color: #1671c8;
+  color: #252525;
   font-weight: 900;
 }
 
@@ -117,50 +117,50 @@
   min-height: 285px;
   flex-direction: column;
   overflow: hidden;
-  border: 1px solid rgba(250, 248, 245, 0.78);
+  border: 1px solid rgba(249, 246, 238, 0.78);
   border-radius: 22px;
-  box-shadow: 0 8px 24px rgba(22, 113, 200, 0.08);
+  box-shadow: 0 8px 24px rgba(37, 37, 37, 0.08);
   transition: transform 240ms ease, box-shadow 240ms ease, border-color 240ms ease;
 }
 
 .teaching-card:hover {
   transform: translateY(-5px);
-  border-color: rgba(250, 248, 245, 0.85);
-  box-shadow: 0 16px 32px rgba(22, 113, 200, 0.13);
+  border-color: rgba(249, 246, 238, 0.85);
+  box-shadow: 0 16px 32px rgba(37, 37, 37, 0.13);
 }
 
 /* Card backgrounds */
 
 .teaching-blue {
-  background: linear-gradient(145deg, #FAF8F5, #FAF8F5);
+  background: linear-gradient(145deg, #F9F6EE, #F9F6EE);
 }
 
 .teaching-purple {
-  background: linear-gradient(145deg, #FAF8F5, #FAF8F5);
+  background: linear-gradient(145deg, #F9F6EE, #F9F6EE);
 }
 
 .teaching-cyan {
-  background: linear-gradient(145deg, #FAF8F5, #FAF8F5);
+  background: linear-gradient(145deg, #F9F6EE, #F9F6EE);
 }
 
 .teaching-yellow {
-  background: linear-gradient(145deg, #FAF8F5, #FAF8F5);
+  background: linear-gradient(145deg, #F9F6EE, #F9F6EE);
 }
 
 .teaching-orange {
-  background: linear-gradient(145deg, #FAF8F5, #FAF8F5);
+  background: linear-gradient(145deg, #F9F6EE, #F9F6EE);
 }
 
 .teaching-violet {
-  background: linear-gradient(145deg, #FAF8F5, #FAF8F5);
+  background: linear-gradient(145deg, #F9F6EE, #F9F6EE);
 }
 
 .teaching-pink {
-  background: linear-gradient(145deg, #FAF8F5, #FAF8F5);
+  background: linear-gradient(145deg, #F9F6EE, #F9F6EE);
 }
 
 .teaching-green {
-  background: linear-gradient(145deg, #FAF8F5, #FAF8F5);
+  background: linear-gradient(145deg, #F9F6EE, #F9F6EE);
 }
 
 /* Image */
@@ -209,7 +209,7 @@
 
 .teaching-card h3 {
   margin: 0 0 7px;
-  color: #0F2A3D;
+  color: #252525;
   font-size: clamp(18px, 1.45vw, 22px);
   font-weight: 900;
   line-height: 1.15;
@@ -220,7 +220,7 @@
 .teaching-card p {
   max-width: 270px;
   margin: 0;
-  color: #1671c8;
+  color: #252525;
   font-size: 14px;
   font-weight: 500;
   line-height: 1.45;
@@ -235,11 +235,11 @@
   align-items: center;
   justify-content: center;
   margin-top: 2px;
-  border: 1px solid rgba(250, 248, 245, 0.95);
+  border: 1px solid rgba(249, 246, 238, 0.95);
   border-radius: 50%;
-  color: #1671c8;
-  background: rgba(250, 248, 245, 0.92);
-  box-shadow: 0 5px 14px rgba(22, 113, 200, 0.1);
+  color: #252525;
+  background: rgba(249, 246, 238, 0.92);
+  box-shadow: 0 5px 14px rgba(37, 37, 37, 0.1);
   transition: transform 240ms ease, box-shadow 240ms ease;
 }
 
@@ -257,7 +257,7 @@
 .teaching-card:hover .teaching-arrow,
 .teaching-card:focus-within .teaching-arrow {
   transform: translateX(2px);
-  box-shadow: 0 8px 18px rgba(22, 113, 200, 0.14);
+  box-shadow: 0 8px 18px rgba(37, 37, 37, 0.14);
 }
 
 .teaching-card:hover .teaching-topic-icon {

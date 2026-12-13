@@ -17,33 +17,33 @@
 }
 
 .capability-card {
-  --capability-accent: #1671c8;
+  --capability-accent: #252525;
   position: relative;
   display: flex;
   min-height: 290px;
   flex-direction: column;
   padding: 21px;
   overflow: hidden;
-  border: 1px solid #FAF8F5;
+  border: 1px solid #F9F6EE;
   border-radius: 18px;
   background:
     radial-gradient(circle at 100% 0, color-mix(in srgb, var(--capability-accent) 11%, transparent), transparent 46%),
-    #FAF8F5;
-  box-shadow: 0 12px 34px rgba(15, 42, 61, 6%);
+    #F9F6EE;
+  box-shadow: 0 12px 34px rgba(37, 37, 37, 6%);
 }
 
 .capability-violet {
-  --capability-accent: #1671c8;
+  --capability-accent: #252525;
   border-radius: 28px 14px 28px 14px;
 }
 
 .capability-mint {
-  --capability-accent: #1671c8;
+  --capability-accent: #252525;
   border-radius: 14px 28px 14px 28px;
 }
 
 .capability-amber {
-  --capability-accent: #0F2A3D;
+  --capability-accent: #252525;
   border-radius: 22px 22px 14px 14px;
 }
 
@@ -53,7 +53,7 @@
   height: 46px;
   place-items: center;
   border-radius: 15px;
-  background: color-mix(in srgb, var(--capability-accent) 11%, #FAF8F5);
+  background: color-mix(in srgb, var(--capability-accent) 11%, #F9F6EE);
   color: var(--capability-accent);
 }
 
@@ -61,7 +61,7 @@
   position: absolute;
   top: 38px;
   right: 20px;
-  color: #1671c8;
+  color: #252525;
   font-size: 9px;
   font-weight: 850;
   letter-spacing: 0.12em;
@@ -69,14 +69,14 @@
 
 .capability-card h3 {
   margin: 25px 0 8px;
-  color: #0F2A3D;
+  color: #252525;
   font-size: 19px;
   letter-spacing: -0.025em;
 }
 
 .capability-card p {
   margin: 0 0 18px;
-  color: #1671c8;
+  color: #252525;
   font-size: 12px;
   line-height: 1.65;
 }

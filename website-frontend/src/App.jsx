@@ -17,9 +17,12 @@ import { Cpu, Wifi } from "lucide-react";
 import Reveal from "./components/Home/Reveal.jsx";
 import Navbar from "./components/Navbar/Navbar.jsx";
 import Footer from "./components/Footer/Footer.jsx";
+import EnquireModal from "./components/EnquireModal/EnquireModal.jsx";
 
 import Home from "./pages/Home/Home.jsx";
 import About from "./pages/About/About.jsx";
+import Institutions from "./pages/Institutions/Institutions.jsx";
+import { Blog } from "./pages/Blog/Blog.jsx";
 import Pricing from "./pages/Pricing/Pricing.jsx";
 import FAQs from "./pages/FAQs/FAQs.jsx";
 import Contact from "./pages/Contact/Contact.jsx";
@@ -212,7 +215,6 @@ function App() {
     <div className="app">
       <div className="app-content">
         <div className="site-particles" aria-hidden="true">
-          <div className="site-side-orb" />
           <svg className="site-circuit-art" viewBox="0 0 1600 900" preserveAspectRatio="none">
             <path d="M0 180h168v72h110M1600 150h-160v84h-110M0 710h168v-76h110M1600 690h-168v-78h-110" />
             <circle cx="168" cy="180" r="3" />
@@ -236,6 +238,9 @@ function App() {
           <Route path="/products/:slug" element={<ProductDetails />} />
           <Route path="/courses" element={<Courses />} />
           <Route path="/courses/:courseId" element={<CourseDetails />} />
+          <Route path="/institutions" element={<Institutions />} />
+          <Route path="/news" element={<Blog />} />
+          <Route path="/blog" element={<Blog />} />
 
           <Route path="/pricing" element={<Pricing />} />
           <Route path="/faqs" element={<FAQs />} />
@@ -250,6 +255,7 @@ function App() {
         </Routes>
 
         <Footer />
+        <EnquireModal />
       </div>
     </div>
   );

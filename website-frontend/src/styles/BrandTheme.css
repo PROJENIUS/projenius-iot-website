@@ -1,72 +1,92 @@
 /*
  * Final public-site brand layer.
- * Blue primary actions, yellow highlights, navy text, and warm-white surfaces
- * form the shared palette across the public site.
+ * ProJenius Main Colour Palette:
+ * - Golden Yellow (#FBAD16): Primary colour - buttons, cards and highlights
+ * - Warm Ivory / Cream (#F9F6EE): Main background and sections
+ * - Soft Blue Grey (#E2E7EF): Outer background
+ * - Charcoal Black (#252525): Headings, text and borders
+ * - Coral Pink (#D92D62): CTA buttons and small highlights
+ * - Coral Pink (#D92D62): Robot illustrations and accents
  */
 
 :root {
-  --color-navy: #0F2A3D;
-  --color-navy-900: #0F2A3D;
-  --color-navy-800: #0F2A3D;
-  --color-navy-700: #0F2A3D;
-  --color-navy-600: rgba(15, 42, 61, 0.78);
-  --color-navy-500: rgba(15, 42, 61, 0.62);
-  --color-navy-300: rgba(15, 42, 61, 0.34);
-  --color-navy-200: rgba(15, 42, 61, 0.19);
-  --color-navy-100: rgba(15, 42, 61, 0.10);
-  --color-navy-50: rgba(15, 42, 61, 0.05);
-  --color-blue: #1671c8;
-  --color-blue-hover: #0E4E8B;
-  --color-blue-dark: #0E4E8B;
-  --color-blue-light: #5198DF;
-  --color-blue-tint: rgba(22, 113, 200, 0.10);
-  --color-blue-tint-strong: rgba(22, 113, 200, 0.18);
-  --color-blue-border: rgba(22, 113, 200, 0.30);
-  --color-yellow: #FFD447;
-  --color-yellow-tint: rgba(255, 212, 71, 0.2);
-  --color-yellow-border: rgba(229, 185, 46, 0.72);
-  --color-base: #FAF8F5;
-  --color-surface: #FAF8F5;
-  --color-border: rgba(15, 42, 61, 0.14);
-  --text-primary: #0F2A3D;
-  --text-secondary: rgba(15, 42, 61, 0.78);
-  --text-muted: rgba(15, 42, 61, 0.62);
-  --bg-page: #FAF8F5;
-  --bg-card: #FAF8F5;
-  --shadow-sm: 0 3px 10px rgba(15, 42, 61, 0.07);
-  --shadow-md: 0 12px 30px rgba(15, 42, 61, 0.11);
-  --shadow-lg: 0 24px 54px rgba(15, 42, 61, 0.15);
-  --shadow-blue: 0 12px 26px rgba(22, 113, 200, 0.24);
+  --color-golden-yellow: #FBAD16;
+  --color-golden-yellow-hover: #FBAD16;
+  --color-warm-ivory: #F9F6EE;
+  --color-soft-blue-grey: #E2E7EF;
+  --color-charcoal: #252525;
+  --color-coral-pink: #D92D62;
+  --color-coral-pink-hover: #D92D62;
+
+  --color-navy: #252525;
+  --color-navy-900: #252525;
+  --color-navy-800: #252525;
+  --color-navy-700: #252525;
+  --color-navy-600: rgba(37, 37, 37, 0.82);
+  --color-navy-500: rgba(37, 37, 37, 0.65);
+  --color-navy-300: rgba(37, 37, 37, 0.34);
+  --color-navy-200: rgba(37, 37, 37, 0.20);
+  --color-navy-100: rgba(37, 37, 37, 0.10);
+  --color-navy-50: rgba(37, 37, 37, 0.05);
+  --color-blue: #FBAD16;
+  --color-blue-hover: #FBAD16;
+  --color-blue-dark: #252525;
+  --color-blue-light: #D92D62;
+  --color-blue-tint: rgba(251, 173, 22, 0.14);
+  --color-blue-tint-strong: rgba(251, 173, 22, 0.24);
+  --color-blue-border: rgba(37, 37, 37, 0.22);
+  --color-yellow: #FBAD16;
+  --color-yellow-tint: rgba(251, 173, 22, 0.18);
+  --color-yellow-border: rgba(37, 37, 37, 0.85);
+  --color-base: #F9F6EE;
+  --color-surface: #F9F6EE;
+  --color-border: rgba(37, 37, 37, 0.16);
+  --text-primary: #252525;
+  --text-secondary: rgba(37, 37, 37, 0.80);
+  --text-muted: rgba(37, 37, 37, 0.62);
+  --bg-page: #E2E7EF;
+  --bg-card: #F9F6EE;
+  --shadow-sm: 0 3px 10px rgba(37, 37, 37, 0.07);
+  --shadow-md: 0 10px 26px rgba(37, 37, 37, 0.10);
+  --shadow-lg: 0 20px 44px rgba(37, 37, 37, 0.14);
+  --shadow-blue: 0 10px 24px rgba(251, 173, 22, 0.28);
 }
 
-body,
+html,
+body {
+  background: #E2E7EF;
+  color: #252525;
+}
+
 .home-page,
 .about-page,
 .courses-page,
 .products-page,
+.institutions-page,
 .pricing-page,
 .blog-page,
 .contact-page,
 .faq-page,
 .help-center-page,
 .legal-page {
-  background: #FAF8F5;
-  color: #0F2A3D;
+  background: #F9F6EE;
+  color: #252525;
 }
 
-/* A quiet, tactile surface replaces the previous mix of blue and lavender washes. */
+/* Warm Ivory / Cream hero surfaces with subtle Golden Yellow and Coral Pink accents */
 .home-hero,
 .products-hero,
 .course-hero,
 .about-hero,
+.institutions-hero,
 .contact-hero,
 .pricing-hero,
 .faq-hero {
   background:
-    radial-gradient(circle at 8% 12%, rgba(22, 113, 200, 0.14), transparent 27rem),
-    radial-gradient(circle at 92% 18%, rgba(255, 212, 71, 0.22), transparent 24rem),
-    radial-gradient(circle at 88% 87%, rgba(13, 148, 136, 0.10), transparent 28rem),
-    #FAF8F5 !important;
+    radial-gradient(circle at 8% 14%, rgba(251, 173, 22, 0.20), transparent 27rem),
+    radial-gradient(circle at 92% 18%, rgba(226, 231, 239, 0.15), transparent 24rem),
+    radial-gradient(circle at 88% 85%, rgba(217, 45, 98, 0.10), transparent 26rem),
+    #F9F6EE !important;
 }
 
 /* Shared content surfaces, form fields and light panels. */
@@ -77,16 +97,16 @@ body,
   .scene-node, .scene-hub, .circuit-component, .detail-floating-chip,
   .learn-card, .project-card, .feature-card, .info-card
 ) {
-  border-color: rgba(15, 42, 61, 0.14) !important;
+  border-color: rgba(37, 37, 37, 0.14) !important;
   background: linear-gradient(
     145deg,
-    rgba(255, 255, 255, 0.98) 0%,
-    rgba(239, 246, 255, 0.97) 62%,
-    rgba(255, 248, 227, 0.94) 100%
+    rgba(249, 246, 238, 0.98) 0%,
+    rgba(249, 246, 238, 0.97) 62%,
+    rgba(249, 246, 238, 0.94) 100%
   ) !important;
   box-shadow:
-    0 16px 38px rgba(15, 42, 61, 0.09),
-    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    0 16px 38px rgba(37, 37, 37, 0.09),
+    inset 0 1px 0 rgba(249, 246, 238, 0.9);
 }
 
 .app :is(
@@ -94,7 +114,7 @@ body,
   .popular-card, .testimonial-card, .faq-item, .accordion-item,
   .learn-card, .project-card, .feature-card, .info-card
 ):nth-child(3n + 1) {
-  background: linear-gradient(145deg, #FFFFFF, #EAF4FF 88%) !important;
+  background: linear-gradient(145deg, #F9F6EE, #E2E7EF 88%) !important;
 }
 
 .app :is(
@@ -102,7 +122,7 @@ body,
   .popular-card, .testimonial-card, .faq-item, .accordion-item,
   .learn-card, .project-card, .feature-card, .info-card
 ):nth-child(3n + 2) {
-  background: linear-gradient(145deg, #FFFFFF, #EAF7F2 88%) !important;
+  background: linear-gradient(145deg, #F9F6EE, #F9F6EE 88%) !important;
 }
 
 .app :is(
@@ -110,18 +130,18 @@ body,
   .popular-card, .testimonial-card, .faq-item, .accordion-item,
   .learn-card, .project-card, .feature-card, .info-card
 ):nth-child(3n) {
-  background: linear-gradient(145deg, #FFFFFF, #F1EBFF 88%) !important;
+  background: linear-gradient(145deg, #F9F6EE, #F9F6EE 88%) !important;
 }
 
 .app :is(input, textarea, select) {
-  border-color: rgba(15, 42, 61, 0.22) !important;
-  background: #FAF8F5 !important;
-  color: #0F2A3D !important;
+  border-color: rgba(37, 37, 37, 0.22) !important;
+  background: #F9F6EE !important;
+  color: #252525 !important;
 }
 
 .app :is(input, textarea, select):focus {
-  border-color: #1671c8 !important;
-  box-shadow: 0 0 0 4px rgba(22, 113, 200, 0.14) !important;
+  border-color: #252525 !important;
+  box-shadow: 0 0 0 4px rgba(37, 37, 37, 0.14) !important;
 }
 
 /* Keep primary actions blue and use yellow for complementary actions. */
@@ -131,10 +151,10 @@ body,
   .course-detail-cta-button, .footer-main-website-button,
   button[type="submit"], input[type="submit"]
 ) {
-  border-color: #1671c8 !important;
-  background: linear-gradient(135deg, #1671c8 0%, #0e5aa7 100%) !important;
-  color: #FAF8F5 !important;
-  box-shadow: 0 10px 24px rgba(22, 113, 200, 0.24) !important;
+  border-color: #252525 !important;
+  background: linear-gradient(135deg, #252525 0%, #252525 100%) !important;
+  color: #F9F6EE !important;
+  box-shadow: 0 10px 24px rgba(37, 37, 37, 0.24) !important;
 }
 
 .app :is(
@@ -143,17 +163,17 @@ body,
   .course-detail-cta-button, .footer-main-website-button,
   button[type="submit"], input[type="submit"]
 ):hover {
-  border-color: #0F2A3D !important;
-  background: linear-gradient(135deg, #0F2A3D 0%, #173d57 100%) !important;
-  color: #FAF8F5 !important;
+  border-color: #252525 !important;
+  background: linear-gradient(135deg, #252525 0%, #252525 100%) !important;
+  color: #F9F6EE !important;
   transform: translateY(-3px);
-  box-shadow: 0 15px 30px rgba(15, 42, 61, 0.22) !important;
+  box-shadow: 0 15px 30px rgba(37, 37, 37, 0.22) !important;
 }
 
 .app :is(.pj-btn-secondary, .secondary-btn, .page-hero-secondary) {
-  border-color: #FFD447 !important;
-  background: #FFD447 !important;
-  color: #0F2A3D !important;
+  border-color: #FBAD16 !important;
+  background: #FBAD16 !important;
+  color: #252525 !important;
 }
 
 .app :is(
@@ -163,10 +183,10 @@ body,
   .course-card-enroll, .footer-whatsapp, .pj-btn-secondary,
   .secondary-btn, .page-hero-secondary
 ) {
-  border-color: #F5B700 !important;
-  background: linear-gradient(135deg, #FFD447 0%, #F5B700 100%) !important;
-  color: #0F2A3D !important;
-  box-shadow: 0 8px 22px rgba(245, 183, 0, 0.24) !important;
+  border-color: #FBAD16 !important;
+  background: linear-gradient(135deg, #FBAD16 0%, #FBAD16 100%) !important;
+  color: #252525 !important;
+  box-shadow: 0 8px 22px rgba(251, 173, 22, 0.24) !important;
 }
 
 .app :is(
@@ -176,48 +196,48 @@ body,
   .course-card-enroll, .footer-whatsapp, .pj-btn-secondary,
   .secondary-btn, .page-hero-secondary
 ):hover {
-  border-color: #1671c8 !important;
-  background: linear-gradient(135deg, #1671c8 0%, #0e5aa7 100%) !important;
-  color: #FAF8F5 !important;
-  box-shadow: 0 12px 26px rgba(22, 113, 200, 0.28) !important;
+  border-color: #252525 !important;
+  background: linear-gradient(135deg, #252525 0%, #252525 100%) !important;
+  color: #F9F6EE !important;
+  box-shadow: 0 12px 26px rgba(37, 37, 37, 0.28) !important;
 }
 
 .app .course-card-actions .course-card-enroll {
-  border-color: #F5B700 !important;
-  background: linear-gradient(135deg, #FFD447 0%, #F5B700 100%) !important;
-  color: #0F2A3D !important;
-  box-shadow: 0 8px 18px rgba(245, 183, 0, 0.24) !important;
+  border-color: #FBAD16 !important;
+  background: linear-gradient(135deg, #FBAD16 0%, #FBAD16 100%) !important;
+  color: #252525 !important;
+  box-shadow: 0 8px 18px rgba(251, 173, 22, 0.24) !important;
 }
 
 .app .course-card-actions .course-card-enroll:hover {
-  border-color: #1671c8 !important;
-  background: linear-gradient(135deg, #1671c8 0%, #0e5aa7 100%) !important;
-  color: #FAF8F5 !important;
-  box-shadow: 0 10px 22px rgba(22, 113, 200, 0.26) !important;
+  border-color: #252525 !important;
+  background: linear-gradient(135deg, #252525 0%, #252525 100%) !important;
+  color: #F9F6EE !important;
+  box-shadow: 0 10px 22px rgba(37, 37, 37, 0.26) !important;
 }
 
 .app :is(.pj-btn-secondary, .secondary-btn, .page-hero-secondary):hover {
-  border-color: #1671c8 !important;
-  background: #1671c8 !important;
-  color: #FAF8F5 !important;
+  border-color: #252525 !important;
+  background: #252525 !important;
+  color: #F9F6EE !important;
 }
 
 .app :is(
   .navbar-drawer-secondary, .about-hero-secondary, .boc-btn-secondary,
   .boc-btn-ghost, .course-discover__button-secondary, .faq-contact-secondary
 ) {
-  border-color: #FFD447 !important;
-  background: #FFD447 !important;
-  color: #0F2A3D !important;
+  border-color: #FBAD16 !important;
+  background: #FBAD16 !important;
+  color: #252525 !important;
 }
 
 .app :is(
   .navbar-drawer-secondary, .about-hero-secondary, .boc-btn-secondary,
   .boc-btn-ghost, .course-discover__button-secondary, .faq-contact-secondary
 ):hover {
-  border-color: #1671c8 !important;
-  background: #1671c8 !important;
-  color: #FAF8F5 !important;
+  border-color: #252525 !important;
+  background: #252525 !important;
+  color: #F9F6EE !important;
 }
 
 /* Accent chips, decorative icons, progress elements and status markers. */
@@ -226,16 +246,16 @@ body,
   .scene-node-icon, .section-eyebrow, .eyebrow, .badge, .tag, .chip,
   .category-pill, .filter-pill, .faq-icon, .accordion-icon
 ) {
-  color: #1671c8;
+  color: #252525;
 }
 
 .app :is(.icon-box, .feature-icon, .hero-highlight-icon, .page-hero-stat-icon, .scene-node-icon, .badge, .tag, .chip) {
-  background-color: rgba(255, 212, 71, 0.2) !important;
-  border-color: rgba(255, 212, 71, 0.55) !important;
+  background-color: rgba(251, 173, 22, 0.2) !important;
+  border-color: rgba(251, 173, 22, 0.55) !important;
 }
 
 .app :is(.section-title span, .section-eyebrow, .eyebrow, .text-accent, .accent) {
-  color: #1671c8 !important;
+  color: #252525 !important;
 }
 
 .app :is(.section-title span, .text-accent, .accent, .text-highlight, .highlight-text, .highlight) {
@@ -244,13 +264,13 @@ body,
 }
 
 .app :is(.capabilities-heading h2 strong, .section-title strong) {
-  color: #1671c8;
+  color: #252525;
   background: none !important;
   text-decoration: none !important;
 }
 
 .app :is(.text-highlight, .highlight-text, .highlight) {
-  color: #1671c8 !important;
+  color: #252525 !important;
   background: none !important;
   text-decoration: none !important;
 }
@@ -259,61 +279,61 @@ body,
   .filter-pill.active, .category-pill.active,
   .filter-pill[aria-pressed="true"], .category-pill[aria-pressed="true"]
 ) {
-  border-color: #FFD447 !important;
-  background: #FFD447 !important;
-  color: #0F2A3D !important;
+  border-color: #FBAD16 !important;
+  background: #FBAD16 !important;
+  color: #252525 !important;
 }
 
 .app :focus-visible {
-  outline-color: #FFD447;
+  outline-color: #FBAD16;
 }
 
 .app ::selection {
-  background: #FFD447;
-  color: #0F2A3D;
+  background: #FBAD16;
+  color: #252525;
 }
 
 .app .page-hero-eyebrow {
-  border-color: rgba(255, 212, 71, 0.7);
-  background: rgba(255, 212, 71, 0.22);
-  color: #0F2A3D;
+  border-color: rgba(251, 173, 22, 0.7);
+  background: rgba(251, 173, 22, 0.22);
+  color: #252525;
 }
 
 .app :is(.navbar-link:hover, .navbar-drawer-link:hover) {
-  border-color: rgba(255, 212, 71, 0.7);
-  background: rgba(255, 212, 71, 0.2);
-  color: #0F2A3D;
+  border-color: rgba(251, 173, 22, 0.7);
+  background: rgba(251, 173, 22, 0.2);
+  color: #252525;
 }
 
 .app :is(.navbar-link-active, .navbar-drawer-link-active) {
-  background: #FFD447 !important;
-  color: #0F2A3D !important;
+  background: #FBAD16 !important;
+  color: #252525 !important;
 }
 
 .app .trust-home-card:nth-child(even) .trust-icon {
-  border-color: rgba(255, 212, 71, 0.6) !important;
-  background: rgba(255, 212, 71, 0.24) !important;
-  color: #0F2A3D !important;
+  border-color: rgba(251, 173, 22, 0.6) !important;
+  background: rgba(251, 173, 22, 0.24) !important;
+  color: #252525 !important;
 }
 
 .app .capabilities-grid > .capability-card:nth-child(even) .capability-icon {
-  border: 1px solid rgba(255, 212, 71, 0.72);
-  background: rgba(255, 212, 71, 0.2);
-  color: #0F2A3D;
+  border: 1px solid rgba(251, 173, 22, 0.72);
+  background: rgba(251, 173, 22, 0.2);
+  color: #252525;
 }
 
 .app .capabilities-grid > .capability-card:nth-child(even) .capability-link {
-  color: #0F2A3D;
+  color: #252525;
 }
 
 .app .capabilities-grid > .capability-card:nth-child(even) .capability-link svg {
-  color: #C29400;
+  color: #FBAD16;
 }
 
 .app .capabilities-grid > .capability-card:nth-child(even) .capability-index {
-  color: #0F2A3D;
+  color: #252525;
   text-decoration: underline;
-  text-decoration-color: #FFD447;
+  text-decoration-color: #FBAD16;
   text-decoration-thickness: 2px;
   text-underline-offset: 3px;
 }
@@ -327,21 +347,21 @@ body,
   .pricing-page .page-hero h1 span, .faq-page h1 span,
   .pj-help-page .page-hero h1 span, .contact-hero-content h1 span
 ) {
-  color: #1671c8 !important;
+  color: #252525 !important;
   background: none !important;
   text-decoration: none !important;
 }
 
 .app .products-section-heading .section-kicker {
   padding: 6px 12px;
-  border: 1px solid rgba(255, 212, 71, 0.65);
+  border: 1px solid rgba(251, 173, 22, 0.65);
   border-radius: 999px;
-  background: rgba(255, 212, 71, 0.16);
-  color: #0F2A3D;
+  background: rgba(251, 173, 22, 0.16);
+  color: #252525;
 }
 
 .app .products-section-heading .section-kicker i {
-  background: #E5B92E;
+  background: #FBAD16;
 }
 
 .app .wg-center-card {
@@ -352,17 +372,17 @@ body,
 }
 
 .app .transform-connector path {
-  stroke: #E5B92E;
+  stroke: #FBAD16;
   stroke-opacity: 0.68;
 }
 
 /* Existing 2D/3D card motion gets a warmer blue-and-yellow edge and shadow. */
 .app .motion-card:hover,
 .app .motion-card:focus-within {
-  border-color: rgba(22, 113, 200, 0.4) !important;
+  border-color: rgba(37, 37, 37, 0.4) !important;
   box-shadow:
-    0 20px 42px rgba(15, 42, 61, 0.12),
-    0 7px 18px rgba(245, 183, 0, 0.14) !important;
+    0 20px 42px rgba(37, 37, 37, 0.12),
+    0 7px 18px rgba(251, 173, 22, 0.14) !important;
 }
 
 .app .motion-card:nth-child(even):hover,
@@ -376,10 +396,10 @@ body,
   .klp-pinned-card, .ps-ring-card, .wg-photo-tile, .wg-center-card,
   .capability-card
 ):hover {
-  border-color: rgba(22, 113, 200, 0.42) !important;
+  border-color: rgba(37, 37, 37, 0.42) !important;
   box-shadow:
-    0 18px 38px rgba(15, 42, 61, 0.11),
-    0 6px 16px rgba(245, 183, 0, 0.12) !important;
+    0 18px 38px rgba(37, 37, 37, 0.11),
+    0 6px 16px rgba(251, 173, 22, 0.12) !important;
 }
 
 .app :is(
@@ -405,46 +425,46 @@ body,
   .about-experience-card:nth-child(even) .about-experience-icon,
   .is-support-icon, .wg-center-icon
 ) {
-  border-color: rgba(255, 212, 71, 0.72);
-  background: rgba(255, 212, 71, 0.2);
-  color: #0F2A3D;
+  border-color: rgba(251, 173, 22, 0.72);
+  background: rgba(251, 173, 22, 0.2);
+  color: #252525;
 }
 
 .app .transform-step:nth-child(even) .transform-icon-ring {
-  border-color: rgba(255, 212, 71, 0.85);
+  border-color: rgba(251, 173, 22, 0.85);
 }
 
 .app .product-filter.active {
-  border-color: #F5B700 !important;
-  background: #FFD447 !important;
-  color: #0F2A3D !important;
-  box-shadow: 0 8px 18px rgba(245, 183, 0, 0.2);
+  border-color: #FBAD16 !important;
+  background: #FBAD16 !important;
+  color: #252525 !important;
+  box-shadow: 0 8px 18px rgba(251, 173, 22, 0.2);
 }
 
 .app .products-page .kit-showcase-card:hover .kit-card-surface {
   border-color: var(--color-yellow-border) !important;
   box-shadow:
-    0 20px 42px rgba(15, 42, 61, 0.14),
-    0 8px 20px rgba(245, 183, 0, 0.18) !important;
+    0 20px 42px rgba(37, 37, 37, 0.14),
+    0 8px 20px rgba(251, 173, 22, 0.18) !important;
 }
 
 .app .products-page .kit-showcase-card:nth-child(3n + 2) .kit-card-level,
 .app .products-page .kit-showcase-card:nth-child(3n + 2) .kit-card-projects {
-  background: rgba(255, 212, 71, 0.2);
-  color: #0F2A3D;
+  background: rgba(251, 173, 22, 0.2);
+  color: #252525;
 }
 
 .app .products-page .kit-showcase-card:nth-child(even) .kit-outcome-block {
-  border-left-color: #E5B92E;
+  border-left-color: #FBAD16;
 }
 
 .app .kit-explore-cta:hover,
 .app .wyb-card:hover .wyb-arrow,
 .app .ps-nav-btn:hover {
-  border-color: #F5B700 !important;
-  background: #FFD447 !important;
-  color: #0F2A3D !important;
-  box-shadow: 0 8px 20px rgba(245, 183, 0, 0.2);
+  border-color: #FBAD16 !important;
+  background: #FBAD16 !important;
+  color: #252525 !important;
+  box-shadow: 0 8px 20px rgba(251, 173, 22, 0.2);
 }
 
 .app .products-page .klp-pinned-card.is-active,
@@ -456,100 +476,100 @@ body,
 .app .products-page .klp-pinned-card.is-active .klp-note-num,
 .app .products-page .wyb-card:nth-child(even) .wyb-badge,
 .app .products-page .wg-audience-badge {
-  border-color: rgba(255, 212, 71, 0.72);
-  background: rgba(255, 212, 71, 0.2);
-  color: #0F2A3D;
+  border-color: rgba(251, 173, 22, 0.72);
+  background: rgba(251, 173, 22, 0.2);
+  color: #252525;
 }
 
 .app .products-page .kit-showcase-card:nth-child(3n + 2) .kit-card-surface,
 .app .products-page .kit-showcase-card:nth-child(3n + 2) .kit-card-surface:hover {
-  border-top-color: #FFD447;
+  border-top-color: #FBAD16;
 }
 
 .app .pj-kit-sections-grid > .pj-kit-box:nth-child(even) {
-  border-top: 3px solid #FFD447;
+  border-top: 3px solid #FBAD16;
 }
 
 /* Pricing: featured plan, checks and active timeline nodes use yellow accents. */
 .app .pt-card.is-selected {
   border-color: var(--color-yellow-border) !important;
   box-shadow:
-    0 16px 36px rgba(15, 42, 61, 0.1),
-    0 7px 18px rgba(245, 183, 0, 0.16) !important;
+    0 16px 36px rgba(37, 37, 37, 0.1),
+    0 7px 18px rgba(251, 173, 22, 0.16) !important;
 }
 
 .app .pt-popular-badge {
-  border-color: #F5B700;
-  background: #FFD447;
-  color: #0F2A3D;
+  border-color: #FBAD16;
+  background: #FBAD16;
+  color: #252525;
 }
 
 .app .pt-grid > .pt-card:nth-child(even) .pt-icon-box {
-  border: 1px solid rgba(255, 212, 71, 0.72);
-  background: rgba(255, 212, 71, 0.2);
-  color: #0F2A3D;
+  border: 1px solid rgba(251, 173, 22, 0.72);
+  background: rgba(251, 173, 22, 0.2);
+  color: #252525;
 }
 
 .app .pt-card.is-selected .pt-cta-btn,
 .app .pt-grid > .pt-card:nth-child(even) .pt-cta-btn {
-  background: linear-gradient(135deg, #FFD447 0%, #F5B700 100%);
-  color: #0F2A3D;
+  background: linear-gradient(135deg, #FBAD16 0%, #FBAD16 100%);
+  color: #252525;
 }
 
 .app .pt-card.is-selected .pt-cta-btn:hover,
 .app .pt-grid > .pt-card:nth-child(even) .pt-cta-btn:hover {
-  background: #1671c8;
-  color: #FAF8F5;
+  background: #252525;
+  color: #F9F6EE;
 }
 
 .app .pe-stage.is-active {
   border-color: var(--color-yellow-border);
-  box-shadow: 0 10px 24px rgba(245, 183, 0, 0.14);
+  box-shadow: 0 10px 24px rgba(251, 173, 22, 0.14);
 }
 
 .app .pe-stage.is-active .pe-node {
-  border-color: #F5B700;
-  background: #FFD447;
-  color: #0F2A3D;
+  border-color: #FBAD16;
+  background: #FBAD16;
+  color: #252525;
 }
 
 .app .pe-line-fill {
-  background: linear-gradient(90deg, #1671c8 0%, #FFD447 100%);
+  background: linear-gradient(90deg, #252525 0%, #FBAD16 100%);
 }
 
 .app .pc-check {
-  background: rgba(255, 212, 71, 0.24);
-  color: #0F2A3D;
+  background: rgba(251, 173, 22, 0.24);
+  color: #252525;
 }
 
 .app .pc-table tbody tr:hover td {
-  background: rgba(255, 212, 71, 0.12);
+  background: rgba(251, 173, 22, 0.12);
 }
 
 /* FAQ and Help Center selected categories, open answers and article cards. */
 .app .faq-category-active {
   border-color: var(--color-yellow-border);
-  background: rgba(255, 212, 71, 0.14);
+  background: rgba(251, 173, 22, 0.14);
 }
 
 .app .faq-category-active .faq-category-icon,
 .app .faq-question-open .faq-question-mark,
 .app .faq-answer-mark {
-  border-color: rgba(255, 212, 71, 0.72);
-  background: rgba(255, 212, 71, 0.22);
-  color: #0F2A3D;
+  border-color: rgba(251, 173, 22, 0.72);
+  background: rgba(251, 173, 22, 0.22);
+  color: #252525;
 }
 
 .app .faq-category-active .faq-category-arrow,
 .app .faq-question-open .faq-question-chevron {
-  color: #C29400;
+  color: #FBAD16;
 }
 
 .app .faq-panel-eyebrow,
 .app .faq-category-active .faq-category-copy strong,
 .app .pj-help-page .page-hero-eyebrow {
   text-decoration: underline;
-  text-decoration-color: #FFD447;
+  text-decoration-color: #FBAD16;
   text-decoration-thickness: 2px;
   text-underline-offset: 4px;
 }
@@ -559,9 +579,9 @@ body,
 }
 
 .app .pj-help-cat-btn.is-active {
-  border-color: #F5B700;
-  background: #FFD447;
-  color: #0F2A3D;
+  border-color: #FBAD16;
+  background: #FBAD16;
+  color: #252525;
 }
 
 .app .pj-help-card:hover,
@@ -570,29 +590,29 @@ body,
 .app .ce-faq-panel:hover {
   border-color: var(--color-yellow-border);
   box-shadow:
-    0 18px 38px rgba(15, 42, 61, 0.11),
-    0 6px 16px rgba(245, 183, 0, 0.14);
+    0 18px 38px rgba(37, 37, 37, 0.11),
+    0 6px 16px rgba(251, 173, 22, 0.14);
 }
 
 .app .pj-help-card-cat,
 .app .ce-badge {
-  background: rgba(255, 212, 71, 0.2);
-  color: #0F2A3D;
+  background: rgba(251, 173, 22, 0.2);
+  color: #252525;
 }
 
 .app .pj-help-steps {
-  border-left: 3px solid #FFD447;
+  border-left: 3px solid #FBAD16;
 }
 
 .app .pj-help-steps li svg,
 .app .ce-faq-trigger[aria-expanded="true"] svg {
-  color: #C29400;
+  color: #FBAD16;
 }
 
 .app .cf-left-panel .cf-detail-icon {
-  border-color: rgba(255, 212, 71, 0.7);
-  background: rgba(255, 212, 71, 0.2);
-  color: #FFD447 !important;
+  border-color: rgba(251, 173, 22, 0.7);
+  background: rgba(251, 173, 22, 0.2);
+  color: #FBAD16 !important;
 }
 
 .app .ce-location-card,
@@ -613,8 +633,8 @@ body,
 }
 
 .app .faq-contact-icon-card {
-  border-color: rgba(255, 212, 71, 0.72);
-  box-shadow: 0 14px 32px rgba(245, 183, 0, 0.18);
+  border-color: rgba(251, 173, 22, 0.72);
+  box-shadow: 0 14px 32px rgba(251, 173, 22, 0.18);
 }
 
 /* Keep foregrounds readable when brand sections use deep navy surfaces. */
@@ -622,32 +642,32 @@ body,
 .app .cf-left-panel :is(.cf-kicker, .cf-kicker svg, .cf-left-inner h2, .cf-left-inner p, .cf-detail-item small, .cf-detail-icon, .cf-detail-icon svg),
 .app .pj-help-support-box :is(h3, p),
 .app .is-bento-featured :is(.is-bento-tag, .is-bento-tag svg, h3, p, .is-bento-list, .is-bento-list li) {
-  color: #FAF8F5 !important;
+  color: #F9F6EE !important;
 }
 
 .footer {
-  background: #0F2A3D !important;
-  color: #FAF8F5;
+  background: #252525 !important;
+  color: #F9F6EE;
 }
 
 .footer :is(h1, h2, h3, h4, h5, h6, p, a, small, span, svg) {
-  color: #FAF8F5;
+  color: #F9F6EE;
 }
 
 .footer h4::after,
 .footer .footer-links-contact svg {
-  background-color: #FFD447;
-  color: #FFD447;
+  background-color: #FBAD16;
+  color: #FBAD16;
 }
 
 .footer .socials a:hover {
-  background: #FFD447 !important;
-  border-color: #FFD447 !important;
-  color: #0F2A3D !important;
+  background: #FBAD16 !important;
+  border-color: #FBAD16 !important;
+  color: #252525 !important;
 }
 
 .footer .socials a:hover svg {
-  color: #0F2A3D !important;
+  color: #252525 !important;
 }
 
 /* Gives linked UI a crisp, consistent micro-interaction without competing with scroll reveals. */
@@ -669,8 +689,8 @@ body,
     .learning-step-card, .what-learn-card, .pt-card, .pj-help-card,
     .faq-category, .faq-question, .ce-location-card, .ce-faq-panel
   ):hover {
-    border-color: rgba(22, 113, 200, 0.42) !important;
-    box-shadow: 0 19px 40px rgba(15, 42, 61, 0.14) !important;
+    border-color: rgba(37, 37, 37, 0.42) !important;
+    box-shadow: 0 19px 40px rgba(37, 37, 37, 0.14) !important;
   }
 
   .app :is(
@@ -714,5 +734,351 @@ body,
 .app .why-learn-card:focus-within .why-learn-icon-badge {
   border-color: var(--card-color) !important;
   background: var(--card-color) !important;
-  color: #FFFFFF !important;
+  color: #F9F6EE !important;
+}
+
+
+/* ============================================================================
+   ProJenius Main Colour Palette Overrides
+   Golden Yellow (#FBAD16) | Warm Ivory (#F9F6EE) | Soft Blue Grey (#E2E7EF)
+   Charcoal Black (#252525) | Coral Pink (#D92D62)
+   ============================================================================ */
+.app :is(.pj-btn-primary, .page-hero-primary, .primary-btn, .cta-button) {
+  background: #FBAD16 !important;
+  color: #252525 !important;
+  border-color: #252525 !important;
+}
+
+.app :is(.pj-btn-primary, .page-hero-primary, .primary-btn, .cta-button):hover {
+  background: #FBAD16 !important;
+  color: #252525 !important;
+}
+
+.app :is(.navbar-cta, .navbar-drawer-cta, .pj-btn-coral) {
+  background: #D92D62 !important;
+  color: #F9F6EE !important;
+  border-color: #252525 !important;
+}
+
+.app :is(.navbar-cta, .navbar-drawer-cta, .pj-btn-coral):hover {
+  background: #D92D62 !important;
+  color: #F9F6EE !important;
+}
+
+.app :is(h1, h2, h3, h4, h5, h6) {
+  color: #252525;
+}
+
+.app .pj-cyan-accent {
+  color: #D92D62;
+}
+
+
+/* ============================================================================
+   FULL-SITE 5-COLOUR PALETTE ENFORCEMENT
+   Golden Yellow (#FBAD16) | Warm Ivory (#F9F6EE) | Soft Blue Grey (#E2E7EF)
+   Charcoal Black (#252525) | Coral Pink (#D92D62)
+   ============================================================================ */
+
+/* Outer & Main Backgrounds */
+html, body, #root, .app {
+  background-color: #E2E7EF !important;
+  color: #252525 !important;
+}
+
+.app main,
+.app section,
+.app section:nth-of-type(odd),
+.app section:nth-of-type(even) {
+  background-color: #F9F6EE !important;
+  color: #252525 !important;
+}
+
+/* Navbar & Footer */
+.app .navbar {
+  background: transparent !important;
+  border-bottom-color: #252525 !important;
+  color: #252525 !important;
+}
+
+.app .navbar-link {
+  color: #252525 !important;
+}
+
+.app .navbar-link:hover,
+.app .navbar-link-active {
+  background: #FBAD16 !important;
+  color: #252525 !important;
+}
+
+.app .footer,
+.app footer {
+  background: #252525 !important;
+  color: #F9F6EE !important;
+  border-top-color: #FBAD16 !important;
+}
+
+.app footer :is(h1, h2, h3, h4, h5, h6, p, a, span, li) {
+  color: #F9F6EE !important;
+}
+
+.app footer a:hover {
+  color: #FBAD16 !important;
+}
+
+.app .trust-flip-back :is(.trust-card-kicker, h3, p, .trust-card-hint) {
+  color: #F9F6EE !important;
+}
+
+.app .trust-flip-back .trust-back-icon {
+  color: #FBAD16 !important;
+}
+
+.app :is(
+  .course-card-view, .course-detail-cta-button, .popular-actions > a:first-child,
+  .pricing-card a, .pricing-card button, .project-card a, .project-card button
+) {
+  background: #FBAD16 !important;
+  border-color: #252525 !important;
+  color: #252525 !important;
+}
+
+.app :is(
+  .course-card-view, .course-detail-cta-button, .popular-actions > a:first-child,
+  .pricing-card a, .pricing-card button, .project-card a, .project-card button
+) :is(span, svg) {
+  color: #252525 !important;
+}
+
+.app :is(.course-card-enroll, .popular-actions > button, .enquire-submit-btn) {
+  background: #D92D62 !important;
+  border-color: #252525 !important;
+  color: #F9F6EE !important;
+}
+
+.app :is(.course-card-enroll, .popular-actions > button, .enquire-submit-btn) :is(span, svg) {
+  color: #F9F6EE !important;
+}
+
+/* All Cards & Panels */
+.app :is(
+  .card, .course-card, .product-card, .blog-card, .pricing-card,
+  .popular-card, .testimonial-card, .faq-item, .accordion-item,
+  .contact-form, .contact-form-card, .form-card, .page-hero-stat,
+  .learn-card, .project-card, .feature-card, .info-card,
+  .capability-card, .learning-step-card, .what-learn-card,
+  .pt-card, .pj-help-card, .faq-category, .faq-question,
+  .ce-location-card, .ce-faq-panel, .about-journey-card,
+  .about-panel, .inst-card, .inst-faq-item
+) {
+  background: #F9F6EE !important;
+  color: #252525 !important;
+  border-color: #252525 !important;
+}
+
+.app :is(
+  .card, .course-card, .product-card, .blog-card, .pricing-card,
+  .popular-card, .testimonial-card, .learn-card, .project-card,
+  .feature-card, .info-card
+):hover {
+  background: #F9F6EE !important;
+  border-color: #FBAD16 !important;
+}
+
+/* Badges, Pills, Tags & Icon Wrappers */
+.app :is(.badge, .tag, .pill, .section-badge, .hero-badge, .about-highlights-badge, .inst-badge, .about-journey-year) {
+  background: #FBAD16 !important;
+  color: #252525 !important;
+  border-color: #252525 !important;
+}
+
+.app :is(.inst-icon-wrap, .feature-icon, .card-icon, .icon-box) {
+  background: #FBAD16 !important;
+  color: #252525 !important;
+  border-color: #252525 !important;
+}
+
+/* Secondary & Outline Buttons */
+.app :is(.pj-btn-secondary, .secondary-btn, .page-hero-secondary) {
+  background: #F9F6EE !important;
+  color: #252525 !important;
+  border-color: #252525 !important;
+}
+
+.app :is(.pj-btn-secondary, .secondary-btn, .page-hero-secondary):hover {
+  background: #D92D62 !important;
+  color: #F9F6EE !important;
+}
+
+/* Fix all project/course/action buttons so text is never hidden and no blue remains */
+.app :is(
+  button[class*="btn"], a[class*="btn"],
+  .project-card a, .project-card button,
+  .projects-view-all, .view-all-btn, .view-project-btn
+):not(.navbar-cta):not(.pj-btn-coral):not(.pj-btn-secondary):not(.secondary-btn):not(.page-hero-secondary):not(.enquire-type-pill):not(.enquire-modal-close) {
+  background: #FBAD16 !important;
+  background-color: #FBAD16 !important;
+  color: #252525 !important;
+  border-color: #252525 !important;
+}
+
+.app :is(
+  button[class*="btn"], a[class*="btn"],
+  .project-card a, .project-card button,
+  .projects-view-all, .view-all-btn, .view-project-btn
+):not(.navbar-cta):not(.pj-btn-coral):not(.pj-btn-secondary):not(.secondary-btn):not(.page-hero-secondary):not(.enquire-type-pill):not(.enquire-modal-close) :is(span, svg) {
+  color: #252525 !important;
+}
+
+/* Remove any leftover blue text on subtitles/descriptions */
+.app :is(.project-card p, .project-subtitle, .section-subtitle, [class*="subtitle"]) {
+  color: rgba(37, 37, 37, 0.80) !important;
+}
+
+.app .highlight,
+.app .text-highlight,
+.app mark {
+  background: #FBAD16 !important;
+  color: #252525 !important;
+  padding: 0 0.25rem;
+  border-radius: 4px;
+}
+
+/* Keep the public site on the requested palette without changing its layout. */
+:root {
+  --color-golden-yellow-hover: #FBAD16;
+  --color-coral-pink-hover: #D92D62;
+  --bg-page: #F9F6EE;
+}
+
+html,
+body,
+#root,
+.app,
+.app main,
+.app section {
+  background-color: #F9F6EE !important;
+}
+
+.app :is(
+  .home-page, .about-page, .courses-page, .products-page, .institutions-page,
+  .pricing-page, .blog-page, .contact-page, .faq-page, .help-center-page,
+  .legal-page, .home-hero, .products-hero, .course-hero, .about-hero,
+  .institutions-hero, .contact-hero, .pricing-hero, .faq-hero
+) {
+  background-color: #F9F6EE !important;
+  color: #252525 !important;
+}
+
+.app :is(
+  .home-hero, .products-hero, .course-hero, .about-hero, .institutions-hero,
+  .contact-hero, .pricing-hero, .faq-hero
+) {
+  background-image:
+    radial-gradient(circle at 8% 14%, rgba(251, 173, 22, 0.18), transparent 27rem),
+    radial-gradient(circle at 88% 85%, rgba(217, 45, 98, 0.08), transparent 26rem) !important;
+}
+
+.app :is(
+  .card, .course-card, .product-card, .blog-card, .pricing-card, .popular-card,
+  .testimonial-card, .faq-item, .accordion-item, .contact-form, .contact-form-card,
+  .form-card, .page-hero-stat, .learn-card, .project-card, .feature-card, .info-card,
+  .capability-card, .learning-step-card, .what-learn-card, .pt-card, .pj-help-card,
+  .faq-category, .faq-question, .ce-location-card, .ce-faq-panel, .about-journey-card,
+  .about-panel, .inst-card, .inst-faq-item
+) {
+  background: #F9F6EE !important;
+  border-color: rgba(37, 37, 37, 0.2) !important;
+}
+
+.app :is(
+  .badge, .tag, .pill, .section-badge, .hero-badge, .about-highlights-badge,
+  .inst-badge, .about-journey-year, .icon-box, .feature-icon, .card-icon,
+  .inst-icon-wrap, .hero-highlight-icon, .page-hero-stat-icon
+) {
+  background-color: #FBAD16 !important;
+  border-color: rgba(37, 37, 37, 0.2) !important;
+}
+
+.app :is(
+  button[class*="btn"], button[class*="button"], a[class*="btn"], a[class*="button"],
+  .pj-btn, .navbar-cta, .navbar-drawer-cta, .navbar-drawer-secondary,
+  .page-hero-primary, .page-hero-secondary, .course-card-enroll,
+  .course-card-view, .course-detail-cta-button, .footer-main-website-button, .footer-whatsapp,
+  .course-discover__button, .about-partner-btn, .enquire-submit-btn,
+  .popular-category-button, .popular-actions > a:first-child, .enquire-type-pill
+) {
+  box-sizing: border-box;
+  max-width: 100%;
+  min-width: 0;
+  line-height: 1.35;
+  text-align: center;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.app :is(
+  button[class*="btn"], button[class*="button"], a[class*="btn"], a[class*="button"],
+  .pj-btn, .navbar-cta, .navbar-drawer-cta, .navbar-drawer-secondary,
+  .page-hero-primary, .page-hero-secondary, .course-card-enroll,
+  .course-card-view, .course-detail-cta-button, .footer-main-website-button, .footer-whatsapp,
+  .course-discover__button, .about-partner-btn, .enquire-submit-btn,
+  .popular-category-button, .popular-actions > a:first-child, .enquire-type-pill
+) > * {
+  position: relative;
+  z-index: 1;
+}
+
+.app :is(.pj-btn-primary, .page-hero-primary, .primary-btn, .cta-button, .course-hero-primary) {
+  background: #FBAD16 !important;
+  border-color: #252525 !important;
+  color: #252525 !important;
+}
+
+.app :is(.navbar-cta, .navbar-drawer-cta, .pj-btn-coral, .enquire-submit-btn) {
+  background: #D92D62 !important;
+  border-color: #252525 !important;
+  color: #F9F6EE !important;
+}
+
+.app :is(
+  .navbar-cta, .navbar-drawer-cta, .pj-btn-coral, .enquire-submit-btn,
+  .navbar-cta *, .navbar-drawer-cta *, .pj-btn-coral *, .enquire-submit-btn *
+) {
+  color: #F9F6EE !important;
+}
+
+.app .navbar-inner {
+  background: rgba(249, 246, 238, 0.96) !important;
+}
+
+.app footer {
+  background: #252525 !important;
+  border-top-color: #FBAD16 !important;
+  color: #F9F6EE !important;
+}
+
+.app footer :is(h1, h2, h3, h4, h5, h6, p, a, span, li, small, strong) {
+  color: #F9F6EE !important;
+}
+
+.app footer a:hover {
+  color: #FBAD16 !important;
+}
+
+/* Pill Container for all Section Eyebrow / Kicker Titles */
+.app :is(
+  .section-eyebrow, .section-kicker, .eyebrow, .kicker,
+  [class*="eyebrow"], [class*="kicker"], .section-label, .home-section-tag
+) {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 1.05rem !important;
+  border-radius: 999px !important;
+  border: 1.5px solid #252525 !important;
+  background: rgba(251, 173, 22, 0.22) !important;
+  color: #252525 !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.08em;
 }

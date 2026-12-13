@@ -30,8 +30,8 @@
   background:
     linear-gradient(
       120deg,
-      #FAF8F5,
-      #FAF8F5
+      #F9F6EE,
+      #F9F6EE
     );
 
   box-sizing: border-box;
@@ -43,7 +43,7 @@
 ========================================= */
 
 .eyebrow {
-  color: #1671c8;
+  color: #252525;
 
   font-size: 15px;
 
@@ -57,7 +57,7 @@
 .trust-copy h2 {
   margin: 9px 0 12px;
 
-  color: #0F2A3D;
+  color: #252525;
 
   font-size:
     clamp(28px, 4vw, 40px);
@@ -68,7 +68,7 @@
 .trust-copy p {
   margin: 0;
 
-  color: #1671c8;
+  color: #252525;
 
   font-size: 15px;
 
@@ -97,7 +97,7 @@
   border-radius: 14px;
 
   background:
-    rgba(250, 248, 245, 0.82);
+    rgba(249, 246, 238, 0.82);
 
   display: grid;
 
@@ -105,7 +105,7 @@
 }
 
 .trust-grid span {
-  color: #1671c8;
+  color: #252525;
 
   font-size: 10px;
 
@@ -113,11 +113,11 @@
 }
 
 .trust-grid svg {
-  color: #1671c8;
+  color: #252525;
 }
 
 .trust-grid b {
-  color: #0F2A3D;
+  color: #252525;
 
   font-size: 12px;
 }

@@ -16,7 +16,7 @@
   margin-top: 70px;
   padding: 85px 24px;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
   box-sizing: border-box;
 }
 
@@ -52,11 +52,11 @@
 ========================================= */
 
 .courses-section .course-card {
-  background: #FAF8F5;
-  border: 1px solid #FAF8F5;
+  background: #F9F6EE;
+  border: 1px solid #F9F6EE;
   border-radius: 8px;
 
-  box-shadow: 0 6px 24px rgba(15, 42, 61, 0.055);
+  box-shadow: 0 6px 24px rgba(37, 37, 37, 0.055);
 
   transition:
     transform 0.25s ease,
@@ -66,9 +66,9 @@
 
 .courses-section .course-card:hover {
   transform: translateY(-5px);
-  border-color: #FAF8F5;
+  border-color: #F9F6EE;
 
-  box-shadow: 0 16px 35px rgba(15, 42, 61, 0.12);
+  box-shadow: 0 16px 35px rgba(37, 37, 37, 0.12);
 }
 
 /* Image */
@@ -76,7 +76,7 @@
 .courses-section .course-card-image {
   height: 215px;
   border-radius: 0;
-  background: #0F2A3D;
+  background: #252525;
 }
 
 .courses-section .course-card-image img {
@@ -93,18 +93,18 @@
   flex-direction: column;
 
   padding: 22px;
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .courses-section .course-card-main h3 {
-  color: #0F2A3D;
+  color: #252525;
   font-size: 21px;
   font-weight: 800;
   line-height: 1.4;
 }
 
 .courses-section .course-card-description {
-  color: #1671c8;
+  color: #252525;
   font-size: 13px;
   line-height: 1.8;
 }
@@ -118,13 +118,13 @@
 
 .courses-section .course-card-detail {
   min-width: 0;
-  background: #FAF8F5;
-  border: 1px solid #FAF8F5;
+  background: #F9F6EE;
+  border: 1px solid #F9F6EE;
   border-radius: 4px;
 }
 
 .courses-section .course-card-detail svg {
-  color: #1671c8;
+  color: #252525;
 }
 
 /* Price section */
@@ -134,17 +134,17 @@
   margin-top: auto;
   padding-top: 17px;
 
-  border-top: 1px solid #FAF8F5;
+  border-top: 1px solid #F9F6EE;
 }
 
 .courses-section .course-card-price > span {
-  color: #1671c8;
+  color: #252525;
   font-size: 11px;
   font-weight: 600;
 }
 
 .courses-section .course-card-price > strong {
-  color: #0F2A3D;
+  color: #252525;
   font-size: 23px;
   font-weight: 850;
 }
@@ -192,30 +192,30 @@
 /* Blue View Details button */
 
 .courses-section .course-card-view {
-  color: #FAF8F5;
-  background: #1671c8;
-  border-color: #1671c8;
+  color: #F9F6EE;
+  background: #252525;
+  border-color: #252525;
 }
 
 .courses-section .course-card-view:hover {
-  color: #FAF8F5;
-  background: #1671c8;
-  border-color: #1671c8;
+  color: #F9F6EE;
+  background: #252525;
+  border-color: #252525;
   transform: translateY(-2px);
 }
 
 /* Yellow Enroll Now button */
 
 .courses-section .course-card-enroll {
-  color: #0F2A3D;
-  background: #FAF8F5;
-  border-color: #FAF8F5;
+  color: #252525;
+  background: #F9F6EE;
+  border-color: #F9F6EE;
 }
 
 .courses-section .course-card-enroll:hover {
-  color: #0F2A3D;
-  background: #FAF8F5;
-  border-color: #FAF8F5;
+  color: #252525;
+  background: #F9F6EE;
+  border-color: #F9F6EE;
   transform: translateY(-2px);
 }
 
@@ -228,7 +228,7 @@
 .courses-section .course-card-view:focus-visible,
 .courses-section .course-card-enroll:focus-visible,
 .courses-section .courses-view-all a:focus-visible {
-  outline: 3px solid #1671c8;
+  outline: 3px solid #252525;
   outline-offset: 3px;
 }
 
@@ -251,9 +251,9 @@
   min-height: 48px;
   padding: 0 22px;
 
-  color: #0F2A3D;
-  background: #FAF8F5;
-  border: 1px solid #FAF8F5;
+  color: #252525;
+  background: #F9F6EE;
+  border: 1px solid #F9F6EE;
   border-radius: 4px;
 
   font-size: 12px;
@@ -268,19 +268,19 @@
 }
 
 .courses-view-all a svg {
-  color: #1671c8;
+  color: #252525;
   transition: transform 0.2s ease;
 }
 
 .courses-view-all a:hover {
-  color: #FAF8F5;
-  background: #0F2A3D;
-  border-color: #0F2A3D;
+  color: #F9F6EE;
+  background: #252525;
+  border-color: #252525;
   transform: translateY(-2px);
 }
 
 .courses-view-all a:hover svg {
-  color: #FAF8F5;
+  color: #F9F6EE;
   transform: translateX(3px);
 }
 
@@ -299,8 +299,8 @@
   min-height: 190px;
   padding: 30px;
 
-  background: #FAF8F5;
-  border: 1px solid #FAF8F5;
+  background: #F9F6EE;
+  border: 1px solid #F9F6EE;
   border-radius: 6px;
 
   box-sizing: border-box;
@@ -310,7 +310,7 @@
 .course-section-message h3 {
   margin: 0 0 9px;
 
-  color: #0F2A3D;
+  color: #252525;
   font-size: 20px;
   font-weight: 800;
 }
@@ -319,7 +319,7 @@
   max-width: 500px;
   margin: 0;
 
-  color: #1671c8;
+  color: #252525;
   font-size: 13px;
   line-height: 1.8;
 }
@@ -329,7 +329,7 @@
   height: 4px;
   margin-bottom: 15px;
 
-  background: #1671c8;
+  background: #252525;
   animation: course-loading 0.8s ease-in-out infinite alternate;
 }
 

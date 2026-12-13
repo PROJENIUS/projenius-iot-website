@@ -11,7 +11,7 @@
  */
 
 import { useMemo, useState } from "react";
-import { ArrowRight, Search } from "lucide-react";
+import { ArrowRight, BookOpen, Search } from "lucide-react";
 import { Link } from "react-router-dom";
 import { usePublicContent } from "../../../hooks/usePublicContent.js";
 import "./Blogs.css";
@@ -76,7 +76,7 @@ export default function Blogs() {
   };
 
   return (
-    <section className="blogs-section" aria-labelledby="blogs-title">
+    <section id="blog-library" className="blogs-section" aria-labelledby="blogs-title">
       <div className="blogs-decoration blogs-decoration-blue" aria-hidden="true" />
       <div className="blogs-decoration blogs-decoration-purple" aria-hidden="true" />
       <div className="blogs-decoration blogs-decoration-yellow" aria-hidden="true" />
@@ -126,7 +126,10 @@ export default function Blogs() {
                   {post.imageUrl ? (
                     <img src={post.imageUrl} alt={post.alt} className="blogs-card-image" loading={index < 3 ? "eager" : "lazy"} />
                   ) : (
-                    <div className="blogs-card-image blogs-image-empty">No image uploaded</div>
+                    <div className="blogs-card-image blogs-image-empty">
+                      <BookOpen size={30} aria-hidden="true" />
+                      <span>Article image coming soon</span>
+                    </div>
                   )}
                 </Link>
                 <div className="blogs-card-content">

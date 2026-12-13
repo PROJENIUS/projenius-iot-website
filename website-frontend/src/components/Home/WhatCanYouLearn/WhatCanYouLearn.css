@@ -1,8 +1,8 @@
 .what-learn-section {
   padding: clamp(58px, 7vw, 90px) 24px;
   background:
-    radial-gradient(circle at 8% 85%, #FAF8F5 0, transparent 24rem),
-    linear-gradient(150deg, #FAF8F5, #FAF8F5);
+    radial-gradient(circle at 8% 85%, #F9F6EE 0, transparent 24rem),
+    linear-gradient(150deg, #F9F6EE, #F9F6EE);
 }
 
 .what-learn-heading {
@@ -12,7 +12,7 @@
 }
 
 .what-learn-kicker {
-  color: #1671c8;
+  color: #252525;
   font-size: 10px;
   font-weight: 900;
   letter-spacing: 0.16em;
@@ -20,19 +20,19 @@
 
 .what-learn-heading h2 {
   margin: 11px 0 9px;
-  color: #0F2A3D;
+  color: #252525;
   font-size: clamp(2rem, 4vw, 3.25rem);
   font-weight: 850;
   letter-spacing: -0.05em;
 }
 
 .what-learn-heading h2 strong {
-  color: #1671c8;
+  color: #252525;
 }
 
 .what-learn-heading p {
   margin: 0;
-  color: #1671c8;
+  color: #252525;
   font-size: 14px;
 }
 
@@ -45,7 +45,7 @@
 }
 
 .what-learn-card {
-  --learn-accent: #1671c8;
+  --learn-accent: #252525;
   position: relative;
   display: grid;
   min-height: 164px;
@@ -53,13 +53,13 @@
   gap: 4px;
   padding: 21px;
   overflow: hidden;
-  border: 1px solid color-mix(in srgb, var(--learn-accent) 22%, #FAF8F5);
+  border: 1px solid color-mix(in srgb, var(--learn-accent) 22%, #F9F6EE);
   border-radius: 20px 20px 20px 7px;
   background:
     radial-gradient(circle at 100% 0, color-mix(in srgb, var(--learn-accent) 16%, transparent), transparent 49%),
-    #FAF8F5;
-  box-shadow: 0 12px 30px rgba(15, 42, 61, 7%);
-  color: #0F2A3D;
+    #F9F6EE;
+  box-shadow: 0 12px 30px rgba(37, 37, 37, 7%);
+  color: #252525;
   text-decoration: none;
 }
 
@@ -89,11 +89,11 @@
   box-shadow: 20px -20px 0 -1px var(--learn-accent);
 }
 
-.learn-violet { --learn-accent: #1671c8; }
-.learn-coral { --learn-accent: #0F2A3D; }
-.learn-blue { --learn-accent: #1671c8; }
-.learn-mint { --learn-accent: #1671c8; }
-.learn-amber { --learn-accent: #0F2A3D; }
+.learn-violet { --learn-accent: #252525; }
+.learn-coral { --learn-accent: #252525; }
+.learn-blue { --learn-accent: #252525; }
+.learn-mint { --learn-accent: #252525; }
+.learn-amber { --learn-accent: #252525; }
 
 .what-learn-icon {
   position: absolute;
@@ -104,7 +104,7 @@
   height: 48px;
   place-items: center;
   border-radius: 16px;
-  background: color-mix(in srgb, var(--learn-accent) 12%, #FAF8F5);
+  background: color-mix(in srgb, var(--learn-accent) 12%, #F9F6EE);
   color: var(--learn-accent);
   transform: translateZ(18px);
 }
@@ -116,7 +116,7 @@
 }
 
 .what-learn-card-detail {
-  color: #1671c8;
+  color: #252525;
   font-size: 11px;
   font-weight: 650;
 }
@@ -153,17 +153,17 @@
 }
 
 .what-learn-card {
-  --learn-accent: #1671c8;
+  --learn-accent: #252525;
   position: relative;
   isolation: isolate;
-  border-color: rgba(250, 248, 245, 82%);
+  border-color: rgba(249, 246, 238, 82%);
   border-radius: 21px 21px 21px 8px;
   background:
-    radial-gradient(circle at 100% 0, rgba(22, 113, 200, 13%), transparent 48%),
-    linear-gradient(145deg, rgba(250, 248, 245, 88%), rgba(250, 248, 245, 74%));
+    radial-gradient(circle at 100% 0, rgba(37, 37, 37, 13%), transparent 48%),
+    linear-gradient(145deg, rgba(249, 246, 238, 88%), rgba(249, 246, 238, 74%));
   box-shadow:
-    0 18px 42px rgba(15, 42, 61, 7%),
-    inset 0 1px 0 rgba(250, 248, 245, 95%);
+    0 18px 42px rgba(37, 37, 37, 7%),
+    inset 0 1px 0 rgba(249, 246, 238, 95%);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   transform-style: preserve-3d;
@@ -176,21 +176,21 @@
 
 .what-learn-card:hover {
   transform: perspective(900px) translateY(-7px) rotateX(2deg) rotateY(-1deg);
-  border-color: rgba(22, 113, 200, 35%);
+  border-color: rgba(37, 37, 37, 35%);
   background:
-    radial-gradient(circle at 100% 0, rgba(22, 113, 200, 17%), transparent 48%),
-    linear-gradient(145deg, rgba(250, 248, 245, 96%), rgba(250, 248, 245, 90%));
+    radial-gradient(circle at 100% 0, rgba(37, 37, 37, 17%), transparent 48%),
+    linear-gradient(145deg, rgba(249, 246, 238, 96%), rgba(249, 246, 238, 90%));
   box-shadow:
-    0 25px 48px rgba(15, 42, 61, 12%),
-    inset 0 1px 0 #FAF8F5;
+    0 25px 48px rgba(37, 37, 37, 12%),
+    inset 0 1px 0 #F9F6EE;
 }
 
 .what-learn-icon {
   z-index: 2;
-  border: 1px solid rgba(22, 113, 200, 14%);
+  border: 1px solid rgba(37, 37, 37, 14%);
   border-radius: 15px;
-  background: rgba(22, 113, 200, 9%);
-  color: #1671c8;
+  background: rgba(37, 37, 37, 9%);
+  color: #252525;
   transform: translateZ(24px);
 }
 
@@ -202,20 +202,20 @@
 }
 
 .what-learn-card-title {
-  color: #0F2A3D;
+  color: #252525;
 }
 
 .what-learn-card-detail {
-  color: #1671c8;
+  color: #252525;
 }
 
 .what-learn-card::before {
-  border-color: rgba(22, 113, 200, 22%);
+  border-color: rgba(37, 37, 37, 22%);
 }
 
 .what-learn-card::after {
-  background: #1671c8;
-  box-shadow: 20px -20px 0 -1px rgba(22, 113, 200, 70%);
+  background: #252525;
+  box-shadow: 20px -20px 0 -1px rgba(37, 37, 37, 70%);
 }
 
 .what-learn-reflection {
@@ -223,7 +223,7 @@
   z-index: 1;
   inset: -30% auto -30% -75%;
   width: 48%;
-  background: linear-gradient(100deg, transparent, rgba(250, 248, 245, 62%), transparent);
+  background: linear-gradient(100deg, transparent, rgba(249, 246, 238, 62%), transparent);
   pointer-events: none;
   transform: skewX(-18deg);
   transition: left 780ms cubic-bezier(0.22, 1, 0.36, 1);

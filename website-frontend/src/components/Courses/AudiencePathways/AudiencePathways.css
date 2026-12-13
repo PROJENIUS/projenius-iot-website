@@ -12,7 +12,7 @@
 
 .audience-pathways-kicker,
 .capabilities-kicker {
-  color: #1671c8;
+  color: #252525;
   font-size: 10px;
   font-weight: 850;
   letter-spacing: 0.16em;
@@ -21,7 +21,7 @@
 .audience-pathways-heading h2,
 .capabilities-heading h2 {
   margin: 12px 0 10px;
-  color: #0F2A3D;
+  color: #252525;
   font-size: clamp(1.9rem, 3.4vw, 3rem);
   font-weight: 800;
   letter-spacing: -0.045em;
@@ -30,13 +30,13 @@
 
 .audience-pathways-heading h2 strong,
 .capabilities-heading h2 strong {
-  color: #1671c8;
+  color: #252525;
 }
 
 .audience-pathways-heading p,
 .capabilities-heading p {
   margin: 0;
-  color: #1671c8;
+  color: #252525;
   font-size: 14px;
   line-height: 1.7;
 }
@@ -48,28 +48,28 @@
 }
 
 .pathway-card {
-  --pathway-accent: #1671c8;
+  --pathway-accent: #252525;
   position: relative;
   display: flex;
   min-height: 260px;
   flex-direction: column;
   padding: 23px;
   overflow: hidden;
-  border: 1px solid #FAF8F5;
+  border: 1px solid #F9F6EE;
   border-radius: 20px;
   background:
     radial-gradient(circle at 100% 0, color-mix(in srgb, var(--pathway-accent) 10%, transparent), transparent 42%),
-    #FAF8F5;
-  box-shadow: 0 14px 35px rgba(15, 42, 61, 6%);
+    #F9F6EE;
+  box-shadow: 0 14px 35px rgba(37, 37, 37, 6%);
 }
 
 .pathway-college {
-  --pathway-accent: #1671c8;
+  --pathway-accent: #252525;
   border-radius: 28px 14px 28px 14px;
 }
 
 .pathway-maker {
-  --pathway-accent: #1671c8;
+  --pathway-accent: #252525;
   border-radius: 14px 28px 14px 28px;
 }
 
@@ -80,7 +80,7 @@
 }
 
 .pathway-number {
-  color: #1671c8;
+  color: #252525;
   font-size: 10px;
   font-weight: 850;
   letter-spacing: 0.13em;
@@ -92,13 +92,13 @@
   height: 46px;
   place-items: center;
   border-radius: 15px;
-  background: color-mix(in srgb, var(--pathway-accent) 11%, #FAF8F5);
+  background: color-mix(in srgb, var(--pathway-accent) 11%, #F9F6EE);
   color: var(--pathway-accent);
 }
 
 .pathway-card h3 {
   margin: 21px 0 7px;
-  color: #0F2A3D;
+  color: #252525;
   font-size: 21px;
   letter-spacing: -0.03em;
 }
@@ -106,7 +106,7 @@
 .pathway-card > p {
   max-width: 35ch;
   margin: 0 0 21px;
-  color: #1671c8;
+  color: #252525;
   font-size: 13px;
   line-height: 1.65;
 }
@@ -153,16 +153,16 @@
 
 /* Premium Consistent 3-Color UI for School, College & Professionals */
 .audience-pathways {
-  background: #FAF8F5;
+  background: #F9F6EE;
   overflow-x: clip;
   max-width: 100%;
 }
 
 .audience-pathway-card {
   border-radius: 22px;
-  border: 1px solid rgba(15, 42, 61, 0.08);
-  background: #FAF8F5;
-  box-shadow: 0 12px 30px rgba(15, 42, 61, 0.05);
+  border: 1px solid rgba(37, 37, 37, 0.08);
+  background: #F9F6EE;
+  box-shadow: 0 12px 30px rgba(37, 37, 37, 0.05);
   transition:
     transform 320ms cubic-bezier(0.22, 1, 0.36, 1),
     box-shadow 320ms ease,
@@ -171,31 +171,31 @@
 
 .audience-pathway-card:hover {
   transform: translateY(-5px);
-  border-color: rgba(22, 113, 200, 0.3);
-  box-shadow: 0 20px 42px rgba(15, 42, 61, 0.1);
+  border-color: rgba(37, 37, 37, 0.3);
+  box-shadow: 0 20px 42px rgba(37, 37, 37, 0.1);
 }
 
 .audience-pathway-icon {
-  background: rgba(22, 113, 200, 0.1) !important;
-  color: #1671c8 !important;
+  background: rgba(37, 37, 37, 0.1) !important;
+  color: #252525 !important;
 }
 
 .pathway-student {
-  --pathway-accent: #2879C8;
-  background: linear-gradient(145deg, #FFFFFF, #EAF4FF);
-  border-color: rgba(40, 121, 200, 0.2);
+  --pathway-accent: #252525;
+  background: linear-gradient(145deg, #F9F6EE, #E2E7EF);
+  border-color: rgba(37, 37, 37, 0.2);
 }
 
 .pathway-college {
-  --pathway-accent: #B97724;
-  background: linear-gradient(145deg, #FFFFFF, #FFF4DC);
-  border-color: rgba(185, 119, 36, 0.22);
+  --pathway-accent: #FBAD16;
+  background: linear-gradient(145deg, #F9F6EE, #F9F6EE);
+  border-color: rgba(251, 173, 22, 0.22);
 }
 
 .pathway-maker {
-  --pathway-accent: #7958B2;
-  background: linear-gradient(145deg, #FFFFFF, #F1EBFF);
-  border-color: rgba(121, 88, 178, 0.2);
+  --pathway-accent: #D92D62;
+  background: linear-gradient(145deg, #F9F6EE, #F9F6EE);
+  border-color: rgba(217, 45, 98, 0.2);
 }
 
 .pathway-card .pathway-icon {

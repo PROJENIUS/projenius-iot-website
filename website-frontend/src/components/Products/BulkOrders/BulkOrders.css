@@ -14,7 +14,7 @@
   position: relative;
   padding: clamp(36px, 6vw, 68px) clamp(22px, 5vw, 56px);
   border-radius: var(--radius-xl);
-  background: linear-gradient(135deg, var(--color-navy) 0%, #0F2A3D 55%, var(--color-blue-dark) 100%);
+  background: linear-gradient(135deg, var(--color-navy) 0%, #252525 55%, var(--color-blue-dark) 100%);
   color: var(--color-surface);
   overflow: hidden;
   box-shadow: var(--shadow-lg);
@@ -24,8 +24,8 @@
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(22, 113, 200, 0.14) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(22, 113, 200, 0.14) 1px, transparent 1px);
+    linear-gradient(rgba(37, 37, 37, 0.14) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(37, 37, 37, 0.14) 1px, transparent 1px);
   background-size: 28px 28px;
   pointer-events: none;
 }
@@ -35,9 +35,9 @@
   width: 54px;
   height: 54px;
   border-radius: var(--radius-lg);
-  background: rgba(22, 113, 200, 0.22);
-  border: 1px solid rgba(250, 248, 245, 0.28);
-  color: #1671c8;
+  background: rgba(37, 37, 37, 0.22);
+  border: 1px solid rgba(249, 246, 238, 0.28);
+  color: #252525;
   display: grid;
   place-items: center;
   pointer-events: none;
@@ -75,8 +75,8 @@
   margin-bottom: 12px;
   padding: 5px 12px;
   border-radius: var(--radius-pill);
-  background: rgba(22, 113, 200, 0.26);
-  color: #1671c8;
+  background: rgba(37, 37, 37, 0.26);
+  color: #252525;
   font-size: 11.5px;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -93,7 +93,7 @@
 
 .boc-content p {
   margin: 0 0 28px;
-  color: rgba(250, 248, 245, 0.85);
+  color: rgba(249, 246, 238, 0.85);
   font-size: clamp(1rem, 1.3vw, 1.12rem);
   line-height: 1.6;
 }
@@ -139,13 +139,13 @@
 }
 
 .boc-btn-ghost {
-  background: rgba(250, 248, 245, 0.1);
-  border: 1px solid rgba(250, 248, 245, 0.26);
+  background: rgba(249, 246, 238, 0.1);
+  border: 1px solid rgba(249, 246, 238, 0.26);
   color: var(--color-surface);
 }
 
 .boc-btn-ghost:hover {
-  background: rgba(250, 248, 245, 0.18);
+  background: rgba(249, 246, 238, 0.18);
   transform: translateY(-2px);
 }
 

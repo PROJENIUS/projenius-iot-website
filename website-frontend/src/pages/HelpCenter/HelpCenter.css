@@ -69,7 +69,7 @@
 .pj-help-cat-btn.is-active {
   background: var(--color-blue);
   border-color: var(--color-blue);
-  color: #FAF8F5;
+  color: #F9F6EE;
 }
 
 .pj-help-grid {
@@ -135,7 +135,7 @@
   padding: 28px;
   border-radius: var(--radius-lg);
   background: var(--color-navy);
-  color: #FAF8F5;
+  color: #F9F6EE;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -144,7 +144,7 @@
 }
 
 .pj-help-support-box h3 {
-  color: #FAF8F5;
+  color: #F9F6EE;
   margin-bottom: 6px;
 }
 

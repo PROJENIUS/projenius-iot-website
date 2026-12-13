@@ -14,6 +14,7 @@ import ProjectLab from "../../components/Home/ProjectLab/ProjectLab.jsx";
 import ParentSection from "../../components/Home/ParentSection/ParentSection.jsx";
 import HomeImpact from "../../components/Home/HomeImpact/HomeImpact.jsx";
 import TestimonialsSection from "../../components/Home/TestimonialsSection/TestimonialsSection.jsx";
+import WorkshopGallery from "../../components/Products/WorkshopGallery/WorkshopGallery.jsx";
 import CTASection from "../../components/CTASection/CTASection.jsx";
 import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
@@ -40,6 +41,7 @@ export default function Home() {
       <ProjectLab />
       <ParentSection />
       <TestimonialsSection reviewQuery={reviewsQuery} />
+      <WorkshopGallery />
       <HomeImpact reviewsQuery={reviewsQuery} />
       <CTASection />
     </main>

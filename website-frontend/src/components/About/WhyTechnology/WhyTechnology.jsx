@@ -81,7 +81,7 @@ export default function WhyTechnology() {
                           ? "M4 10 C 36 34, 84 34, 116 10"
                           : "M4 30 C 36 6, 84 6, 116 30"
                       }
-                      stroke="#1671c8"
+                      stroke="#252525"
                       strokeOpacity="0.45"
                       strokeWidth="2"
                       strokeDasharray="5 5"

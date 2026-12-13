@@ -13,10 +13,10 @@
    overflow-x: clip;
    overflow-y: visible;
   background:
-    radial-gradient(ellipse at 8% 7%, #FAF8F5 0, transparent 26%),
-    radial-gradient(ellipse at 94% 16%, #FAF8F5 0, transparent 23%),
-    linear-gradient(180deg, #FAF8F5 0%, #FAF8F5 48%, #FAF8F5 100%);
-  color: #0F2A3D;
+    radial-gradient(ellipse at 8% 7%, #F9F6EE 0, transparent 26%),
+    radial-gradient(ellipse at 94% 16%, #F9F6EE 0, transparent 23%),
+    linear-gradient(180deg, #F9F6EE 0%, #F9F6EE 48%, #F9F6EE 100%);
+  color: #252525;
 }
 .products-page:before,
 .products-page:after {
@@ -25,7 +25,7 @@
   width: 210px;
   height: 210px;
   border-radius: 50%;
-  background: #FAF8F580;
+  background: #F9F6EE80;
   content: "";
   pointer-events: none;
 }
@@ -36,7 +36,7 @@
 .products-page:after {
   top: 2200px;
   right: -150px;
-  background: #FAF8F570;
+  background: #F9F6EE70;
 }
 .products-shell {
   width: min(1500px, calc(100% - 64px));

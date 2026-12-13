@@ -23,9 +23,9 @@
   width: 100%;
   padding: 35px 0 42px;
   background:
-    radial-gradient(circle at 62% 25%, rgba(250, 248, 245, 0.72), transparent 31%),
-    radial-gradient(circle at 83% 65%, rgba(250, 248, 245, 0.55), transparent 28%),
-    linear-gradient(180deg, #FAF8F5 0%, #FAF8F5 100%);
+    radial-gradient(circle at 62% 25%, rgba(249, 246, 238, 0.72), transparent 31%),
+    radial-gradient(circle at 83% 65%, rgba(249, 246, 238, 0.55), transparent 28%),
+    linear-gradient(180deg, #F9F6EE 0%, #F9F6EE 100%);
 }
 
 .who-circle {
@@ -40,7 +40,7 @@
   left: -60px;
   width: 330px;
   height: 220px;
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .who-circle-top-right {
@@ -48,7 +48,7 @@
   right: -105px;
   width: 260px;
   height: 260px;
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .who-circle-bottom-left {
@@ -56,7 +56,7 @@
   left: -40px;
   width: 220px;
   height: 120px;
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .who-circle-bottom-right {
@@ -64,7 +64,7 @@
   bottom: -90px;
   width: 260px;
   height: 130px;
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 /* Keep the copy and learning cards together so the image can't push the cards down. */
@@ -170,7 +170,7 @@
 }
 
 .who-eyebrow {
-  color: #1671c8;
+  color: #252525;
   font-size: 16px;
   font-weight: 900;
   letter-spacing: 0.18em;
@@ -182,13 +182,13 @@
   width: 45px;
   height: 5px;
   border-radius: 10px;
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .who-content h2 {
   max-width: 650px;
   margin: 0;
-  color: #0F2A3D;
+  color: #252525;
   font-size: clamp(40px, 4.1vw, 62px);
   font-weight: 900;
   line-height: 1.08;
@@ -198,7 +198,7 @@
 .who-content h2 strong {
   position: relative;
   display: inline-block;
-  color: #1671c8;
+  color: #252525;
   font-weight: 900;
 }
 
@@ -209,7 +209,7 @@
   left: 0;
   height: 4px;
   border-radius: 10px;
-  background: #FAF8F5;
+  background: #F9F6EE;
   content: "";
   transform: rotate(-2deg);
 }
@@ -217,7 +217,7 @@
 .who-description {
   max-width: 660px;
   margin: 20px 0 0;
-  color: #1671c8;
+  color: #252525;
   font-size: 18px;
   font-weight: 500;
   line-height: 1.7;
@@ -234,20 +234,20 @@
   padding: 18px 15px;
   border: 1px solid transparent;
   border-radius: 16px;
-  box-shadow: 0 5px 15px rgba(22, 113, 200, 0.05);
+  box-shadow: 0 5px 15px rgba(37, 37, 37, 0.05);
   transition: transform 250ms ease, border-color 250ms ease, box-shadow 250ms ease;
 }
 
 .who-feature-blue {
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .who-feature-yellow {
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .who-feature-purple {
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .who-feature-icon {
@@ -261,23 +261,23 @@
 }
 
 .who-feature-blue .who-feature-icon {
-  color: #1671c8;
-  background: #FAF8F5;
+  color: #252525;
+  background: #F9F6EE;
 }
 
 .who-feature-yellow .who-feature-icon {
-  color: #0F2A3D;
-  background: #FAF8F5;
+  color: #252525;
+  background: #F9F6EE;
 }
 
 .who-feature-purple .who-feature-icon {
-  color: #1671c8;
-  background: #FAF8F5;
+  color: #252525;
+  background: #F9F6EE;
 }
 
 .who-feature-card h3 {
   margin: 0 0 8px;
-  color: #0F2A3D;
+  color: #252525;
   font-size: 17px;
   font-weight: 900;
   line-height: 1.35;
@@ -286,7 +286,7 @@
 
 .who-feature-card p {
   margin: 0;
-  color: #1671c8;
+  color: #252525;
   font-size: 15px;
   line-height: 1.6;
   overflow-wrap: break-word;
@@ -297,18 +297,18 @@
 }
 
 .who-feature-blue:hover {
-  border-color: #FAF8F5;
-  box-shadow: 0 12px 25px rgba(22, 113, 200, 0.15);
+  border-color: #F9F6EE;
+  box-shadow: 0 12px 25px rgba(37, 37, 37, 0.15);
 }
 
 .who-feature-yellow:hover {
-  border-color: #FAF8F5;
-  box-shadow: 0 12px 25px rgba(250, 248, 245, 0.15);
+  border-color: #F9F6EE;
+  box-shadow: 0 12px 25px rgba(249, 246, 238, 0.15);
 }
 
 .who-feature-purple:hover {
-  border-color: #FAF8F5;
-  box-shadow: 0 12px 25px rgba(22, 113, 200, 0.15);
+  border-color: #F9F6EE;
+  box-shadow: 0 12px 25px rgba(37, 37, 37, 0.15);
 }
 
 /* Six smaller cards under the image, arranged in 3 columns x 2 rows. */
@@ -321,18 +321,18 @@
   min-width: 0;
   min-height: 108px;
   padding: 12px 8px;
-  border: 1px solid #FAF8F5;
+  border: 1px solid #F9F6EE;
   border-radius: 15px;
-  background: rgba(250, 248, 245, 0.96);
-  box-shadow: 0 5px 16px rgba(22, 113, 200, 0.06);
+  background: rgba(249, 246, 238, 0.96);
+  box-shadow: 0 5px 16px rgba(37, 37, 37, 0.06);
   text-align: center;
   transition: transform 250ms ease, border-color 250ms ease, box-shadow 250ms ease;
 }
 
 .who-trust-card:hover {
   transform: translateY(-3px);
-  border-color: #FAF8F5;
-  box-shadow: 0 10px 22px rgba(22, 113, 200, 0.1);
+  border-color: #F9F6EE;
+  box-shadow: 0 10px 22px rgba(37, 37, 37, 0.1);
 }
 
 .who-trust-icon {
@@ -342,25 +342,25 @@
   width: 34px;
   height: 34px;
   border-radius: 11px;
-  color: #1671c8;
-  background: #FAF8F5;
+  color: #252525;
+  background: #F9F6EE;
 }
 
 .who-trust-rating .who-trust-icon {
-  color: #0F2A3D;
-  background: #FAF8F5;
+  color: #252525;
+  background: #F9F6EE;
 }
 
 .who-trust-students .who-trust-icon,
 .who-trust-projects .who-trust-icon {
-  color: #1671c8;
-  background: #FAF8F5;
+  color: #252525;
+  background: #F9F6EE;
 }
 
 .who-trust-certified .who-trust-icon,
 .who-trust-hands-on .who-trust-icon {
-  color: #1671c8;
-  background: #FAF8F5;
+  color: #252525;
+  background: #F9F6EE;
 }
 
 .who-trust-copy {
@@ -373,7 +373,7 @@
 }
 
 .who-trust-copy strong {
-  color: #0F2A3D;
+  color: #252525;
   font-size: clamp(16px, 1.5vw, 22px);
   font-weight: 900;
   line-height: 1.2;
@@ -381,7 +381,7 @@
 }
 
 .who-trust-copy span {
-  color: #1671c8;
+  color: #252525;
   font-size: clamp(11px, 0.95vw, 14px);
   font-weight: 650;
   line-height: 1.35;
@@ -397,9 +397,9 @@
   height: 480px;
   border-radius: 50%;
   background:
-    radial-gradient(circle at 48% 48%, rgba(22, 113, 200, 0.3), transparent 34%),
-    radial-gradient(circle at 76% 35%, rgba(250, 248, 245, 0.22), transparent 32%),
-    radial-gradient(circle at 32% 75%, rgba(250, 248, 245, 0.18), transparent 28%);
+    radial-gradient(circle at 48% 48%, rgba(37, 37, 37, 0.3), transparent 34%),
+    radial-gradient(circle at 76% 35%, rgba(249, 246, 238, 0.22), transparent 32%),
+    radial-gradient(circle at 32% 75%, rgba(249, 246, 238, 0.18), transparent 28%);
   filter: blur(14px);
   pointer-events: none;
 }
@@ -407,7 +407,7 @@
 .who-orbit {
   position: absolute;
   z-index: 1;
-  border: 2px dashed rgba(22, 113, 200, 0.3);
+  border: 2px dashed rgba(37, 37, 37, 0.3);
   border-radius: 50%;
   pointer-events: none;
 }
@@ -423,7 +423,7 @@
   top: 6px;
   width: 96%;
   height: 83%;
-  border-color: rgba(22, 113, 200, 0.16);
+  border-color: rgba(37, 37, 37, 0.16);
   transform: rotate(9deg);
 }
 
@@ -436,7 +436,7 @@
   height: auto;
   margin-top: 0;
   object-fit: contain;
-  filter: drop-shadow(0 22px 30px rgba(22, 113, 200, 0.08));
+  filter: drop-shadow(0 22px 30px rgba(37, 37, 37, 0.08));
 }
 
 /* Laptop and smaller desktop. */
@@ -703,48 +703,48 @@
 }
 
 .who-feature-blue {
-  border-color: rgba(36, 113, 200, 0.2);
-  background: linear-gradient(145deg, #F2F8FF, #E2EEFF);
+  border-color: rgba(37, 37, 37, 0.2);
+  background: linear-gradient(145deg, #F9F6EE, #E2E7EF);
 }
 
 .who-feature-yellow {
-  border-color: rgba(202, 145, 35, 0.22);
-  background: linear-gradient(145deg, #FFF9E8, #FFF0C8);
+  border-color: rgba(251, 173, 22, 0.22);
+  background: linear-gradient(145deg, #F9F6EE, #F9F6EE);
 }
 
 .who-feature-purple {
-  border-color: rgba(125, 91, 190, 0.2);
-  background: linear-gradient(145deg, #F8F3FF, #ECE3FF);
+  border-color: rgba(217, 45, 98, 0.2);
+  background: linear-gradient(145deg, #F9F6EE, #E2E7EF);
 }
 
 .who-feature-blue .who-feature-icon {
-  color: #276CB5;
-  background: #DCEBFF;
+  color: #252525;
+  background: #E2E7EF;
 }
 
 .who-feature-yellow .who-feature-icon {
-  color: #9B6A12;
-  background: #FFE6A5;
+  color: #FBAD16;
+  background: #F9F6EE;
 }
 
 .who-feature-purple .who-feature-icon {
-  color: #7450AC;
-  background: #E3D5FF;
+  color: #D92D62;
+  background: #E2E7EF;
 }
 
 .who-feature-blue:hover {
-  border-color: rgba(36, 113, 200, 0.42);
-  box-shadow: 0 16px 30px rgba(36, 113, 200, 0.16);
+  border-color: rgba(37, 37, 37, 0.42);
+  box-shadow: 0 16px 30px rgba(37, 37, 37, 0.16);
 }
 
 .who-feature-yellow:hover {
-  border-color: rgba(202, 145, 35, 0.42);
-  box-shadow: 0 16px 30px rgba(202, 145, 35, 0.16);
+  border-color: rgba(251, 173, 22, 0.42);
+  box-shadow: 0 16px 30px rgba(251, 173, 22, 0.16);
 }
 
 .who-feature-purple:hover {
-  border-color: rgba(125, 91, 190, 0.4);
-  box-shadow: 0 16px 30px rgba(125, 91, 190, 0.16);
+  border-color: rgba(217, 45, 98, 0.4);
+  box-shadow: 0 16px 30px rgba(217, 45, 98, 0.16);
 }
 
 @media (hover: none) {
@@ -789,7 +789,7 @@
 }
 
 .who-eyebrow {
-  color: #1671c8;
+  color: #252525;
   font-size: 19px;
   font-weight: 900;
   letter-spacing: 0.16em;
@@ -803,14 +803,14 @@
   width: 42px;
   height: 2px;
   border-radius: 10px;
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 /* Keep the main heading in the existing left content column. */
 .who-content h2 {
   max-width: 1000px;
   margin: 0;
-  color: #0F2A3D;
+  color: #252525;
   font-size: clamp(38px, 4vw, 57px);
   font-weight: 900;
   line-height: 1.04;
@@ -819,7 +819,7 @@
 }
 
 .who-content h2 strong {
-  color: #1671c8;
+  color: #252525;
   font-weight: 900;
 }
 
@@ -881,10 +881,10 @@
 .who-feature-card {
   min-height: 180px;
   padding: 18px;
-  border: 1px solid rgba(22, 113, 200, 0.12);
+  border: 1px solid rgba(37, 37, 37, 0.12);
   border-radius: 18px;
-  background: linear-gradient(145deg, #FFFFFF, #FAF8F5);
-  box-shadow: 0 12px 28px rgba(15, 42, 61, 0.07);
+  background: linear-gradient(145deg, #F9F6EE, #F9F6EE);
+  box-shadow: 0 12px 28px rgba(37, 37, 37, 0.07);
 }
 
 .who-feature-card h3 {
@@ -911,7 +911,7 @@
 
 .who-feature-card:hover {
   border-color: var(--color-blue-border);
-  box-shadow: 0 18px 34px rgba(15, 42, 61, 0.11);
+  box-shadow: 0 18px 34px rgba(37, 37, 37, 0.11);
 }
 
 .who-orbit-one {

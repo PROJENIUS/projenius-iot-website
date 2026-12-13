@@ -12,7 +12,7 @@
       180deg,
       var(--color-base) 0px,
       var(--color-base) 38px,
-      rgba(15, 42, 61, 0.045) 39px,
+      rgba(37, 37, 37, 0.045) 39px,
       var(--color-base) 40px
     );
 }
@@ -65,7 +65,7 @@
   border-radius: var(--radius-xl);
   background: var(--color-surface);
   border: 1px solid var(--color-border);
-  box-shadow: 0 14px 32px rgba(15, 42, 61, 0.09);
+  box-shadow: 0 14px 32px rgba(37, 37, 37, 0.09);
   cursor: pointer;
   font-family: var(--font-body);
   opacity: 1 !important;
@@ -88,7 +88,7 @@
 .klp-pinned-card.is-active {
   transform: translateY(-6px) rotate(0deg) scale(1.025);
   border-color: var(--color-blue);
-  box-shadow: 0 22px 44px rgba(22, 113, 200, 0.16);
+  box-shadow: 0 22px 44px rgba(37, 37, 37, 0.16);
   z-index: 2;
 }
 
@@ -100,21 +100,21 @@
   width: 22px;
   height: 22px;
   border-radius: 50%;
-  background: radial-gradient(circle at 32% 32%, #1671c8 0%, var(--color-blue) 60%, var(--color-blue-dark) 100%);
+  background: radial-gradient(circle at 32% 32%, #252525 0%, var(--color-blue) 60%, var(--color-blue-dark) 100%);
   border: 2px solid var(--color-surface);
-  box-shadow: 0 6px 12px rgba(22, 113, 200, 0.4);
+  box-shadow: 0 6px 12px rgba(37, 37, 37, 0.4);
   z-index: 3;
 }
 
 .klp-note-inner {
   padding: 20px 18px 22px;
   border-radius: var(--radius-lg);
-  background: linear-gradient(180deg, rgba(22, 113, 200, 0.07) 0%, rgba(22, 113, 200, 0.03) 100%);
-  border: 1px solid rgba(22, 113, 200, 0.12);
+  background: linear-gradient(180deg, rgba(37, 37, 37, 0.07) 0%, rgba(37, 37, 37, 0.03) 100%);
+  border: 1px solid rgba(37, 37, 37, 0.12);
 }
 
 .klp-pinned-card.is-active .klp-note-inner {
-  background: linear-gradient(180deg, rgba(22, 113, 200, 0.13) 0%, rgba(22, 113, 200, 0.05) 100%);
+  background: linear-gradient(180deg, rgba(37, 37, 37, 0.13) 0%, rgba(37, 37, 37, 0.05) 100%);
 }
 
 .klp-note-num {

@@ -52,7 +52,7 @@
 }
 
 .pc-table tbody tr:hover td {
-  background: rgba(22, 113, 200, 0.03);
+  background: rgba(37, 37, 37, 0.03);
 }
 
 .pc-sticky-col {
@@ -73,7 +73,7 @@
 }
 
 .pc-featured-col {
-  background: rgba(22, 113, 200, 0.06);
+  background: rgba(37, 37, 37, 0.06);
 }
 
 .pc-table thead .pc-featured-col {

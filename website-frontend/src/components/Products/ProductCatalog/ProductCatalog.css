@@ -246,8 +246,8 @@
   position: relative;
   height: 210px;
   border-radius: var(--radius-lg);
-  background: linear-gradient(145deg, var(--color-base) 0%, rgba(22, 113, 200, 0.06) 100%);
-  border: 1px solid rgba(15, 42, 61, 0.06);
+  background: linear-gradient(145deg, var(--color-base) 0%, rgba(37, 37, 37, 0.06) 100%);
+  border: 1px solid rgba(37, 37, 37, 0.06);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -328,7 +328,7 @@
   margin-bottom: 16px;
   padding: 10px 12px;
   border-radius: var(--radius-md);
-  background: rgba(22, 113, 200, 0.04);
+  background: rgba(37, 37, 37, 0.04);
   border-left: 3px solid var(--color-blue);
 }
 
@@ -390,7 +390,7 @@
   transform: rotateX(var(--rx)) rotateY(var(--ry));
   transform-style: preserve-3d;
   background:
-    radial-gradient(circle at var(--mx) var(--my), rgba(22, 113, 200, 0.1), transparent 55%),
+    radial-gradient(circle at var(--mx) var(--my), rgba(37, 37, 37, 0.1), transparent 55%),
     var(--color-surface);
   box-shadow: var(--shadow-md);
 }
@@ -407,13 +407,13 @@
 /* Card B: Layered Product Card with animated border & parallax */
 .kit-variant-b .kit-card-surface {
   background: linear-gradient(180deg, var(--color-surface) 0%, var(--color-base) 100%);
-  box-shadow: 0 10px 0 -4px rgba(22, 113, 200, 0.12), var(--shadow-sm);
+  box-shadow: 0 10px 0 -4px rgba(37, 37, 37, 0.12), var(--shadow-sm);
 }
 
 .kit-variant-b:hover .kit-card-surface {
   transform: translateY(-6px);
   border-color: var(--color-blue);
-  box-shadow: 0 16px 0 -6px rgba(22, 113, 200, 0.2), var(--shadow-lg);
+  box-shadow: 0 16px 0 -6px rgba(37, 37, 37, 0.2), var(--shadow-lg);
 }
 
 .kit-variant-b:hover .kit-visual-img {
@@ -423,7 +423,7 @@
 /* Card C: Technical Blueprint Card with circuit grid & spec reveal */
 .kit-variant-c .kit-card-surface {
   background: var(--color-navy);
-  border-color: rgba(22, 113, 200, 0.35);
+  border-color: rgba(37, 37, 37, 0.35);
   color: var(--color-surface);
 }
 
@@ -432,22 +432,22 @@
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(22, 113, 200, 0.12) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(22, 113, 200, 0.12) 1px, transparent 1px);
+    linear-gradient(rgba(37, 37, 37, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(37, 37, 37, 0.12) 1px, transparent 1px);
   background-size: 22px 22px;
   pointer-events: none;
   opacity: 0.55;
 }
 
 .kit-variant-c .kit-card-level {
-  background: rgba(22, 113, 200, 0.24);
-  color: #1671c8;
+  background: rgba(37, 37, 37, 0.24);
+  color: #252525;
 }
 
 .kit-variant-c .kit-card-projects,
 .kit-variant-c .kit-audience-meta,
 .kit-variant-c .kit-card-desc {
-  color: rgba(250, 248, 245, 0.78);
+  color: rgba(249, 246, 238, 0.78);
 }
 
 .kit-variant-c .kit-card-content h3,
@@ -456,21 +456,21 @@
 }
 
 .kit-variant-c .kit-components-list li {
-  background: rgba(250, 248, 245, 0.08);
-  border-color: rgba(250, 248, 245, 0.16);
+  background: rgba(249, 246, 238, 0.08);
+  border-color: rgba(249, 246, 238, 0.16);
   color: var(--color-surface);
 }
 
 .kit-variant-c .kit-outcome-block {
-  background: rgba(22, 113, 200, 0.18);
+  background: rgba(37, 37, 37, 0.18);
 }
 
 .kit-variant-c .kit-outcome-block p {
-  color: rgba(250, 248, 245, 0.9);
+  color: rgba(249, 246, 238, 0.9);
 }
 
 .kit-variant-c .kit-card-footer {
-  border-top-color: rgba(250, 248, 245, 0.14);
+  border-top-color: rgba(249, 246, 238, 0.14);
 }
 
 .kit-variant-c .kit-explore-cta {
@@ -500,16 +500,16 @@
 /* Card E: Stacked Modular Card with layered elevation */
 .kit-variant-e .kit-card-surface {
   box-shadow:
-    6px 6px 0 0 rgba(22, 113, 200, 0.12),
-    12px 12px 0 0 rgba(15, 42, 61, 0.05),
+    6px 6px 0 0 rgba(37, 37, 37, 0.12),
+    12px 12px 0 0 rgba(37, 37, 37, 0.05),
     var(--shadow-sm);
 }
 
 .kit-variant-e:hover .kit-card-surface {
   transform: translate(-3px, -4px);
   box-shadow:
-    9px 9px 0 0 rgba(22, 113, 200, 0.2),
-    18px 18px 0 0 rgba(15, 42, 61, 0.08),
+    9px 9px 0 0 rgba(37, 37, 37, 0.2),
+    18px 18px 0 0 rgba(37, 37, 37, 0.08),
     var(--shadow-md);
 }
 

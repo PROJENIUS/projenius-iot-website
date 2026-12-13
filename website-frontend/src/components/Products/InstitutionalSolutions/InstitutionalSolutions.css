@@ -78,8 +78,8 @@
 }
 
 .is-bento-featured .is-bento-tag {
-  background: rgba(22, 113, 200, 0.28);
-  color: #1671c8;
+  background: rgba(37, 37, 37, 0.28);
+  color: #252525;
 }
 
 .is-bento-body h3 {
@@ -103,7 +103,7 @@
 }
 
 .is-bento-featured .is-bento-body p {
-  color: rgba(250, 248, 245, 0.8);
+  color: rgba(249, 246, 238, 0.8);
 }
 
 .is-bento-list {
@@ -115,7 +115,7 @@
 }
 
 .is-bento-featured .is-bento-list {
-  color: rgba(250, 248, 245, 0.88);
+  color: rgba(249, 246, 238, 0.88);
 }
 
 .is-bento-cta {

@@ -18,9 +18,9 @@
   padding: 32px 0 40px;
   overflow: hidden;
   background:
-    radial-gradient(ellipse at 18% 20%, rgba(250, 248, 245, 0.65), transparent 36%),
-    radial-gradient(ellipse at 80% 18%, rgba(250, 248, 245, 0.48), transparent 34%),
-    linear-gradient(120deg, #FAF8F5, #FAF8F5 52%, #FAF8F5);
+    radial-gradient(ellipse at 18% 20%, rgba(249, 246, 238, 0.65), transparent 36%),
+    radial-gradient(ellipse at 80% 18%, rgba(249, 246, 238, 0.48), transparent 34%),
+    linear-gradient(120deg, #F9F6EE, #F9F6EE 52%, #F9F6EE);
   box-sizing: border-box;
 }
 
@@ -51,7 +51,7 @@
   height: 240px;
   left: -175px;
   top: 145px;
-  background: rgba(22, 113, 200, 0.17);
+  background: rgba(37, 37, 37, 0.17);
 }
 
 .why-learn-decoration-right {
@@ -59,7 +59,7 @@
   height: 240px;
   right: -160px;
   top: -145px;
-  background: rgba(250, 248, 245, 0.17);
+  background: rgba(249, 246, 238, 0.17);
 }
 
 .why-learn-dots {
@@ -68,7 +68,7 @@
   height: 65px;
   pointer-events: none;
   opacity: 0.65;
-  background-image: radial-gradient(#FAF8F5 2px, transparent 2.5px);
+  background-image: radial-gradient(#F9F6EE 2px, transparent 2.5px);
   background-size: 16px 16px;
 }
 
@@ -104,7 +104,7 @@
   justify-content: center;
   gap: 14px;
   margin-bottom: 14px;
-  color: #1671c8;
+  color: #252525;
   font-size: 15px;
   font-weight: 900;
   letter-spacing: 0.22em;
@@ -115,12 +115,12 @@
   width: 45px;
   height: 2px;
   flex-shrink: 0;
-  background: #1671c8;
+  background: #252525;
 }
 
 .why-learn-heading h2 {
   margin: 0;
-  color: #0F2A3D;
+  color: #252525;
   font-size: clamp(38px, 4.2vw, 60px);
   font-weight: 900;
   line-height: 1.04;
@@ -128,13 +128,13 @@
 }
 
 .why-learn-heading h2 strong {
-  color: #1671c8;
+  color: #252525;
 }
 
 .why-learn-heading > p {
   margin: 10px auto 0;
   max-width: 1000px;
-  color: #1671c8;
+  color: #252525;
   font-size: 19px;
   font-weight: 500;
   line-height: 1.55;
@@ -172,13 +172,13 @@
 }
 
 .why-learn-line-track {
-  stroke: rgba(22, 113, 200, 0.18);
+  stroke: rgba(37, 37, 37, 0.18);
   stroke-width: 2;
   stroke-dasharray: 5 8;
 }
 
 .why-learn-line-draw {
-  stroke: #1671c8;
+  stroke: #252525;
   stroke-width: 2.5;
   stroke-dasharray: 1600;
   stroke-dashoffset: 1600;
@@ -193,7 +193,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #1671c8;
+  color: #252525;
   opacity: 0;
 }
 
@@ -217,8 +217,8 @@
 /* Cards */
 
 .why-learn-card {
-  --card-color: #1671c8;
-  --card-hover: #FAF8F5;
+  --card-color: #252525;
+  --card-hover: #F9F6EE;
 
   position: relative;
   min-width: 0;
@@ -230,18 +230,18 @@
 }
 
 .why-learn-pink {
-  --card-color: #FAF8F5;
-  --card-hover: #FAF8F5;
+  --card-color: #F9F6EE;
+  --card-hover: #F9F6EE;
 }
 
 .why-learn-green {
-  --card-color: #1671c8;
-  --card-hover: #FAF8F5;
+  --card-color: #252525;
+  --card-hover: #F9F6EE;
 }
 
 .why-learn-purple {
-  --card-color: #1671c8;
-  --card-hover: #FAF8F5;
+  --card-color: #252525;
+  --card-hover: #F9F6EE;
 }
 
 .why-learn-visible .why-learn-card {
@@ -272,20 +272,20 @@
   width: min(205px, 88%);
   height: 145px;
   border-radius: 50%;
-  background: rgba(22, 113, 200, 0.17);
+  background: rgba(37, 37, 37, 0.17);
   transition: transform 0.3s ease, background-color 0.3s ease;
 }
 
 .why-learn-pink .why-learn-image-circle {
-  background: rgba(250, 248, 245, 0.18);
+  background: rgba(249, 246, 238, 0.18);
 }
 
 .why-learn-green .why-learn-image-circle {
-  background: rgba(22, 113, 200, 0.18);
+  background: rgba(37, 37, 37, 0.18);
 }
 
 .why-learn-purple .why-learn-image-circle {
-  background: rgba(250, 248, 245, 0.2);
+  background: rgba(249, 246, 238, 0.2);
 }
 
 .why-learn-image {
@@ -307,7 +307,7 @@
     whyLearnImageFloat 4.2s ease-in-out calc(3s + var(--float-delay)) infinite;
 }
 
-/* #FAF8F5 text panel */
+/* #F9F6EE text panel */
 
 .why-learn-card-content {
   position: relative;
@@ -316,9 +316,9 @@
   min-height: 185px;
   padding: 60px 20px 22px;
   text-align: center;
-  border: 1.5px solid rgba(250, 248, 245, 0.55);
+  border: 1.5px solid rgba(249, 246, 238, 0.55);
   border-radius: 29px;
-  background: rgba(250, 248, 245, 0.83);
+  background: rgba(249, 246, 238, 0.83);
   transition:
     border-color 0.25s ease,
     background-color 0.25s ease,
@@ -328,7 +328,7 @@
 
 .why-learn-card-content h3 {
   margin: 0 0 7px;
-  color: #0F2A3D;
+  color: #252525;
   font-size: clamp(18px, 1.45vw, 23px);
   font-weight: 900;
   line-height: 1.25;
@@ -338,7 +338,7 @@
 .why-learn-card-content p {
   max-width: 290px;
   margin: 0 auto;
-  color: #1671c8;
+  color: #252525;
   font-size: 18px;
   font-weight: 500;
   line-height: 1.45;
@@ -351,7 +351,7 @@
   align-items: center;
   justify-content: center;
   margin: 12px auto 0;
-  color: #FAF8F5;
+  color: #F9F6EE;
   background: var(--card-color);
   border: 1px solid var(--card-color);
   border-radius: 50%;
@@ -363,7 +363,7 @@
 .why-learn-card:focus-within .why-learn-card-content {
   border-color: var(--card-color);
   background: var(--card-hover);
-  box-shadow: 0 12px 25px rgba(15, 42, 61, 0.14);
+  box-shadow: 0 12px 25px rgba(37, 37, 37, 0.14);
   transform: translateY(-4px);
 }
 
@@ -372,19 +372,19 @@
 }
 
 .why-learn-blue:hover .why-learn-image-circle {
-  background: rgba(22, 113, 200, 0.24);
+  background: rgba(37, 37, 37, 0.24);
 }
 
 .why-learn-pink:hover .why-learn-image-circle {
-  background: rgba(250, 248, 245, 0.24);
+  background: rgba(249, 246, 238, 0.24);
 }
 
 .why-learn-green:hover .why-learn-image-circle {
-  background: rgba(22, 113, 200, 0.24);
+  background: rgba(37, 37, 37, 0.24);
 }
 
 .why-learn-purple:hover .why-learn-image-circle {
-  background: rgba(22, 113, 200, 0.25);
+  background: rgba(37, 37, 37, 0.25);
 }
 
 /* Animations */
@@ -718,13 +718,13 @@
 }
 
 .why-learn-line-track {
-  stroke: rgba(22, 113, 200, 0.18);
+  stroke: rgba(37, 37, 37, 0.18);
   stroke-width: 2;
   stroke-dasharray: 4 8;
 }
 
 .why-learn-line-draw {
-  stroke: #1671c8;
+  stroke: #252525;
   stroke-width: 2.5;
   stroke-dasharray: 1600;
   stroke-dashoffset: 1600;
@@ -740,9 +740,9 @@
   justify-content: center;
   width: 32px;
   height: 32px;
-  color: #1671c8;
+  color: #252525;
   opacity: 0;
-  filter: drop-shadow(0 2px 3px rgba(22, 113, 200, 0.18));
+  filter: drop-shadow(0 2px 3px rgba(37, 37, 37, 0.18));
 }
 
 /* Draw the path and fly the plane once when revealed */
@@ -831,17 +831,17 @@
 
 /* Clean Vector Icon Badge & Consistent 3-Color UI */
 .why-learn-section {
-  background: #FAF8F5;
+  background: #F9F6EE;
   overflow-x: clip;
   max-width: 100%;
 }
 
 .why-learn-card {
   border-radius: 22px;
-  border: 1px solid rgba(15, 42, 61, 0.08);
-  background: #FAF8F5;
+  border: 1px solid rgba(37, 37, 37, 0.08);
+  background: #F9F6EE;
   padding: 28px 22px;
-  box-shadow: 0 12px 28px rgba(15, 42, 61, 0.05);
+  box-shadow: 0 12px 28px rgba(37, 37, 37, 0.05);
   transition:
     transform 300ms cubic-bezier(0.22, 1, 0.36, 1),
     box-shadow 300ms ease,
@@ -850,8 +850,8 @@
 
 .why-learn-card:hover {
   transform: translateY(-5px);
-  border-color: rgba(22, 113, 200, 0.28);
-  box-shadow: 0 18px 38px rgba(15, 42, 61, 0.09);
+  border-color: rgba(37, 37, 37, 0.28);
+  box-shadow: 0 18px 38px rgba(37, 37, 37, 0.09);
 }
 
 .why-learn-icon-badge {
@@ -861,57 +861,57 @@
   height: 60px;
   margin: 0 auto 18px;
   border-radius: 16px;
-  background: rgba(22, 113, 200, 0.12);
-  color: #1671c8;
+  background: rgba(37, 37, 37, 0.12);
+  color: #252525;
   transition: background-color 280ms ease, color 280ms ease, transform 280ms ease;
 }
 
 .why-learn-card:hover .why-learn-icon-badge {
-  background: #1671c8;
-  color: #FAF8F5;
+  background: #252525;
+  color: #F9F6EE;
   transform: scale(1.05);
 }
 
 .why-learn-blue {
-  --card-color: #2879C8;
-  --card-hover: #EAF4FF;
-  --card-tint: #DCEBFF;
-  --card-surface: #F7FBFF;
+  --card-color: #252525;
+  --card-hover: #E2E7EF;
+  --card-tint: #E2E7EF;
+  --card-surface: #F9F6EE;
 }
 
 .why-learn-pink {
-  --card-color: #B97724;
-  --card-hover: #FFF4DC;
-  --card-tint: #FFE8B6;
-  --card-surface: #FFFCF5;
+  --card-color: #FBAD16;
+  --card-hover: #F9F6EE;
+  --card-tint: #F9F6EE;
+  --card-surface: #F9F6EE;
 }
 
 .why-learn-green {
-  --card-color: #228273;
-  --card-hover: #EAF7F2;
-  --card-tint: #D7EFE7;
-  --card-surface: #F7FCFA;
+  --card-color: #252525;
+  --card-hover: #F9F6EE;
+  --card-tint: #E2E7EF;
+  --card-surface: #F9F6EE;
 }
 
 .why-learn-purple {
-  --card-color: #7958B2;
-  --card-hover: #F2EDFF;
-  --card-tint: #E4D9FF;
-  --card-surface: #FBF9FF;
+  --card-color: #D92D62;
+  --card-hover: #F9F6EE;
+  --card-tint: #E2E7EF;
+  --card-surface: #F9F6EE;
 }
 
 .why-learn-card-content {
   border-color: color-mix(in srgb, var(--card-color) 20%, transparent);
-  background: linear-gradient(145deg, #FFFFFF, var(--card-surface) 58%, var(--card-tint));
+  background: linear-gradient(145deg, #F9F6EE, var(--card-surface) 58%, var(--card-tint));
   box-shadow: 0 14px 30px color-mix(in srgb, var(--card-color) 10%, transparent);
 }
 
 .why-learn-card-content h3 {
-  color: #17364D;
+  color: #252525;
 }
 
 .why-learn-card-content p {
-  color: #526A7D;
+  color: #252525;
 }
 
 .why-learn-icon-badge {
@@ -923,5 +923,5 @@
 
 .why-learn-card:hover .why-learn-icon-badge {
   background: var(--card-color);
-  color: #FFFFFF;
+  color: #F9F6EE;
 }

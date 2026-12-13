@@ -9,10 +9,10 @@
 
  .blog-card {
   overflow: hidden;
-  border: 1px solid #FAF8F5;
+  border: 1px solid #F9F6EE;
   border-radius: 19px;
-  background: #FAF8F5;
-  box-shadow: 0 10px 28px rgba(15, 42, 61, 0.045);
+  background: #F9F6EE;
+  box-shadow: 0 10px 28px rgba(37, 37, 37, 0.045);
   transition: 0.22s ease;
 }
 .blog-card:hover {
@@ -22,7 +22,7 @@
   height: 150px;
   display: grid;
   place-items: center;
-  background: linear-gradient(135deg, #FAF8F5, #FAF8F5, #FAF8F5);
+  background: linear-gradient(135deg, #F9F6EE, #F9F6EE, #F9F6EE);
 }
 .blog-image span {
   font-size: 47px;
@@ -34,21 +34,21 @@
   display: flex;
   justify-content: space-between;
   gap: 10px;
-  color: #1671c8;
+  color: #252525;
   font-size: 15px;
 }
 .blog-meta span {
-  color: #1671c8;
+  color: #252525;
   font-weight: 900;
 }
 .blog-body h3 {
   margin: 12px 0 8px;
-  color: #0F2A3D;
+  color: #252525;
   font-size: 19px;
 }
 .blog-body p {
   margin: 0 0 17px;
-  color: #1671c8;
+  color: #252525;
   font-size: 15px;
   line-height: 1.65;
 }
@@ -56,7 +56,7 @@
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  color: #1671c8;
+  color: #252525;
   font-size: 15px;
   font-weight: 900;
   text-decoration: none;

@@ -110,7 +110,7 @@ export default function PageHero({
             >
               <path
                 d="M4 12 C 95 2, 265 2, 356 12"
-                stroke="#FFD447"
+                stroke="#FBAD16"
                 strokeWidth="3.5"
                 strokeLinecap="round"
               />

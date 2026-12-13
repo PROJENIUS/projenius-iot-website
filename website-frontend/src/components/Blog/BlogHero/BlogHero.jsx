@@ -11,6 +11,8 @@
  */
 
 import { useEffect, useRef, useState } from "react";
+import { ArrowDown, ArrowRight } from "lucide-react";
+import { Link } from "react-router-dom";
 import blogHeroImage from "../../../assets/Blog/BlogHero/blog-hero.png";
 import "./BlogHero.css";
 
@@ -52,10 +54,6 @@ export default function BlogHero() {
         aria-hidden="true"
       />
       <div
-        className="blog-hero-decoration blog-hero-decoration-two"
-        aria-hidden="true"
-      />
-      <div
         className="blog-hero-decoration blog-hero-decoration-three"
         aria-hidden="true"
       />
@@ -71,15 +69,21 @@ export default function BlogHero() {
           <h1 id="blog-hero-title">
             Simple technology
             <br className="blog-hero-desktop-break" />{" "}
-            ideas for
-            <br className="blog-hero-desktop-break" />{" "}
-            <span>curious minds.</span>
+            ideas for <span>curious minds.</span>
           </h1>
 
           <p className="blog-hero-description">
             Short, practical articles about IoT, robotics, coding,
             electronics, AI and STEM education.
           </p>
+          <div className="blog-hero-actions">
+            <a href="#blog-library" className="pj-btn pj-btn-primary">
+              Browse Articles <ArrowDown size={17} aria-hidden="true" />
+            </a>
+            <Link to="/contact" className="pj-btn pj-btn-secondary">
+              Talk to Our Team <ArrowRight size={17} aria-hidden="true" />
+            </Link>
+          </div>
         </div>
 
         <div className="blog-hero-visual">

@@ -100,17 +100,17 @@
 
 /* Variant 2: Layered Card */
 .pt-variant-layered {
-  box-shadow: 0 8px 0 -3px rgba(22, 113, 200, 0.14), var(--shadow-sm);
+  box-shadow: 0 8px 0 -3px rgba(37, 37, 37, 0.14), var(--shadow-sm);
 }
 
 .pt-variant-layered:hover {
-  box-shadow: 0 14px 0 -4px rgba(22, 113, 200, 0.22), var(--shadow-lg);
+  box-shadow: 0 14px 0 -4px rgba(37, 37, 37, 0.22), var(--shadow-lg);
 }
 
 /* Variant 3: Featured 3D Card */
 .pt-variant-featured-3d {
   border: 2px solid var(--color-blue);
-  background: linear-gradient(180deg, var(--color-surface) 0%, rgba(22, 113, 200, 0.05) 100%);
+  background: linear-gradient(180deg, var(--color-surface) 0%, rgba(37, 37, 37, 0.05) 100%);
   transform: translateY(-6px);
   box-shadow: var(--shadow-lg);
 }
@@ -122,7 +122,7 @@
 /* Variant 4: Institutional Premium Card */
 .pt-variant-institutional {
   background: var(--color-navy);
-  border-color: rgba(22, 113, 200, 0.4);
+  border-color: rgba(37, 37, 37, 0.4);
   color: var(--color-surface);
 }
 
@@ -161,8 +161,8 @@
 }
 
 .pt-variant-institutional .pt-icon-box {
-  background: rgba(22, 113, 200, 0.28);
-  color: #1671c8;
+  background: rgba(37, 37, 37, 0.28);
+  color: #252525;
 }
 
 .pt-period-tag {
@@ -172,7 +172,7 @@
 }
 
 .pt-variant-institutional .pt-period-tag {
-  color: rgba(250, 248, 245, 0.72);
+  color: rgba(249, 246, 238, 0.72);
 }
 
 .pt-card h3 {
@@ -199,7 +199,7 @@
 }
 
 .pt-variant-institutional .pt-price {
-  color: #1671c8;
+  color: #252525;
   font-size: 1.45rem;
 }
 
@@ -211,7 +211,7 @@
 }
 
 .pt-variant-institutional .pt-desc {
-  color: rgba(250, 248, 245, 0.8);
+  color: rgba(249, 246, 238, 0.8);
 }
 
 .pt-features {
@@ -225,7 +225,7 @@
 }
 
 .pt-variant-institutional .pt-features {
-  border-top-color: rgba(250, 248, 245, 0.14);
+  border-top-color: rgba(249, 246, 238, 0.14);
 }
 
 .pt-features li {
@@ -238,7 +238,7 @@
 }
 
 .pt-variant-institutional .pt-features li {
-  color: rgba(250, 248, 245, 0.9);
+  color: rgba(249, 246, 238, 0.9);
 }
 
 .pt-features li svg {
@@ -248,7 +248,7 @@
 }
 
 .pt-variant-institutional .pt-features li svg {
-  color: #1671c8;
+  color: #252525;
 }
 
 .pt-cta-btn {

@@ -24,7 +24,7 @@
 
   padding: 70px 0 75px;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 /* =========================================================
@@ -56,7 +56,7 @@
 
   top: -90px;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .blob-two {
@@ -68,7 +68,7 @@
 
   bottom: -100px;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 /* =========================================================
@@ -110,7 +110,7 @@
 .popular-heading > span {
   display: inline-block;
 
-  color: #1671c8;
+  color: #252525;
 
   font-size: 16px;
 
@@ -122,7 +122,7 @@
 .popular-heading h2 {
   margin: 11px 0 14px;
 
-  color: #0F2A3D;
+  color: #252525;
 
   font-size: clamp(42px, 4.2vw, 58px);
 
@@ -134,13 +134,13 @@
 }
 
 .popular-heading h2 strong {
-  color: #1671c8;
+  color: #252525;
 }
 
 .popular-heading p {
   margin: 0;
 
-  color: #1671c8;
+  color: #252525;
 
   font-size: 18px;
 
@@ -186,13 +186,13 @@
 
   flex-direction: column;
 
-  border: 1px solid #FAF8F5;
+  border: 1px solid #F9F6EE;
 
   border-radius: 22px;
 
-  background: rgba(250, 248, 245, 0.97);
+  background: rgba(249, 246, 238, 0.97);
 
-  box-shadow: 0 10px 30px rgba(22, 113, 200, 0.08);
+  box-shadow: 0 10px 30px rgba(37, 37, 37, 0.08);
 
   overflow: hidden;
 
@@ -221,7 +221,7 @@
 
   filter: blur(3px);
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 
   pointer-events: none;
 }
@@ -229,9 +229,9 @@
 .popular-card:hover {
   transform: translateY(-7px);
 
-  border-color: #FAF8F5;
+  border-color: #F9F6EE;
 
-  box-shadow: 0 20px 42px rgba(22, 113, 200, 0.13);
+  box-shadow: 0 20px 42px rgba(37, 37, 37, 0.13);
 }
 
 /* =========================================================
@@ -305,75 +305,75 @@
 \\========================================================= */
 
 .blue .popular-icon {
-  color: #1671c8;
+  color: #252525;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .blue .popular-top > span {
-  color: #1671c8;
+  color: #252525;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .green .popular-icon {
-  color: #1671c8;
+  color: #252525;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .green .popular-top > span {
-  color: #1671c8;
+  color: #252525;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .purple .popular-icon {
-  color: #1671c8;
+  color: #252525;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .purple .popular-top > span {
-  color: #1671c8;
+  color: #252525;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .yellow .popular-icon {
-  color: #FAF8F5;
+  color: #F9F6EE;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .yellow .popular-top > span {
-  color: #0F2A3D;
+  color: #252525;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .pink .popular-icon {
-  color: #0F2A3D;
+  color: #252525;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .pink .popular-top > span {
-  color: #0F2A3D;
+  color: #252525;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .mint .popular-icon {
-  color: #1671c8;
+  color: #252525;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .mint .popular-top > span {
-  color: #1671c8;
+  color: #252525;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 /* =========================================================
@@ -413,7 +413,7 @@
 .popular-copy h3 {
   margin: 0 0 9px;
 
-  color: #0F2A3D;
+  color: #252525;
 
   font-size: 27px;
 
@@ -429,7 +429,7 @@
 .popular-copy p {
   margin: 0;
 
-  color: #1671c8;
+  color: #252525;
 
   font-size: 16px;
 
@@ -515,9 +515,9 @@
 
   border-radius: 11px;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 
-  color: #0F2A3D;
+  color: #252525;
 
   font-size: 14px;
 
@@ -539,7 +539,7 @@
 
   flex: 0 0 auto;
 
-  color: #1671c8;
+  color: #252525;
 }
 
 /* =========================================================
@@ -597,15 +597,15 @@
 }
 
 .popular-actions a:first-child {
-  color: #1671c8;
+  color: #252525;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .popular-actions a:last-child {
-  color: #0F2A3D;
+  color: #252525;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .popular-actions a:hover {
@@ -1513,7 +1513,7 @@
 
   margin: 0 0 14px;
 
-  color: #1671c8;
+  color: #252525;
 
   font-size: 19px;
 
@@ -1537,7 +1537,7 @@
 
   border-radius: 10px;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .popular-heading h2 {
@@ -1547,7 +1547,7 @@
 
   margin: 0 auto;
 
-  color: #0F2A3D;
+  color: #252525;
 
   font-size: clamp(38px, 4vw, 57px);
 
@@ -1563,7 +1563,7 @@
 }
 
 .popular-heading h2 strong {
-  color: #1671c8;
+  color: #252525;
 
   font-weight: 900;
 }
@@ -1571,7 +1571,7 @@
 .popular-heading p {
   margin: 14px auto 0;
 
-  color: #1671c8;
+  color: #252525;
 
   font-size: 18px;
 
@@ -1683,16 +1683,16 @@
 
   background: linear-gradient(
     145deg,
-    #FAF8F5 0%,
+    #F9F6EE 0%,
 
-    #FAF8F5 100%
+    #F9F6EE 100%
   );
 
-  border: 1px solid #FAF8F5;
+  border: 1px solid #F9F6EE;
 
   border-radius: 18px;
 
-  box-shadow: 0 10px 28px rgba(22, 113, 200, 0.08);
+  box-shadow: 0 10px 28px rgba(37, 37, 37, 0.08);
 
   transition:
     box-shadow 0.3s ease,
@@ -1701,9 +1701,9 @@
 }
 
 .popular-card:hover {
-  border-color: #FAF8F5;
+  border-color: #F9F6EE;
 
-  box-shadow: 0 18px 38px rgba(22, 113, 200, 0.15);
+  box-shadow: 0 18px 38px rgba(37, 37, 37, 0.15);
 
   transform: translateY(-4px);
 }
@@ -1711,23 +1711,23 @@
 /* Course icon */
 
 .popular-card .popular-icon {
-  border: 1px solid rgba(22, 113, 200, 0.15);
+  border: 1px solid rgba(37, 37, 37, 0.15);
 
   border-radius: 14px;
 
-  box-shadow: 0 4px 12px rgba(22, 113, 200, 0.07);
+  box-shadow: 0 4px 12px rgba(37, 37, 37, 0.07);
 }
 
 /* Course level badge */
 
 .popular-card .popular-top > span {
-  border: 1px solid #FAF8F5;
+  border: 1px solid #F9F6EE;
 
   border-radius: 8px;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 
-  color: #1671c8;
+  color: #252525;
 }
 
 /* Course image — admin image only */
@@ -1735,11 +1735,11 @@
 .popular-card .popular-image {
   overflow: hidden;
 
-  border: 1px solid #FAF8F5;
+  border: 1px solid #F9F6EE;
 
   border-radius: 12px;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .popular-card .popular-image img {
@@ -1773,13 +1773,13 @@
 
   padding: 11px 12px;
 
-  border: 1px solid #FAF8F5;
+  border: 1px solid #F9F6EE;
 
   border-radius: 9px;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 
-  color: #0F2A3D;
+  color: #252525;
 
   box-sizing: border-box;
 }
@@ -1787,7 +1787,7 @@
 .popular-card .popular-meta > span svg {
   flex-shrink: 0;
 
-  color: #1671c8;
+  color: #252525;
 }
 
 /* Course fee — no small amount box */
@@ -1805,9 +1805,9 @@
 
   padding: 14px 2px;
 
-  border-top: 1px solid #FAF8F5;
+  border-top: 1px solid #F9F6EE;
 
-  border-bottom: 1px solid #FAF8F5;
+  border-bottom: 1px solid #F9F6EE;
 
   background: transparent;
 }
@@ -1819,7 +1819,7 @@
 
   gap: 8px;
 
-  color: #1671c8;
+  color: #252525;
 
   font-size: 12px;
 
@@ -1829,11 +1829,11 @@
 .popular-card .popular-price-label svg {
   flex-shrink: 0;
 
-  color: #1671c8;
+  color: #252525;
 }
 
 .popular-card .popular-price strong {
-  color: #0F2A3D;
+  color: #252525;
 
   font-size: 27px;
 
@@ -1869,21 +1869,21 @@
 /* View details */
 
 .popular-card .popular-actions > a {
-  border: 1px solid #FAF8F5;
+  border: 1px solid #F9F6EE;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 
-  color: #1671c8;
+  color: #252525;
 }
 
 .popular-card .popular-actions > a:hover {
-  border-color: #1671c8;
+  border-color: #252525;
 
-  background: #1671c8;
+  background: #252525;
 
-  color: #FAF8F5;
+  color: #F9F6EE;
 
-  box-shadow: 0 6px 15px rgba(22, 113, 200, 0.2);
+  box-shadow: 0 6px 15px rgba(37, 37, 37, 0.2);
 
   transform: translateY(-2px);
 }
@@ -1891,35 +1891,35 @@
 /* Enroll Now — yellow */
 
 .popular-card .popular-actions > button {
-  border: 1px solid #FAF8F5;
+  border: 1px solid #F9F6EE;
 
   background: linear-gradient(
     135deg,
-    #FAF8F5 0%,
+    #F9F6EE 0%,
 
-    #FAF8F5 100%
+    #F9F6EE 100%
   );
 
-  color: #0F2A3D;
+  color: #252525;
 
-  box-shadow: 0 4px 10px rgba(15, 42, 61, 0.13);
+  box-shadow: 0 4px 10px rgba(37, 37, 37, 0.13);
 
   cursor: pointer;
 }
 
 .popular-card .popular-actions > button:hover {
-  border-color: #FAF8F5;
+  border-color: #F9F6EE;
 
   background: linear-gradient(
     135deg,
-    #FAF8F5 0%,
+    #F9F6EE 0%,
 
-    #FAF8F5 100%
+    #F9F6EE 100%
   );
 
-  color: #0F2A3D;
+  color: #252525;
 
-  box-shadow: 0 7px 16px rgba(15, 42, 61, 0.24);
+  box-shadow: 0 7px 16px rgba(37, 37, 37, 0.24);
 
   transform: translateY(-2px);
 }
@@ -1928,7 +1928,7 @@
 
 .popular-card .popular-actions > a:focus-visible,
 .popular-card .popular-actions > button:focus-visible {
-  outline: 3px solid #FAF8F5;
+  outline: 3px solid #F9F6EE;
 
   outline-offset: 3px;
 }
@@ -2002,7 +2002,7 @@
 
   gap: 7px;
 
-  color: #1671c8;
+  color: #252525;
 
   font-size: 15px;
 
@@ -2018,14 +2018,14 @@
 }
 
 .popular-explore-link:hover {
-  color: #1671c8;
+  color: #252525;
 
   gap: 11px;
 }
 
 .popular-explore-link:focus-visible,
 .popular-category-button:focus-visible {
-  outline: 3px solid #FAF8F5;
+  outline: 3px solid #F9F6EE;
 
   outline-offset: 3px;
 }
@@ -2047,13 +2047,13 @@
 
   padding: 9px 18px;
 
-  border: 1px solid #FAF8F5;
+  border: 1px solid #F9F6EE;
 
   border-radius: 999px;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 
-  color: #1671c8;
+  color: #252525;
 
   font: inherit;
 
@@ -2072,13 +2072,13 @@
 
 .popular-category-button:hover,
 .popular-category-button.active {
-  border-color: #1671c8;
+  border-color: #252525;
 
-  background: #1671c8;
+  background: #252525;
 
-  color: #FAF8F5;
+  color: #F9F6EE;
 
-  box-shadow: 0 5px 14px rgba(22, 113, 200, 0.15);
+  box-shadow: 0 5px 14px rgba(37, 37, 37, 0.15);
 }
 
 .popular-grid {
@@ -2144,13 +2144,13 @@
 
   gap: 9px;
 
-  border: 1px solid #FAF8F5;
+  border: 1px solid #F9F6EE;
 
   border-radius: 11px;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 
-  color: #0F2A3D;
+  color: #252525;
 
   font-size: 16px;
 
@@ -2196,7 +2196,7 @@
 
   flex: 0 0 20px;
 
-  color: #1671c8;
+  color: #252525;
 }
 
 .popular-card .popular-meta.single-meta {
@@ -2371,7 +2371,7 @@
   border: 0;
   border-radius: 0;
   background: transparent;
-  color: #1671c8;
+  color: #252525;
   font-size: 16px;
   font-weight: 900;
   letter-spacing: 0.005em;
@@ -2393,7 +2393,7 @@
   bottom: 2px;
   height: 2px;
   border-radius: 999px;
-  background: linear-gradient(90deg, #1671c8, #FAF8F5);
+  background: linear-gradient(90deg, #252525, #F9F6EE);
   transform: scaleX(0);
   transform-origin: left center;
   transition: transform 0.22s ease;
@@ -2404,10 +2404,10 @@
   width: 18px;
   height: 18px;
   padding: 8px;
-  border: 1px solid #FAF8F5;
+  border: 1px solid #F9F6EE;
   border-radius: 50%;
-  background: #FAF8F5;
-  color: #1671c8;
+  background: #F9F6EE;
+  color: #252525;
   transition:
     color 0.22s ease,
     background-color 0.22s ease,
@@ -2417,7 +2417,7 @@
 
 .popular-header-row.home-page-header .popular-explore-link:hover {
   gap: 13px;
-  color: #1671c8;
+  color: #252525;
   transform: translateY(-1px);
 }
 
@@ -2426,14 +2426,14 @@
 }
 
 .popular-header-row.home-page-header .popular-explore-link:hover svg {
-  border-color: #1671c8;
-  background: #1671c8;
-  color: #FAF8F5;
+  border-color: #252525;
+  background: #252525;
+  color: #F9F6EE;
   transform: translateX(2px);
 }
 
 .popular-header-row.home-page-header .popular-explore-link:focus-visible {
-  outline: 3px solid #FAF8F5;
+  outline: 3px solid #F9F6EE;
   outline-offset: 4px;
   border-radius: 5px;
 }
@@ -2484,17 +2484,17 @@
   visibility: visible !important;
 }
 
-/* Course-card View Details action: the requested blue fill and #FAF8F5 text. */
+/* Course-card View Details action: the requested blue fill and #F9F6EE text. */
 .popular-card .popular-actions > a {
-  border-color: #1671c8;
-  background: #1671c8;
-  color: #FAF8F5;
+  border-color: #252525;
+  background: #252525;
+  color: #F9F6EE;
 }
 
 .popular-card .popular-actions > a:hover {
-  border-color: #1671c8;
-  background: #1671c8;
-  color: #FAF8F5;
+  border-color: #252525;
+  background: #252525;
+  color: #F9F6EE;
 }
 
 .popular-grid {
@@ -2564,15 +2564,15 @@
 }
 
 .home-page .popular-learning .popular-card .popular-actions > button {
-  border: 1px solid #1671c8;
-  background: #1671c8;
-  color: #FAF8F5;
+  border: 1px solid #252525;
+  background: #252525;
+  color: #F9F6EE;
 }
 
 .home-page .popular-learning .popular-card .popular-actions > button:hover {
-  border-color: #1671c8;
-  background: #1671c8;
-  color: #FAF8F5;
+  border-color: #252525;
+  background: #252525;
+  color: #F9F6EE;
 }
 
 @media (max-width: 1000px) {
@@ -2614,9 +2614,9 @@
   background: linear-gradient(
     108deg,
     transparent 12%,
-    rgba(250, 248, 245, 5%) 35%,
-    rgba(250, 248, 245, 46%) 50%,
-    rgba(250, 248, 245, 7%) 65%,
+    rgba(249, 246, 238, 5%) 35%,
+    rgba(249, 246, 238, 46%) 50%,
+    rgba(249, 246, 238, 7%) 65%,
     transparent 88%
   );
   content: "";
@@ -2647,14 +2647,14 @@
 }
 
 .popular-card {
-  border: 1px solid rgba(22, 113, 200, 14%);
+  border: 1px solid rgba(37, 37, 37, 14%);
   border-radius: 25px 25px 25px 8px;
   background:
-    linear-gradient(145deg, rgba(250, 248, 245, 98%), rgba(250, 248, 245, 96%)),
-    #FAF8F5;
+    linear-gradient(145deg, rgba(249, 246, 238, 98%), rgba(249, 246, 238, 96%)),
+    #F9F6EE;
   box-shadow:
-    0 18px 42px rgba(15, 42, 61, 8%),
-    inset 0 1px 0 #FAF8F5;
+    0 18px 42px rgba(37, 37, 37, 8%),
+    inset 0 1px 0 #F9F6EE;
   transform-style: preserve-3d;
   transition:
     border-color 280ms ease,
@@ -2664,62 +2664,62 @@
 
 .popular-card:hover {
   transform: perspective(1200px) translateY(-8px) rotateX(1.4deg) rotateY(-0.5deg);
-  border-color: rgba(22, 113, 200, 38%);
+  border-color: rgba(37, 37, 37, 38%);
   box-shadow:
-    0 28px 54px rgba(15, 42, 61, 13%),
-    inset 0 1px 0 #FAF8F5;
+    0 28px 54px rgba(37, 37, 37, 13%),
+    inset 0 1px 0 #F9F6EE;
 }
 
 .popular-card .popular-icon {
-  border: 1px solid rgba(22, 113, 200, 12%);
+  border: 1px solid rgba(37, 37, 37, 12%);
   border-radius: 16px;
-  background: rgba(22, 113, 200, 9%);
-  color: #1671c8;
+  background: rgba(37, 37, 37, 9%);
+  color: #252525;
   transform: translateZ(18px);
   transition: transform 280ms ease, background-color 280ms ease;
 }
 
 .popular-card:hover .popular-icon {
   transform: translateZ(25px) rotate(-5deg);
-  background: rgba(22, 113, 200, 13%);
+  background: rgba(37, 37, 37, 13%);
 }
 
 .popular-card .popular-top > span {
-  border: 1px solid rgba(22, 113, 200, 14%);
+  border: 1px solid rgba(37, 37, 37, 14%);
   border-radius: 999px;
-  background: rgba(22, 113, 200, 7%);
-  color: #1671c8;
+  background: rgba(37, 37, 37, 7%);
+  color: #252525;
 }
 
 .popular-card .popular-copy h3 {
-  color: #0F2A3D;
+  color: #252525;
   letter-spacing: -0.035em;
 }
 
 .popular-card .popular-copy p {
-  color: #1671c8;
+  color: #252525;
 }
 
 .popular-card .popular-meta > .popular-meta-item {
-  border-color: rgba(22, 113, 200, 12%);
+  border-color: rgba(37, 37, 37, 12%);
   border-radius: 12px;
-  background: rgba(22, 113, 200, 5%);
-  color: #0F2A3D;
+  background: rgba(37, 37, 37, 5%);
+  color: #252525;
 }
 
 .popular-card .popular-meta > .popular-meta-item svg,
 .popular-card .popular-price-label svg {
-  color: #1671c8;
+  color: #252525;
 }
 
 .popular-card .popular-price {
-  border-top: 1px solid rgba(15, 42, 61, 9%);
-  border-bottom: 1px solid rgba(15, 42, 61, 9%);
+  border-top: 1px solid rgba(37, 37, 37, 9%);
+  border-bottom: 1px solid rgba(37, 37, 37, 9%);
 }
 
 .popular-card .popular-price-label,
 .popular-card .popular-price strong {
-  color: #0F2A3D;
+  color: #252525;
 }
 
 .popular-card .popular-price strong {
@@ -2738,16 +2738,16 @@
 }
 
 .popular-card .popular-actions > a {
-  border-color: #1671c8;
-  background: #1671c8;
-  color: #FAF8F5;
-  box-shadow: 0 7px 16px rgba(22, 113, 200, 15%);
+  border-color: #252525;
+  background: #252525;
+  color: #F9F6EE;
+  box-shadow: 0 7px 16px rgba(37, 37, 37, 15%);
 }
 
 .popular-card .popular-actions > a:hover {
-  border-color: #1671c8;
-  background: #1671c8;
-  box-shadow: 0 10px 20px rgba(22, 113, 200, 22%);
+  border-color: #252525;
+  background: #252525;
+  box-shadow: 0 10px 20px rgba(37, 37, 37, 22%);
 }
 
 .popular-card .popular-actions > button {
@@ -2755,9 +2755,9 @@
   align-items: center;
   justify-content: center;
   gap: 8px;
-  border: 1px solid rgba(22, 113, 200, 18%);
-  background: #FAF8F5;
-  color: #1671c8;
+  border: 1px solid rgba(37, 37, 37, 18%);
+  background: #F9F6EE;
+  color: #252525;
   line-height: 1;
 }
 
@@ -2774,8 +2774,8 @@
 }
 
 .popular-card .popular-actions > button:hover {
-  border-color: #1671c8;
-  background: rgba(22, 113, 200, 6%);
+  border-color: #252525;
+  background: rgba(37, 37, 37, 6%);
 }
 
 .home-page .popular-learning .popular-grid {
@@ -2888,7 +2888,7 @@
 .popular-carousel-item .popular-card {
   width: 100%;
   margin: 0;
-  box-shadow: 0 18px 42px rgba(15, 42, 61, 0.12);
+  box-shadow: 0 18px 42px rgba(37, 37, 37, 0.12);
 }
 
 .popular-carousel-item.is-center {
@@ -2942,11 +2942,11 @@
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  border: 1px solid rgba(15, 42, 61, 0.14);
-  background: #FAF8F5;
-  color: #0F2A3D;
+  border: 1px solid rgba(37, 37, 37, 0.14);
+  background: #F9F6EE;
+  color: #252525;
   cursor: pointer;
-  box-shadow: 0 8px 22px rgba(15, 42, 61, 0.12);
+  box-shadow: 0 8px 22px rgba(37, 37, 37, 0.12);
   transition:
     transform 240ms ease,
     background-color 240ms ease,
@@ -2955,9 +2955,9 @@
 }
 
 .popular-carousel-nav:hover {
-  background: #1671c8;
-  border-color: #1671c8;
-  color: #FAF8F5;
+  background: #252525;
+  border-color: #252525;
+  color: #F9F6EE;
   transform: translateY(-50%) scale(1.06);
 }
 
@@ -2983,14 +2983,14 @@
   padding: 0;
   border: 0;
   border-radius: 999px;
-  background: rgba(15, 42, 61, 0.2);
+  background: rgba(37, 37, 37, 0.2);
   cursor: pointer;
   transition: width 260ms ease, background-color 260ms ease;
 }
 
 .popular-carousel-dot.is-active {
   width: 22px;
-  background: #1671c8;
+  background: #252525;
 }
 
 @media (max-width: 768px) {
@@ -3016,11 +3016,11 @@
 /* Enhanced Premium Course Card UI */
 .popular-grid .popular-card {
   border-radius: 22px;
-  border: 1px solid rgba(15, 42, 61, 0.08);
-  background: #FAF8F5;
+  border: 1px solid rgba(37, 37, 37, 0.08);
+  background: #F9F6EE;
   box-shadow:
-    0 12px 30px rgba(15, 42, 61, 0.06),
-    0 2px 6px rgba(15, 42, 61, 0.03);
+    0 12px 30px rgba(37, 37, 37, 0.06),
+    0 2px 6px rgba(37, 37, 37, 0.03);
   transition:
     transform 320ms cubic-bezier(0.22, 1, 0.36, 1),
     box-shadow 320ms ease,
@@ -3029,19 +3029,19 @@
 
 .popular-grid .popular-card:hover {
   transform: translateY(-6px);
-  border-color: rgba(22, 113, 200, 0.32);
+  border-color: rgba(37, 37, 37, 0.32);
   box-shadow:
-    0 22px 46px rgba(15, 42, 61, 0.11),
-    0 4px 12px rgba(22, 113, 200, 0.08);
+    0 22px 46px rgba(37, 37, 37, 0.11),
+    0 4px 12px rgba(37, 37, 37, 0.08);
 }
 
 .popular-grid .popular-card .popular-icon {
-  background: rgba(22, 113, 200, 0.1);
-  color: #1671c8;
+  background: rgba(37, 37, 37, 0.1);
+  color: #252525;
   transition: background-color 280ms ease, color 280ms ease;
 }
 
 .popular-grid .popular-card:hover .popular-icon {
-  background: #1671c8;
-  color: #FAF8F5;
+  background: #252525;
+  color: #F9F6EE;
 }

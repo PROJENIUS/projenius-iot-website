@@ -11,7 +11,7 @@
   width: 100%;
   overflow-x: clip;
   overflow-y: visible;
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .home-kit-course-link {
@@ -22,10 +22,10 @@
   gap: 16px;
   margin: -20px auto 42px;
   padding: 18px 22px;
-  border: 1px solid #FAF8F5;
+  border: 1px solid #F9F6EE;
   border-radius: 15px;
-  background: #FAF8F5;
-  color: #1671c8;
+  background: #F9F6EE;
+  color: #252525;
   font-size: 12px;
   font-weight: 700;
 }
@@ -34,7 +34,7 @@
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  color: #1671c8;
+  color: #252525;
   font-weight: 850;
   text-decoration: none;
 }

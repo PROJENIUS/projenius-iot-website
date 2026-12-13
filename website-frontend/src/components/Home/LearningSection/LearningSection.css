@@ -3,9 +3,9 @@
   overflow: hidden;
   padding: clamp(64px, 8vw, 112px) 24px clamp(56px, 7vw, 88px);
   background:
-    radial-gradient(circle at 8% 18%, #FAF8F5 0, transparent 24rem),
-    radial-gradient(circle at 94% 76%, #FAF8F5 0, transparent 22rem),
-    #FAF8F5;
+    radial-gradient(circle at 8% 18%, #F9F6EE 0, transparent 24rem),
+    radial-gradient(circle at 94% 76%, #F9F6EE 0, transparent 22rem),
+    #F9F6EE;
 }
 
 .learning-header {
@@ -22,7 +22,7 @@
   justify-content: center;
   gap: 14px;
   margin: 0 0 16px;
-  color: #1671c8;
+  color: #252525;
   font-size: 12px;
   font-weight: 850;
   letter-spacing: 0.18em;
@@ -31,12 +31,12 @@
 .learning-eyebrow-line {
   width: 34px;
   height: 1px;
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .learning-header h2 {
   margin: 0;
-  color: #0F2A3D;
+  color: #252525;
   font-size: clamp(36px, 5vw, 60px);
   font-weight: 850;
   line-height: 1.05;
@@ -44,13 +44,13 @@
 }
 
 .learning-header h2 span {
-  color: #1671c8;
+  color: #252525;
 }
 
 .learning-header p {
   width: min(680px, 100%);
   margin: 18px auto 0;
-  color: #1671c8;
+  color: #252525;
   font-size: clamp(14px, 1.35vw, 17px);
   line-height: 1.7;
 }
@@ -74,14 +74,14 @@
   flex: 0 0 auto;
   flex-direction: column;
   gap: 4px;
-  color: #1671c8;
+  color: #252525;
   font-size: 9px;
   font-weight: 800;
   letter-spacing: 0.13em;
 }
 
 .journey-progress-label span:last-child {
-  color: #1671c8;
+  color: #252525;
   font-size: 12px;
   letter-spacing: 0.06em;
 }
@@ -93,7 +93,7 @@
   height: 5px;
   overflow: hidden;
   border-radius: 999px;
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .journey-progress-track span {
@@ -101,7 +101,7 @@
   inset: 0 auto 0 0;
   width: var(--journey-progress, 0%);
   border-radius: inherit;
-  background: linear-gradient(90deg, #1671c8, #1671c8);
+  background: linear-gradient(90deg, #252525, #252525);
   transition: width 240ms ease;
 }
 
@@ -123,8 +123,8 @@
   height: 2px;
   background: repeating-linear-gradient(
     90deg,
-    #FAF8F5 0,
-    #FAF8F5 8px,
+    #F9F6EE 0,
+    #F9F6EE 8px,
     transparent 8px,
     transparent 15px
   );
@@ -144,10 +144,10 @@
   width: 100%;
   min-height: 246px;
   padding: 24px 20px 20px;
-  border: 1px solid #FAF8F5;
+  border: 1px solid #F9F6EE;
   border-radius: 16px 16px 16px 5px;
-  background: #FAF8F5;
-  box-shadow: 0 12px 30px rgba(15, 42, 61, 7%);
+  background: #F9F6EE;
+  box-shadow: 0 12px 30px rgba(37, 37, 37, 7%);
   color: inherit;
   text-align: left;
   cursor: pointer;
@@ -159,12 +159,12 @@
 
 .learning-step-card:hover {
   transform: translateY(-4px);
-  border-color: #FAF8F5;
-  box-shadow: 0 18px 34px rgba(15, 42, 61, 12%);
+  border-color: #F9F6EE;
+  box-shadow: 0 18px 34px rgba(37, 37, 37, 12%);
 }
 
 .learning-step-card:focus-visible {
-  outline: 3px solid #1671c8;
+  outline: 3px solid #252525;
   outline-offset: 3px;
 }
 
@@ -175,10 +175,10 @@
   z-index: 2;
   width: 12px;
   height: 12px;
-  border: 3px solid #FAF8F5;
+  border: 3px solid #F9F6EE;
   border-radius: 50%;
-  background: #1671c8;
-  box-shadow: 0 0 0 2px #FAF8F5;
+  background: #252525;
+  box-shadow: 0 0 0 2px #F9F6EE;
 }
 
 .learning-step-topline {
@@ -189,14 +189,14 @@
 }
 
 .learning-step-number {
-  color: #1671c8;
+  color: #252525;
   font-size: 11px;
   font-weight: 900;
   letter-spacing: 0.12em;
 }
 
 .learning-step-label {
-  color: #1671c8;
+  color: #252525;
   font-size: 9px;
   font-weight: 750;
   text-align: right;
@@ -208,10 +208,10 @@
   width: 48px;
   height: 48px;
   margin: 24px 0 17px;
-  border: 1px solid #FAF8F5;
+  border: 1px solid #F9F6EE;
   border-radius: 14px;
-  background: linear-gradient(145deg, #FAF8F5, #FAF8F5);
-  color: #1671c8;
+  background: linear-gradient(145deg, #F9F6EE, #F9F6EE);
+  color: #252525;
   transition:
     color 180ms ease,
     background 180ms ease,
@@ -224,28 +224,28 @@
 }
 
 .learning-step-title {
-  color: #0F2A3D;
+  color: #252525;
   font-size: clamp(17px, 1.5vw, 20px);
   font-weight: 850;
   line-height: 1.15;
 }
 
 .learning-step-text {
-  color: #1671c8;
+  color: #252525;
   font-size: 12px;
   line-height: 1.55;
 }
 
 .learning-timeline-item.is-active .learning-step-card {
   transform: translateY(-6px);
-  border-color: #1671c8;
-  box-shadow: 0 18px 38px rgba(22, 113, 200, 16%);
+  border-color: #252525;
+  box-shadow: 0 18px 38px rgba(37, 37, 37, 16%);
 }
 
 .learning-timeline-item.is-active .learning-step-icon {
   transform: rotate(-4deg);
-  background: #FAF8F5;
-  color: #1671c8;
+  background: #F9F6EE;
+  color: #252525;
 }
 
 .journey-current {
@@ -254,20 +254,20 @@
   justify-content: center;
   gap: 8px;
   margin: 21px 0 0;
-  color: #1671c8;
+  color: #252525;
   font-size: 12px;
 }
 
 .journey-current strong {
-  color: #1671c8;
+  color: #252525;
 }
 
 .journey-current-dot {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #1671c8;
-  box-shadow: 0 0 0 4px #FAF8F5;
+  background: #252525;
+  box-shadow: 0 0 0 4px #F9F6EE;
 }
 
 .learning-cta {
@@ -278,23 +278,23 @@
   width: min(760px, 100%);
   margin: 44px auto 0;
   padding: 18px 22px;
-  border: 1px solid #FAF8F5;
+  border: 1px solid #F9F6EE;
   border-radius: 16px;
-  background: rgba(250, 248, 245, 84%);
-  box-shadow: 0 12px 30px rgba(15, 42, 61, 6%);
+  background: rgba(249, 246, 238, 84%);
+  box-shadow: 0 12px 30px rgba(37, 37, 37, 6%);
 }
 
 .learning-cta-title {
   display: flex;
   align-items: center;
   gap: 11px;
-  color: #0F2A3D;
+  color: #252525;
   font-size: 14px;
   font-weight: 800;
 }
 
 .learning-cta-title svg {
-  color: #1671c8;
+  color: #252525;
 }
 
 .learning-cta-button {
@@ -306,8 +306,8 @@
   min-height: 44px;
   padding: 0 17px;
   border-radius: 9px;
-  background: #1671c8;
-  color: #FAF8F5;
+  background: #252525;
+  color: #F9F6EE;
   font-size: 12px;
   font-weight: 800;
   text-decoration: none;
@@ -318,7 +318,7 @@
 
 .learning-cta-button:hover {
   transform: translateY(-2px);
-  background: #1671c8;
+  background: #252525;
 }
 
 @media (max-width: 900px) {
@@ -385,8 +385,8 @@
     height: auto;
     background: repeating-linear-gradient(
       180deg,
-      #FAF8F5 0,
-      #FAF8F5 8px,
+      #F9F6EE 0,
+      #F9F6EE 8px,
       transparent 8px,
       transparent 15px
     );
@@ -440,13 +440,13 @@
 
 .learning-step-card {
   overflow: hidden;
-  border-color: rgba(22, 113, 200, 17%);
+  border-color: rgba(37, 37, 37, 17%);
   border-radius: 18px 18px 18px 6px;
   background:
-    linear-gradient(145deg, rgba(250, 248, 245, 96%), rgba(250, 248, 245, 86%));
+    linear-gradient(145deg, rgba(249, 246, 238, 96%), rgba(249, 246, 238, 86%));
   box-shadow:
-    0 16px 34px rgba(15, 42, 61, 7%),
-    inset 0 1px 0 rgba(250, 248, 245, 95%);
+    0 16px 34px rgba(37, 37, 37, 7%),
+    inset 0 1px 0 rgba(249, 246, 238, 95%);
   transform-style: preserve-3d;
   transition:
     border-color 240ms ease,
@@ -458,7 +458,7 @@
   position: absolute;
   inset: -35% auto -35% -70%;
   width: 42%;
-  background: linear-gradient(100deg, transparent, rgba(250, 248, 245, 72%), transparent);
+  background: linear-gradient(100deg, transparent, rgba(249, 246, 238, 72%), transparent);
   content: "";
   pointer-events: none;
   transform: skewX(-16deg);
@@ -467,10 +467,10 @@
 
 .learning-step-card:hover {
   transform: perspective(900px) translateY(-6px) rotateX(2deg) rotateY(-1deg);
-  border-color: rgba(22, 113, 200, 44%);
+  border-color: rgba(37, 37, 37, 44%);
   box-shadow:
-    0 24px 42px rgba(15, 42, 61, 12%),
-    inset 0 1px 0 #FAF8F5;
+    0 24px 42px rgba(37, 37, 37, 12%),
+    inset 0 1px 0 #F9F6EE;
 }
 
 .learning-step-card:hover::after {
@@ -479,93 +479,93 @@
 
 .learning-step-icon {
   z-index: 1;
-  border-color: rgba(22, 113, 200, 18%);
+  border-color: rgba(37, 37, 37, 18%);
   border-radius: 15px;
-  background: linear-gradient(145deg, #FAF8F5, #FAF8F5);
-  color: #1671c8;
+  background: linear-gradient(145deg, #F9F6EE, #F9F6EE);
+  color: #252525;
   transform: translateZ(16px);
 }
 
 .learning-step-title {
-  color: #0F2A3D;
+  color: #252525;
   transform: translateZ(12px);
 }
 
 .learning-step-text {
-  color: #1671c8;
+  color: #252525;
 }
 
 .learning-timeline-item.is-active .learning-step-card {
   transform: perspective(900px) translateY(-7px) rotateX(1deg);
-  border-color: #1671c8;
+  border-color: #252525;
   box-shadow:
-    0 24px 44px rgba(22, 113, 200, 15%),
-    inset 0 0 0 1px rgba(22, 113, 200, 8%);
+    0 24px 44px rgba(37, 37, 37, 15%),
+    inset 0 0 0 1px rgba(37, 37, 37, 8%);
 }
 
 .learning-timeline-item.is-active .learning-step-icon {
-  border-color: rgba(22, 113, 200, 24%);
-  background: #FAF8F5;
-  color: #1671c8;
+  border-color: rgba(37, 37, 37, 24%);
+  background: #F9F6EE;
+  color: #252525;
 }
 
 .learning-step-pin {
-  background: #1671c8;
-  box-shadow: 0 0 0 3px rgba(22, 113, 200, 19%);
+  background: #252525;
+  box-shadow: 0 0 0 3px rgba(37, 37, 37, 19%);
 }
 
 .learning-step-number {
-  color: #1671c8;
+  color: #252525;
 }
 
 .journey-progress-label span:last-child {
-  color: #1671c8;
+  color: #252525;
 }
 
 .learning-eyebrow {
-  color: #1671c8;
+  color: #252525;
 }
 
 .learning-header h2 span {
-  color: #1671c8;
+  color: #252525;
 }
 
 .journey-progress-track span {
-  background: linear-gradient(90deg, #1671c8, #1671c8);
+  background: linear-gradient(90deg, #252525, #252525);
 }
 
 .journey-current strong {
-  color: #1671c8;
+  color: #252525;
 }
 
 .learning-cta {
-  border-color: rgba(22, 113, 200, 14%);
-  background: rgba(250, 248, 245, 78%);
+  border-color: rgba(37, 37, 37, 14%);
+  background: rgba(249, 246, 238, 78%);
   box-shadow:
-    0 15px 34px rgba(15, 42, 61, 6%),
-    inset 0 1px 0 #FAF8F5;
+    0 15px 34px rgba(37, 37, 37, 6%),
+    inset 0 1px 0 #F9F6EE;
   backdrop-filter: blur(12px);
 }
 
 .learning-cta-title svg {
-  color: #1671c8;
+  color: #252525;
 }
 
 .learning-cta-button {
-  background: #1671c8;
-  box-shadow: 0 8px 18px rgba(22, 113, 200, 20%);
+  background: #252525;
+  box-shadow: 0 8px 18px rgba(37, 37, 37, 20%);
 }
 
 .learning-cta-button:hover {
-  background: #1671c8;
+  background: #252525;
 }
 
 .home-page .learning-cta-button {
-  background: #1671c8;
+  background: #252525;
 }
 
 .home-page .learning-cta-button:hover {
-  background: #1671c8;
+  background: #252525;
 }
 
 @media (max-width: 600px) {
@@ -590,9 +590,9 @@
 .learning-section {
   padding: clamp(44px, 5vw, 68px) 24px clamp(36px, 4vw, 54px);
   background:
-    radial-gradient(circle at 8% 18%, rgba(22, 113, 200, 0.06), transparent 24rem),
-    radial-gradient(circle at 94% 76%, rgba(255, 212, 71, 0.12), transparent 22rem),
-    #FAF8F5;
+    radial-gradient(circle at 8% 18%, rgba(37, 37, 37, 0.06), transparent 24rem),
+    radial-gradient(circle at 94% 76%, rgba(251, 173, 22, 0.12), transparent 22rem),
+    #F9F6EE;
 }
 
 .learning-header {
@@ -645,8 +645,8 @@
 .learning-timeline::before {
   background: repeating-linear-gradient(
     90deg,
-    rgba(255, 212, 71, 0.82) 0,
-    rgba(255, 212, 71, 0.82) 8px,
+    rgba(251, 173, 22, 0.82) 0,
+    rgba(251, 173, 22, 0.82) 8px,
     transparent 8px,
     transparent 15px
   );
@@ -655,10 +655,10 @@
 .learning-step-card {
   min-height: 210px;
   padding: 18px 16px;
-  border-color: rgba(15, 42, 61, 0.12);
+  border-color: rgba(37, 37, 37, 0.12);
   border-radius: 18px;
-  background: linear-gradient(145deg, #FFFFFF, #FAF8F5 78%);
-  box-shadow: 0 12px 28px rgba(15, 42, 61, 0.07);
+  background: linear-gradient(145deg, #F9F6EE, #F9F6EE 78%);
+  box-shadow: 0 12px 28px rgba(37, 37, 37, 0.07);
 }
 
 .learning-step-card::after {
@@ -667,8 +667,8 @@
 }
 
 .learning-step-card:hover {
-  border-color: rgba(22, 113, 200, 0.38);
-  box-shadow: 0 20px 36px rgba(15, 42, 61, 0.12);
+  border-color: rgba(37, 37, 37, 0.38);
+  box-shadow: 0 20px 36px rgba(37, 37, 37, 0.12);
 }
 
 .learning-step-pin {
@@ -701,12 +701,12 @@
 
 .learning-timeline-item.is-active .learning-step-card {
   border-color: var(--color-yellow);
-  background: linear-gradient(145deg, #FFFFFF, rgba(255, 212, 71, 0.1));
-  box-shadow: 0 18px 36px rgba(15, 42, 61, 0.12), inset 0 0 0 1px rgba(255, 212, 71, 0.45);
+  background: linear-gradient(145deg, #F9F6EE, rgba(251, 173, 22, 0.1));
+  box-shadow: 0 18px 36px rgba(37, 37, 37, 0.12), inset 0 0 0 1px rgba(251, 173, 22, 0.45);
 }
 
 .learning-timeline-item.is-active .learning-step-icon {
-  border-color: rgba(255, 212, 71, 0.75);
+  border-color: rgba(251, 173, 22, 0.75);
   background: var(--color-yellow-tint);
   color: var(--color-navy);
 }
@@ -727,8 +727,8 @@
 
 .learning-cta {
   margin-top: 26px;
-  border-color: rgba(255, 212, 71, 0.58);
-  background: rgba(255, 212, 71, 0.08);
+  border-color: rgba(251, 173, 22, 0.58);
+  background: rgba(251, 173, 22, 0.08);
 }
 
 .learning-cta-title svg {

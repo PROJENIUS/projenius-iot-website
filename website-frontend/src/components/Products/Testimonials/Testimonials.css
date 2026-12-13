@@ -140,7 +140,7 @@
   padding: 0;
   border: 0;
   border-radius: 999px;
-  background: #1671c8 !important;
+  background: #252525 !important;
   cursor: pointer;
   opacity: 1 !important;
   visibility: visible !important;
@@ -149,5 +149,5 @@
 
 .pt-dot.is-active {
   width: 28px;
-  background: #1671c8 !important;
+  background: #252525 !important;
 }

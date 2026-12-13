@@ -11,6 +11,7 @@ import { Menu, X, ArrowRight } from "lucide-react";
 
 import { siteConfig } from "../../config/site.js";
 import logo from "../../assets/logo.png";
+import { openEnquireModal } from "../EnquireModal/EnquireModal.jsx";
 
 import "./Navbar.css";
 
@@ -18,11 +19,10 @@ const navLinks = [
   ["/", "Home"],
   ["/about", "About Us"],
   ["/courses", "Courses"],
-  ["/products", "Products & Kits"],
-  ["/pricing", "Pricing"],
-  ["/faqs", "FAQs"],
-  ["/help", "Help Center"],
-  ["/contact", "Contact Us"],
+  ["/products", "Products"],
+  ["/institutions", "For Institutions"],
+  ["/news", "News & Insights"],
+  ["/contact", "Contact"],
 ];
 
 export default function Navbar() {
@@ -98,10 +98,14 @@ export default function Navbar() {
         </nav>
 
         <div className="navbar-actions">
-          <Link to="/courses" className="navbar-cta">
-            <span>Explore Courses</span>
+          <button
+            type="button"
+            className="navbar-cta"
+            onClick={() => openEnquireModal("General")}
+          >
+            <span>Enquire Now</span>
             <ArrowRight size={16} aria-hidden="true" />
-          </Link>
+          </button>
 
           <button
             type="button"
@@ -134,12 +138,19 @@ export default function Navbar() {
           </nav>
 
           <div className="navbar-drawer-footer">
-            <Link to="/courses" className="navbar-drawer-cta" onClick={() => setOpen(false)}>
-              Explore Courses
+            <button
+              type="button"
+              className="navbar-drawer-cta"
+              onClick={() => {
+                setOpen(false);
+                openEnquireModal("General");
+              }}
+            >
+              Enquire Now
               <ArrowRight size={18} aria-hidden="true" />
-            </Link>
-            <Link to="/contact?type=workshop" className="navbar-drawer-secondary" onClick={() => setOpen(false)}>
-              Book a Workshop
+            </button>
+            <Link to="/institutions" className="navbar-drawer-secondary" onClick={() => setOpen(false)}>
+              For Institutions
             </Link>
           </div>
         </div>

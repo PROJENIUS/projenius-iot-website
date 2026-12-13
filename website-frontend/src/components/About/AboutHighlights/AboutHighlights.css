@@ -1,0 +1,131 @@
+.about-highlights-section {
+  padding: 4rem 1.5rem;
+  background: #F9F6EE;
+}
+
+.about-highlights-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+}
+
+.about-highlights-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.about-highlights-header h2 {
+  margin: 0.5rem 0 0;
+  font-size: clamp(1.75rem, 3vw, 2.4rem);
+  color: #252525;
+}
+
+.about-highlights-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: #FBAD16;
+  color: #252525;
+  border: 1.5px solid #252525;
+  border-radius: 999px;
+  padding: 0.3rem 0.85rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.about-journey-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.25rem;
+}
+
+.about-journey-card {
+  padding: 1.5rem;
+  border-radius: 18px;
+  border: 2px solid #252525;
+  background: #F9F6EE;
+}
+
+.about-journey-year {
+  display: inline-block;
+  background: #D92D62;
+  color: #252525;
+  font-weight: 800;
+  font-size: 0.85rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  border: 1.5px solid #252525;
+  margin-bottom: 0.75rem;
+}
+
+.about-journey-card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+}
+
+.about-journey-card p {
+  margin: 0;
+  font-size: 0.92rem;
+  color: rgba(37, 37, 37, 0.8);
+}
+
+.about-two-col {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.about-panel {
+  padding: 1.75rem;
+  border-radius: 20px;
+  border: 2px solid #252525;
+}
+
+.about-panel h3 {
+  margin: 0.75rem 0 1rem;
+  font-size: 1.35rem;
+}
+
+.about-highlights-list {
+  margin: 0;
+  padding-left: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  color: #252525;
+}
+
+.about-partner-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 2rem;
+  border-radius: 22px;
+  background: #FBAD16;
+  border: 2px solid #252525;
+  box-shadow: 0 6px 0 #252525;
+}
+
+.about-partner-cta h3 {
+  margin: 0.5rem 0 0.35rem;
+  font-size: 1.5rem;
+}
+
+.about-partner-cta p {
+  margin: 0;
+  color: #252525;
+}
+
+.about-partner-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.9rem 1.6rem;
+  border-radius: 999px;
+  font-size: 1rem;
+  cursor: pointer;
+}

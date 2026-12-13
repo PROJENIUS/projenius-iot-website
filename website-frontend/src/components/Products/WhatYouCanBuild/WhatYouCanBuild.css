@@ -8,7 +8,7 @@
 .what-you-can-build {
   padding: 58px 0 68px;
   overflow: hidden;
-  background: linear-gradient(180deg, rgba(250, 248, 245, 0.6) 0%, var(--color-surface) 100%);
+  background: linear-gradient(180deg, rgba(249, 246, 238, 0.6) 0%, var(--color-surface) 100%);
 }
 
 .wyb-marquee-stack {
@@ -21,8 +21,8 @@
 .wyb-marquee-row {
   width: 100%;
   overflow: hidden;
-  mask-image: linear-gradient(90deg, transparent, #0F2A3D 6%, #0F2A3D 94%, transparent);
-  -webkit-mask-image: linear-gradient(90deg, transparent, #0F2A3D 6%, #0F2A3D 94%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #252525 6%, #252525 94%, transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #252525 6%, #252525 94%, transparent);
 }
 
 .wyb-marquee-track {

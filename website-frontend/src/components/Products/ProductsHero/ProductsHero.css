@@ -18,7 +18,7 @@
   min-height: 650px;
   padding: clamp(120px, 9vw, 150px) 0 36px;
   overflow: hidden;
-  color: #0F2A3D;
+  color: #252525;
 }
 
 .products-hero-copy {
@@ -34,10 +34,10 @@
   gap: 10px;
   max-width: 100%;
   padding: 12px 18px;
-  border: 1px solid #FAF8F5;
+  border: 1px solid #F9F6EE;
   border-radius: 999px;
-  background: linear-gradient(110deg, #FAF8F5, #FAF8F5);
-  color: #1671c8;
+  background: linear-gradient(110deg, #F9F6EE, #F9F6EE);
+  color: #252525;
   font-size: clamp(14px, 1.1vw, 17px);
   font-weight: 800;
   letter-spacing: 0.01em;
@@ -46,7 +46,7 @@
 .products-hero h1 {
   max-width: 760px;
   margin: 25px 0 20px;
-  color: #0F2A3D;
+  color: #252525;
   font-size: clamp(3rem, 4.2vw, 5rem);
   font-weight: 900;
   line-height: 1.02;
@@ -56,8 +56,8 @@
 
 .products-hero h1 span {
   display: block;
-  color: #1671c8;
-  background: linear-gradient(100deg, #1671c8 5%, #1671c8 95%);
+  color: #252525;
+  background: linear-gradient(100deg, #252525 5%, #252525 95%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -66,13 +66,13 @@
 .products-hero-copy > p {
   max-width: 650px;
   margin: 0;
-  color: #1671c8;
+  color: #252525;
   font-size: clamp(1.12rem, 1.35vw, 1.35rem);
   line-height: 1.65;
 }
 
 .products-hero-copy > p strong {
-  color: #1671c8;
+  color: #252525;
   font-weight: 800;
 }
 
@@ -104,28 +104,28 @@
 }
 
 .products-btn:focus-visible {
-  outline: 3px solid #0F2A3D;
+  outline: 3px solid #252525;
   outline-offset: 4px;
 }
 
 .products-btn-primary {
-  color: #FAF8F5;
-  background: linear-gradient(115deg, #1671c8, #1671c8);
-  box-shadow: 0 10px 22px #1671c82c;
+  color: #F9F6EE;
+  background: linear-gradient(115deg, #252525, #252525);
+  box-shadow: 0 10px 22px #2525252c;
 }
 
 .products-btn-primary:hover {
-  box-shadow: 0 15px 30px #1671c845;
+  box-shadow: 0 15px 30px #25252545;
 }
 
 .products-btn-outline {
-  color: #1671c8;
-  background: #FAF8F5;
-  border-color: #1671c8;
+  color: #252525;
+  background: #F9F6EE;
+  border-color: #252525;
 }
 
 .products-btn-outline:hover {
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .play-mark {
@@ -145,7 +145,7 @@
   gap: 11px;
   min-width: 0;
   padding: 4px 14px;
-  border-right: 1px solid #FAF8F5;
+  border-right: 1px solid #F9F6EE;
   animation: audience-enter 650ms both;
   animation-delay: calc(var(--audience-index, 0) * 100ms);
 }
@@ -170,25 +170,25 @@
 
 .audience-icon.violet,
 .metric-icon.violet {
-  color: #1671c8;
-  background: linear-gradient(145deg, #FAF8F5, #FAF8F5);
+  color: #252525;
+  background: linear-gradient(145deg, #F9F6EE, #F9F6EE);
 }
 
 .audience-icon.mint,
 .metric-icon.mint {
-  color: #1671c8;
-  background: linear-gradient(145deg, #FAF8F5, #FAF8F5);
+  color: #252525;
+  background: linear-gradient(145deg, #F9F6EE, #F9F6EE);
 }
 
 .audience-icon.blue,
 .metric-icon.blue {
-  color: #1671c8;
-  background: linear-gradient(145deg, #FAF8F5, #FAF8F5);
+  color: #252525;
+  background: linear-gradient(145deg, #F9F6EE, #F9F6EE);
 }
 
 .metric-icon.yellow {
-  color: #0F2A3D;
-  background: linear-gradient(145deg, #FAF8F5, #FAF8F5);
+  color: #252525;
+  background: linear-gradient(145deg, #F9F6EE, #F9F6EE);
 }
 
 .products-audience strong,
@@ -197,7 +197,7 @@
 }
 
 .products-audience strong {
-  color: #0F2A3D;
+  color: #252525;
   font-size: clamp(12px, 0.95vw, 15px);
   font-weight: 850;
   white-space: nowrap;
@@ -205,7 +205,7 @@
 
 .products-audience small {
   margin-top: 5px;
-  color: #1671c8;
+  color: #252525;
   font-size: clamp(10px, 0.78vw, 12px);
   line-height: 1.4;
 }
@@ -226,7 +226,7 @@
   z-index: -1;
   inset: 7% 3% 4%;
   border-radius: 48% 52% 50% 50%;
-  background: radial-gradient(ellipse at center, #FAF8F5 0%, #FAF8F5 48%, #FAF8F580 67%, transparent 75%);
+  background: radial-gradient(ellipse at center, #F9F6EE 0%, #F9F6EE 48%, #F9F6EE80 67%, transparent 75%);
   animation: halo-breathe 7s ease-in-out infinite;
 }
 
@@ -238,7 +238,7 @@
   max-width: none;
   max-height: 490px;
   object-fit: contain;
-  filter: drop-shadow(0 20px 26px #1671c81c);
+  filter: drop-shadow(0 20px 26px #2525251c);
   mix-blend-mode: multiply;
   transform: translate3d(0, 0, 0);
   animation: hero-kit-float 5.8s ease-in-out infinite;
@@ -252,9 +252,9 @@
   align-items: center;
   gap: 11px;
   padding: 15px 18px;
-  border: 1px solid #FAF8F5d9;
+  border: 1px solid #F9F6EEd9;
   border-radius: 19px;
-  box-shadow: 0 14px 30px #1671c81b;
+  box-shadow: 0 14px 30px #2525251b;
   font-size: clamp(13px, 1vw, 16px);
   font-weight: 850;
   line-height: 1.3;
@@ -266,24 +266,24 @@
 .tag-iot {
   top: 12%;
   left: 1%;
-  color: #1671c8;
-  background: #FAF8F5f2;
+  color: #252525;
+  background: #F9F6EEf2;
   animation-delay: -0.7s;
 }
 
 .tag-robot {
   top: 8%;
   left: 42%;
-  color: #1671c8;
-  background: #FAF8F5f2;
+  color: #252525;
+  background: #F9F6EEf2;
   animation-delay: -1.8s;
 }
 
 .tag-embedded {
   top: 14%;
   right: 0;
-  color: #1671c8;
-  background: #FAF8F5f2;
+  color: #252525;
+  background: #F9F6EEf2;
   animation-delay: -2.6s;
 }
 
@@ -292,7 +292,7 @@
   top: 1%;
   right: 0;
   z-index: 2;
-  color: #1671c8;
+  color: #252525;
   transform: rotate(-18deg);
   animation: plane-drift 5s ease-in-out infinite;
 }
@@ -309,7 +309,7 @@
   justify-content: center;
   gap: 14px;
   margin-bottom: 13px;
-  color: #1671c8;
+  color: #252525;
   font-size: 13px;
   font-weight: 900;
   letter-spacing: 0.12em;
@@ -320,7 +320,7 @@
   width: 35px;
   height: 2px;
   border-radius: 2px;
-  background: linear-gradient(90deg, transparent, #1671c8);
+  background: linear-gradient(90deg, transparent, #252525);
 }
 
 .metrics-heading-line:last-child {
@@ -334,10 +334,10 @@
   width: 100%;
   padding: 12px;
   gap: 13px;
-  border: 1px solid #FAF8F5;
+  border: 1px solid #F9F6EE;
   border-radius: 27px;
-  background: linear-gradient(110deg, #FAF8F5df, #FAF8F5eb);
-  box-shadow: 0 16px 40px #1671c812;
+  background: linear-gradient(110deg, #F9F6EEdf, #F9F6EEeb);
+  box-shadow: 0 16px 40px #25252512;
   backdrop-filter: blur(14px);
 }
 
@@ -358,27 +358,27 @@
 
 .hero-metric:hover {
   transform: translateY(-5px);
-  box-shadow: 0 12px 25px #1671c816;
+  box-shadow: 0 12px 25px #25252516;
 }
 
 .metric-card.metric-mint {
-  border-color: #FAF8F5;
-  background: linear-gradient(135deg, #FAF8F5, #FAF8F5);
+  border-color: #F9F6EE;
+  background: linear-gradient(135deg, #F9F6EE, #F9F6EE);
 }
 
 .metric-card.metric-blue {
-  border-color: #FAF8F5;
-  background: linear-gradient(135deg, #FAF8F5, #FAF8F5);
+  border-color: #F9F6EE;
+  background: linear-gradient(135deg, #F9F6EE, #F9F6EE);
 }
 
 .metric-card.metric-violet {
-  border-color: #FAF8F5;
-  background: linear-gradient(135deg, #FAF8F5, #FAF8F5);
+  border-color: #F9F6EE;
+  background: linear-gradient(135deg, #F9F6EE, #F9F6EE);
 }
 
 .metric-card.metric-yellow {
-  border-color: #FAF8F5;
-  background: linear-gradient(135deg, #FAF8F5, #FAF8F5);
+  border-color: #F9F6EE;
+  background: linear-gradient(135deg, #F9F6EE, #F9F6EE);
 }
 
 .metric-icon {
@@ -398,7 +398,7 @@
 }
 
 .metric-copy strong {
-  color: #0F2A3D;
+  color: #252525;
   font-size: clamp(24px, 2vw, 32px);
   font-weight: 900;
   line-height: 1.08;
@@ -408,7 +408,7 @@
 
 .metric-copy small {
   margin-top: 8px;
-  color: #1671c8;
+  color: #252525;
   font-size: clamp(12px, 1vw, 15px);
   font-weight: 750;
   line-height: 1.35;
@@ -426,7 +426,7 @@
   top: 37%;
   width: 175px;
   height: 175px;
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .orb-right {
@@ -434,7 +434,7 @@
   top: -105px;
   width: 230px;
   height: 230px;
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 @keyframes hero-kit-float {
@@ -1143,7 +1143,7 @@
     min-width: 0;
     padding: 8px;
     gap: 8px;
-    border-right: 1px solid #FAF8F5;
+    border-right: 1px solid #F9F6EE;
   }
 
   .products-audience:first-child {
@@ -1509,7 +1509,7 @@
   border: 0;
   border-radius: 0;
   background: transparent;
-  color: #1671c8;
+  color: #252525;
   font-size: 19px;
   font-weight: 900;
   letter-spacing: 0.16em;
@@ -1529,12 +1529,12 @@
   width: 42px;
   height: 2px;
   border-radius: 2px;
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .products-hero h1 {
   max-width: 1000px;
-  color: #0F2A3D;
+  color: #252525;
   font-size: clamp(38px, 4vw, 57px);
   font-weight: 900;
   line-height: 1.04;
@@ -1543,7 +1543,7 @@
 }
 
 .products-hero h1 span {
-  color: #1671c8;
+  color: #252525;
   font-weight: 900;
   background: none;
   -webkit-text-fill-color: currentColor;

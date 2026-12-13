@@ -11,21 +11,21 @@ export default function HeroRobo3DScene() {
         <svg viewBox="0 0 48 48" fill="none">
           <path
             d="M24 8a10 10 0 0 0-6 18v4h12v-4a10 10 0 0 0-6-18Z"
-            stroke="#FAF8F5"
+            stroke="#F9F6EE"
             strokeWidth="2.5"
             strokeLinejoin="round"
           />
-          <path d="M19 34h10M21 38h6" stroke="#FAF8F5" strokeWidth="2.5" strokeLinecap="round" />
+          <path d="M19 34h10M21 38h6" stroke="#F9F6EE" strokeWidth="2.5" strokeLinecap="round" />
         </svg>
       </div>
 
       <div className="hr3d-holo hr3d-holo-chip">
         <svg viewBox="0 0 48 48" fill="none">
-          <rect x="14" y="14" width="20" height="20" rx="3" stroke="#FAF8F5" strokeWidth="2.4" />
-          <rect x="20" y="20" width="8" height="8" rx="1" fill="#FAF8F5" />
+          <rect x="14" y="14" width="20" height="20" rx="3" stroke="#F9F6EE" strokeWidth="2.4" />
+          <rect x="20" y="20" width="8" height="8" rx="1" fill="#F9F6EE" />
           <path
             d="M20 8v6M28 8v6M20 34v6M28 34v6M8 20h6M8 28h6M34 20h6M34 28h6"
-            stroke="#FAF8F5"
+            stroke="#F9F6EE"
             strokeWidth="2.4"
             strokeLinecap="round"
           />

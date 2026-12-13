@@ -2,8 +2,8 @@
   width: 100%;
   max-width: 100%;
   padding: clamp(56px, 7vw, 88px) 0;
-  background: #FAF8F5;
-  color: #0F2A3D;
+  background: #F9F6EE;
+  color: #252525;
   overflow-x: clip;
 }
 
@@ -29,7 +29,7 @@
   align-items: center;
   gap: 12px;
   margin-bottom: 14px;
-  color: #1671c8;
+  color: #252525;
   font-size: 12px;
   font-weight: 750;
   letter-spacing: 0.16em;
@@ -40,7 +40,7 @@
   width: 24px;
   height: 2px;
   border-radius: 2px;
-  background: #1671c8;
+  background: #252525;
 }
 
 .transform-header h2 {
@@ -49,16 +49,16 @@
   font-weight: 700;
   letter-spacing: -0.03em;
   line-height: 1.15;
-  color: #0F2A3D;
+  color: #252525;
 }
 
 .transform-header h2 span {
-  color: #1671c8;
+  color: #252525;
 }
 
 .transform-header p {
   margin: 0;
-  color: #1671c8;
+  color: #252525;
   font-size: 15px;
   line-height: 1.7;
 }
@@ -109,12 +109,12 @@
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  background: #FAF8F5;
-  border: 1px solid rgba(15, 42, 61, 0.1);
-  color: #0F2A3D;
+  background: #F9F6EE;
+  border: 1px solid rgba(37, 37, 37, 0.1);
+  color: #252525;
   font-size: 12px;
   font-weight: 800;
-  box-shadow: 0 4px 10px rgba(15, 42, 61, 0.08);
+  box-shadow: 0 4px 10px rgba(37, 37, 37, 0.08);
 }
 
 .transform-icon-ring {
@@ -123,9 +123,9 @@
   width: 104px;
   height: 104px;
   border-radius: 50%;
-  border: 1.5px dashed rgba(22, 113, 200, 0.35);
-  background: #FAF8F5;
-  box-shadow: 0 14px 34px rgba(15, 42, 61, 0.06);
+  border: 1.5px dashed rgba(37, 37, 37, 0.35);
+  background: #F9F6EE;
+  box-shadow: 0 14px 34px rgba(37, 37, 37, 0.06);
   transition:
     border-color 300ms ease,
     box-shadow 300ms ease,
@@ -133,8 +133,8 @@
 }
 
 .transform-step:hover .transform-icon-ring {
-  border-color: #1671c8;
-  box-shadow: 0 18px 40px rgba(22, 113, 200, 0.14);
+  border-color: #252525;
+  box-shadow: 0 18px 40px rgba(37, 37, 37, 0.14);
   transform: scale(1.04);
 }
 
@@ -144,30 +144,30 @@
   width: 68px;
   height: 68px;
   border-radius: 50%;
-  background: rgba(22, 113, 200, 0.1);
-  color: #1671c8;
+  background: rgba(37, 37, 37, 0.1);
+  color: #252525;
   transition:
     background-color 300ms ease,
     color 300ms ease;
 }
 
 .transform-step:hover .transform-icon-inner {
-  background: #1671c8;
-  color: #FAF8F5;
+  background: #252525;
+  color: #F9F6EE;
 }
 
 .transform-step h3 {
   margin: 0 0 10px;
   font-size: 18px;
   font-weight: 700;
-  color: #0F2A3D;
+  color: #252525;
   letter-spacing: -0.02em;
 }
 
 .transform-step p {
   margin: 0;
   max-width: 260px;
-  color: #1671c8;
+  color: #252525;
   font-size: 14px;
   line-height: 1.65;
 }
@@ -191,12 +191,12 @@
   gap: 10px;
   padding: 13px 26px;
   border-radius: 999px;
-  background: #1671c8;
-  color: #FAF8F5;
+  background: #252525;
+  color: #F9F6EE;
   font-size: 14px;
   font-weight: 700;
   text-decoration: none;
-  box-shadow: 0 10px 24px rgba(22, 113, 200, 0.24);
+  box-shadow: 0 10px 24px rgba(37, 37, 37, 0.24);
   transition:
     transform 250ms cubic-bezier(0.22, 1, 0.36, 1),
     background-color 250ms ease,
@@ -205,8 +205,8 @@
 
 .transform-cta:hover {
   transform: translateY(-2px);
-  background: #0F2A3D;
-  box-shadow: 0 14px 28px rgba(15, 42, 61, 0.22);
+  background: #252525;
+  box-shadow: 0 14px 28px rgba(37, 37, 37, 0.22);
 }
 
 @media (max-width: 900px) {

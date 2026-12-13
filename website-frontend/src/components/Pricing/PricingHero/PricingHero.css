@@ -30,22 +30,22 @@
     radial-gradient(
       circle at 67% 25%,
 
-      rgba(250, 248, 245, 0.65),
+      rgba(249, 246, 238, 0.65),
       transparent 31%
     ),
     radial-gradient(
       circle at 43% 35%,
 
-      rgba(250, 248, 245, 0.4),
+      rgba(249, 246, 238, 0.4),
       transparent 34%
     ),
     linear-gradient(
       110deg,
-      #FAF8F5 0%,
+      #F9F6EE 0%,
 
-      #FAF8F5 52%,
+      #F9F6EE 52%,
 
-      #FAF8F5 100%
+      #F9F6EE 100%
     );
 }
 
@@ -80,7 +80,7 @@
 
   height: 145px;
 
-  background: rgba(250, 248, 245, 0.14);
+  background: rgba(249, 246, 238, 0.14);
 }
 
 .pricing-hero-decoration-two {
@@ -92,7 +92,7 @@
 
   height: 220px;
 
-  background: rgba(250, 248, 245, 0.13);
+  background: rgba(249, 246, 238, 0.13);
 }
 
 .pricing-hero-decoration-three {
@@ -104,7 +104,7 @@
 
   height: 190px;
 
-  background: rgba(250, 248, 245, 0.12);
+  background: rgba(249, 246, 238, 0.12);
 }
 
 .pricing-hero-decoration-four {
@@ -116,7 +116,7 @@
 
   height: 200px;
 
-  background: rgba(250, 248, 245, 0.12);
+  background: rgba(249, 246, 238, 0.12);
 }
 
 /* ========================================
@@ -167,7 +167,7 @@
   flex-wrap: wrap;
   gap: 18px;
   margin-bottom: 14px;
-  color: #1671c8;
+  color: #252525;
   font-size: 19px;
   font-weight: 900;
   line-height: 1;
@@ -181,7 +181,7 @@
   width: 42px;
   height: 2px;
   border-radius: 10px;
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 /* ========================================
@@ -193,7 +193,7 @@
 .pricing-hero-content h1 {
   max-width: 650px;
   margin: 0;
-  color: #0F2A3D;
+  color: #252525;
   font-size: clamp(38px, 4vw, 57px);
   font-weight: 900;
   line-height: 1.04;
@@ -202,7 +202,7 @@
 }
 
 .pricing-hero-content h1 span {
-  color: #1671c8;
+  color: #252525;
   font-weight: 900;
 }
 
@@ -217,7 +217,7 @@
 
   margin: 15px 0 20px;
 
-  color: #1671c8;
+  color: #252525;
 
   font-size: clamp(16px, 1.35vw, 20px);
 
@@ -283,27 +283,27 @@
 }
 
 .pricing-benefit-purple .pricing-benefit-icon {
-  color: #1671c8;
+  color: #252525;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .pricing-benefit-blue .pricing-benefit-icon {
-  color: #1671c8;
+  color: #252525;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .pricing-benefit-green .pricing-benefit-icon {
-  color: #1671c8;
+  color: #252525;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .pricing-benefit-yellow .pricing-benefit-icon {
-  color: #FAF8F5;
+  color: #F9F6EE;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .pricing-benefit p {
@@ -315,7 +315,7 @@
 
   margin: 0;
 
-  color: #0F2A3D;
+  color: #252525;
 
   font-size: 12px;
 
@@ -347,9 +347,9 @@
 
   border-radius: 10px;
 
-  color: #FAF8F5;
+  color: #F9F6EE;
 
-  background: #1671c8;
+  background: #252525;
 
   font-size: 14px;
 
@@ -363,7 +363,7 @@
 }
 
 .pricing-hero-cta:hover {
-  background: #1671c8;
+  background: #252525;
 
   transform: translateY(-2px);
 }
@@ -409,13 +409,13 @@
     radial-gradient(
       ellipse at 35% 40%,
 
-      rgba(250, 248, 245, 0.25),
+      rgba(249, 246, 238, 0.25),
       transparent 60%
     ),
     radial-gradient(
       ellipse at 70% 45%,
 
-      rgba(250, 248, 245, 0.2),
+      rgba(249, 246, 238, 0.2),
       transparent 60%
     );
 
@@ -1013,7 +1013,7 @@
 
   margin-bottom: 14px;
 
-  color: #1671c8;
+  color: #252525;
 
   font-size: 19px;
 
@@ -1035,7 +1035,7 @@
 
   border-radius: 0;
 
-  background: #FAF8F5;
+  background: #F9F6EE;
 }
 
 .pricing-hero .pricing-hero-content h1 {
@@ -1043,7 +1043,7 @@
 
   margin: 0;
 
-  color: #0F2A3D;
+  color: #252525;
 
   font-size: clamp(38px, 4vw, 57px);
 
@@ -1057,7 +1057,7 @@
 }
 
 .pricing-hero .pricing-hero-content h1 span {
-  color: #1671c8;
+  color: #252525;
 
   font-weight: 900;
 }

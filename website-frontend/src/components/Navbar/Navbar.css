@@ -36,7 +36,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  background: rgba(250, 248, 245, 0.96);
+  background: rgba(249, 246, 238, 0.96);
   border: 1px solid var(--color-border);
   border-radius: 16px;
   box-shadow: var(--shadow-md);
@@ -110,7 +110,7 @@
   padding: 10px 16px;
   border-radius: 10px;
   background: var(--color-blue);
-  color: #FAF8F5;
+  color: #F9F6EE;
   font-family: var(--font-heading);
   font-size: 0.875rem;
   font-weight: 600;
@@ -200,7 +200,7 @@
 
 .navbar-drawer-cta {
   background: var(--color-blue);
-  color: #FAF8F5;
+  color: #F9F6EE;
 }
 
 .navbar-drawer-secondary {
