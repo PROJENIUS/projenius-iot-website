@@ -1066,6 +1066,37 @@ body,
   color: #FBAD16 !important;
 }
 
+.app .footer .footer-company-name {
+  color: #FBAD16 !important;
+}
+
+.app .footer .footer-description,
+.app .footer .footer-newsletter-copy,
+.app .footer .footer-newsletter-status,
+.app .footer .footer-copyright,
+.app .footer .footer-contact-list small,
+.app .footer .footer-hours small {
+  color: rgba(249, 246, 238, 0.72) !important;
+}
+
+.app .footer .footer-contact-icon {
+  color: #FBAD16 !important;
+}
+
+.app .footer .footer-newsletter-form button,
+.app .footer .footer-newsletter-form button:hover,
+.app .footer .footer-whatsapp,
+.app .footer .footer-whatsapp:hover {
+  border-color: #252525 !important;
+  background: #FBAD16 !important;
+  color: #252525 !important;
+}
+
+.app .footer .footer-newsletter-form button :is(span, svg),
+.app .footer .footer-whatsapp :is(span, svg) {
+  color: #252525 !important;
+}
+
 /* Pill Container for all Section Eyebrow / Kicker Titles */
 .app :is(
   .section-eyebrow, .section-kicker, .eyebrow, .kicker,

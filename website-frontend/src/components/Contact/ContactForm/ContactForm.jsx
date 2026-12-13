@@ -1,7 +1,9 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   ArrowRight,
+  Check,
   CheckCircle2,
+  ChevronDown,
   Clock,
   Cpu,
   Mail,
@@ -64,6 +66,9 @@ const CONTACT_DETAILS = [
 
 const INITIAL_FORM = {
   fullName: "",
+  parentName: "",
+  studentAge: "",
+  studyClass: "",
   email: "",
   phone: "",
   organisation: "",
@@ -72,11 +77,140 @@ const INITIAL_FORM = {
   message: "",
 };
 
+function ContactSelect({ id, label, name, onValueChange, options, value }) {
+  const [isOpen, setIsOpen] = useState(false);
+  const [activeIndex, setActiveIndex] = useState(0);
+  const rootRef = useRef(null);
+  const triggerRef = useRef(null);
+  const selectedIndex = Math.max(options.indexOf(value), 0);
+
+  useEffect(() => {
+    const handlePointerDown = (event) => {
+      if (!rootRef.current?.contains(event.target)) {
+        setIsOpen(false);
+      }
+    };
+
+    document.addEventListener("pointerdown", handlePointerDown);
+    return () => document.removeEventListener("pointerdown", handlePointerDown);
+  }, []);
+
+  const openMenu = (index = selectedIndex) => {
+    setActiveIndex(index);
+    setIsOpen(true);
+  };
+
+  const chooseOption = (index) => {
+    const option = options[index];
+    if (!option) return;
+
+    onValueChange(option);
+    setIsOpen(false);
+    triggerRef.current?.focus();
+  };
+
+  const handleKeyDown = (event) => {
+    if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+      event.preventDefault();
+      const direction = event.key === "ArrowDown" ? 1 : -1;
+
+      if (!isOpen) {
+        openMenu(selectedIndex);
+        return;
+      }
+
+      setActiveIndex((current) =>
+        (current + direction + options.length) % options.length
+      );
+      return;
+    }
+
+    if (event.key === "Home" || event.key === "End") {
+      event.preventDefault();
+      openMenu(event.key === "Home" ? 0 : options.length - 1);
+      return;
+    }
+
+    if (event.key === "Escape" && isOpen) {
+      event.preventDefault();
+      setIsOpen(false);
+      return;
+    }
+
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      if (isOpen) chooseOption(activeIndex);
+      else openMenu();
+      return;
+    }
+
+    if (event.key.length === 1 && /^[a-z0-9]$/i.test(event.key)) {
+      const matchIndex = options.findIndex((option) =>
+        option.toLowerCase().startsWith(event.key.toLowerCase())
+      );
+      if (matchIndex !== -1) openMenu(matchIndex);
+    }
+  };
+
+  return (
+    <div
+      className="cf-field cf-select-field"
+      ref={rootRef}
+      onBlur={(event) => {
+        if (!event.currentTarget.contains(event.relatedTarget)) setIsOpen(false);
+      }}
+    >
+      <button
+        ref={triggerRef}
+        id={id}
+        type="button"
+        className="cf-select-trigger"
+        aria-haspopup="listbox"
+        aria-expanded={isOpen}
+        aria-controls={`${id}-listbox`}
+        aria-activedescendant={isOpen ? `${id}-option-${activeIndex}` : undefined}
+        aria-labelledby={`${id}-label ${id}-value`}
+        name={name}
+        onClick={() => (isOpen ? setIsOpen(false) : openMenu())}
+        onKeyDown={handleKeyDown}
+      >
+        <span className="cf-select-value" id={`${id}-value`}>{value}</span>
+        <ChevronDown className="cf-select-chevron" size={17} aria-hidden="true" />
+      </button>
+      <label id={`${id}-label`}>{label}</label>
+      <div
+        className="cf-select-menu"
+        id={`${id}-listbox`}
+        role="listbox"
+        aria-labelledby={`${id}-label`}
+        hidden={!isOpen}
+      >
+        {options.map((option, index) => (
+          <div
+            key={option}
+            id={`${id}-option-${index}`}
+            className="cf-select-option"
+            role="option"
+            aria-selected={value === option}
+            data-active={activeIndex === index}
+            onMouseEnter={() => setActiveIndex(index)}
+            onClick={() => chooseOption(index)}
+          >
+            <span>{option}</span>
+            {value === option && <Check size={16} aria-hidden="true" />}
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 export default function ContactForm() {
   const [form, setForm] = useState(INITIAL_FORM);
   const [errors, setErrors] = useState({});
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const isStudent = form.role.endsWith("Student");
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -95,6 +229,13 @@ export default function ContactForm() {
     if (!/^[+\d\s-]{8,15}$/.test(form.phone.trim())) {
       next.phone = "Please enter a valid phone number.";
     }
+    if (isStudent) {
+      if (!form.parentName.trim()) next.parentName = "Please enter a parent or guardian name.";
+      if (!form.studentAge || Number(form.studentAge) < 1 || Number(form.studentAge) > 100) {
+        next.studentAge = "Please enter a valid student age.";
+      }
+      if (!form.studyClass.trim()) next.studyClass = "Please enter the student's class or year.";
+    }
     if (!form.message.trim()) next.message = "Please share your enquiry or requirements.";
     setErrors(next);
     return Object.keys(next).length === 0;
@@ -108,6 +249,9 @@ export default function ContactForm() {
     const summaryText = [
       `Hello ProJenius Team,`,
       `Name: ${form.fullName}`,
+      isStudent ? `Parent / Guardian: ${form.parentName}` : null,
+      isStudent ? `Student Age: ${form.studentAge}` : null,
+      isStudent ? `Class / Year of Study: ${form.studyClass}` : null,
       `Email: ${form.email}`,
       `Phone: ${form.phone}`,
       form.organisation ? `Organisation: ${form.organisation}` : null,
@@ -221,7 +365,7 @@ export default function ContactForm() {
                       onChange={handleChange}
                       required
                     />
-                    <label htmlFor="cf-fullName">Full Name *</label>
+                    <label htmlFor="cf-fullName">{isStudent ? "Student Name *" : "Full Name *"}</label>
                     {errors.fullName && <span className="cf-error">{errors.fullName}</span>}
                   </div>
 
@@ -253,51 +397,95 @@ export default function ContactForm() {
                     {errors.phone && <span className="cf-error">{errors.phone}</span>}
                   </div>
 
-                  <div className="cf-field">
-                    <input
-                      id="cf-organisation"
-                      name="organisation"
-                      type="text"
-                      placeholder=" "
-                      value={form.organisation}
-                      onChange={handleChange}
-                    />
-                    <label htmlFor="cf-organisation">Organisation / Institution Name</label>
-                  </div>
+                  {isStudent ? (
+                    <>
+                      <div className={`cf-field${errors.parentName ? " has-error" : ""}`}>
+                        <input
+                          id="cf-parentName"
+                          name="parentName"
+                          type="text"
+                          placeholder=" "
+                          value={form.parentName}
+                          onChange={handleChange}
+                          required
+                        />
+                        <label htmlFor="cf-parentName">Parent / Guardian Name *</label>
+                        {errors.parentName && <span className="cf-error">{errors.parentName}</span>}
+                      </div>
 
-                  <div className="cf-field cf-select-field">
-                    <select id="cf-role" name="role" value={form.role} onChange={handleChange}>
-                      {ENQUIRY_ROLES.map((role) => (
-                        <option key={role} value={role}>
-                          {role}
-                        </option>
-                      ))}
-                    </select>
-                    <label htmlFor="cf-role">I am enquiring as</label>
-                  </div>
+                      <div className={`cf-field${errors.studentAge ? " has-error" : ""}`}>
+                        <input
+                          id="cf-studentAge"
+                          name="studentAge"
+                          type="number"
+                          min="1"
+                          max="100"
+                          step="1"
+                          placeholder=" "
+                          value={form.studentAge}
+                          onChange={handleChange}
+                          required
+                        />
+                        <label htmlFor="cf-studentAge">Student Age *</label>
+                        {errors.studentAge && <span className="cf-error">{errors.studentAge}</span>}
+                      </div>
 
-                  <div className="cf-field cf-select-field">
-                    <select
-                      id="cf-interest"
-                      name="interest"
-                      value={form.interest}
-                      onChange={handleChange}
-                    >
-                      {INTEREST_OPTIONS.map((opt) => (
-                        <option key={opt} value={opt}>
-                          {opt}
-                        </option>
-                      ))}
-                    </select>
-                    <label htmlFor="cf-interest">Interested In</label>
-                  </div>
+                      <div className={`cf-field${errors.studyClass ? " has-error" : ""}`}>
+                        <input
+                          id="cf-studyClass"
+                          name="studyClass"
+                          type="text"
+                          placeholder=" "
+                          value={form.studyClass}
+                          onChange={handleChange}
+                          required
+                        />
+                        <label htmlFor="cf-studyClass">Class / Year of Study *</label>
+                        {errors.studyClass && <span className="cf-error">{errors.studyClass}</span>}
+                      </div>
+                    </>
+                  ) : (
+                    <div className="cf-field">
+                      <input
+                        id="cf-organisation"
+                        name="organisation"
+                        type="text"
+                        placeholder=" "
+                        value={form.organisation}
+                        onChange={handleChange}
+                      />
+                      <label htmlFor="cf-organisation">Organisation / Institution Name</label>
+                    </div>
+                  )}
+
+                  <ContactSelect
+                    id="cf-role"
+                    name="role"
+                    label="I am enquiring as"
+                    value={form.role}
+                    options={ENQUIRY_ROLES}
+                    onValueChange={(value) =>
+                      setForm((prev) => ({ ...prev, role: value }))
+                    }
+                  />
+
+                  <ContactSelect
+                    id="cf-interest"
+                    name="interest"
+                    label="Interested In"
+                    value={form.interest}
+                    options={INTEREST_OPTIONS}
+                    onValueChange={(value) =>
+                      setForm((prev) => ({ ...prev, interest: value }))
+                    }
+                  />
                 </div>
 
                 <div className={`cf-field cf-textarea-field${errors.message ? " has-error" : ""}`}>
                   <textarea
                     id="cf-message"
                     name="message"
-                    rows={4}
+                    rows={3}
                     placeholder=" "
                     value={form.message}
                     onChange={handleChange}

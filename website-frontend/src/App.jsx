@@ -137,7 +137,7 @@ function ScrollToTop() {
  * Global reveal observer:
  * - covers every route and section
  * - handles elements rendered later
- * - removes the visible class off-screen so reveals replay on return
+ * - reveals each element once so scrolling does not restart its animation
  * - disconnects all observers when the route changes or component unmounts
  */
 function ScrollAnimations() {
@@ -159,7 +159,11 @@ function ScrollAnimations() {
         return;
       }
 
-      elements.forEach((element) => observer.observe(element));
+      elements.forEach((element) => {
+        if (!element.classList.contains("is-visible")) {
+          observer.observe(element);
+        }
+      });
     };
 
     if (reducedMotion || typeof IntersectionObserver === "undefined") {
@@ -172,14 +176,13 @@ function ScrollAnimations() {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             entry.target.classList.add("is-visible");
-          } else {
-            entry.target.classList.remove("is-visible");
+            observer.unobserve(entry.target);
           }
         });
       },
       {
-        threshold: 0.12,
-        rootMargin: "0px 0px -35px 0px",
+        threshold: 0.04,
+        rootMargin: "0px 0px -16px 0px",
       }
     );
 

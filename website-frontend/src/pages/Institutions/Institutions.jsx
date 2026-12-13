@@ -1,22 +1,7 @@
-import { School, GraduationCap, Wrench, Handshake, HelpCircle, ArrowRight, Sparkles, CheckCircle2 } from "lucide-react";
+import { School, GraduationCap, Wrench, Handshake, ArrowRight, Sparkles, CheckCircle2 } from "lucide-react";
 import { openEnquireModal } from "../../components/EnquireModal/EnquireModal.jsx";
 import heroImage from "../../assets/hero-robo-devices.png";
 import "./Institutions.css";
-
-const INSTITUTION_FAQS = [
-  {
-    q: "How can schools or colleges partner with ProJenius?",
-    a: "Institutions can partner with us for one-day or multi-day on-site workshops, full-semester STEM & IoT lab setups, or bulk kit procurement.",
-  },
-  {
-    q: "Do you provide trainer support and curriculum?",
-    a: "Yes. Every institutional programme includes structured lesson plans, hands-on hardware kits, and mentor/trainer support.",
-  },
-  {
-    q: "Can we request custom 3D printed parts or kits for our lab?",
-    a: "Yes, we design and supply custom 3D printed robot chassis, sensor mounts, and tailored IoT/Robotics kits for institutional labs.",
-  },
-];
 
 export default function Institutions() {
   return (
@@ -134,25 +119,7 @@ export default function Institutions() {
         </div>
       </section>
 
-      {/* 6. FAQs */}
-      <section className="inst-section">
-        <div className="institutions-container">
-          <div className="inst-faq-header">
-            <span className="inst-badge"><HelpCircle size={15} /> FAQs</span>
-            <h2>Common Institutional Questions</h2>
-          </div>
-          <div className="inst-faq-list">
-            {INSTITUTION_FAQS.map((item) => (
-              <div key={item.q} className="inst-faq-item card">
-                <h3>{item.q}</h3>
-                <p>{item.a}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 7. Final CTA */}
+      {/* 6. Final CTA */}
       <section className="inst-section">
         <div className="institutions-container">
           <div className="inst-final-cta">

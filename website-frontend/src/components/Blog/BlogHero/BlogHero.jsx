@@ -11,9 +11,9 @@
  */
 
 import { useEffect, useRef, useState } from "react";
-import { ArrowDown, ArrowRight } from "lucide-react";
+import { ArrowDown, ArrowRight, Cpu, Sparkles } from "lucide-react";
 import { Link } from "react-router-dom";
-import blogHeroImage from "../../../assets/Blog/BlogHero/blog-hero.png";
+import blogHeroImage from "../../../assets/Blog/BlogHero/children-visit.png";
 import "./BlogHero.css";
 
 export default function BlogHero() {
@@ -88,12 +88,20 @@ export default function BlogHero() {
 
         <div className="blog-hero-visual">
           <div className="blog-hero-image-glow" aria-hidden="true" />
+          <span className="blog-hero-float blog-hero-float-workshop">
+            <Cpu size={17} aria-hidden="true" />
+            <span>Hands-on IoT workshops</span>
+          </span>
           <img
             src={blogHeroImage}
-            alt="Technology blog illustration featuring a laptop, robotics, coding books and a friendly robot"
+            alt="Students visiting the ProJenius innovation center"
             className="blog-hero-image"
             fetchPriority="high"
           />
+          <span className="blog-hero-float blog-hero-float-learning">
+            <Sparkles size={17} aria-hidden="true" />
+            <span>Learning by building</span>
+          </span>
         </div>
       </div>
     </section>

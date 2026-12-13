@@ -18,7 +18,7 @@
   align-items: center;
   width: 100%;
   min-height: 100svh;
-  padding: clamp(100px, 12vh, 128px) 0 clamp(52px, 8vh, 80px);
+  padding: clamp(104px, 12vh, 120px) 0 clamp(48px, 7vh, 76px);
   overflow: hidden;
   box-sizing: border-box;
   background:
@@ -73,6 +73,7 @@
 .blog-hero-content {
   position: relative;
   z-index: 2;
+  top: -18px;
   min-width: 0;
   opacity: 0;
   transform: translateY(22px);
@@ -166,14 +167,47 @@
   filter: blur(24px);
 }
 
+.blog-hero-float {
+  position: absolute;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 14px;
+  border: 1px solid rgba(37, 37, 37, 0.14);
+  border-radius: 14px;
+  background: rgba(249, 246, 238, 0.96);
+  color: #252525;
+  font-size: 12px;
+  font-weight: 800;
+  box-shadow: 0 12px 28px rgba(37, 37, 37, 0.14);
+}
+
+.blog-hero-float svg {
+  flex: 0 0 auto;
+  color: #252525;
+}
+
+.blog-hero-float-workshop {
+  top: 13%;
+  right: max(0px, calc(50% - 205px));
+}
+
+.blog-hero-float-learning {
+  bottom: 12%;
+  left: max(0px, calc(50% - 225px));
+}
+
 .blog-hero-image {
   position: relative;
   display: block;
-  width: 100%;
-  max-width: 780px;
+  width: min(100%, 390px);
+  max-height: min(60vh, 480px);
   height: auto;
-  object-fit: contain;
-  filter: drop-shadow(0 16px 20px rgba(37, 37, 37, 0.06));
+  border: 1px solid rgba(37, 37, 37, 0.12);
+  border-radius: 22px;
+  object-fit: cover;
+  box-shadow: 0 18px 36px rgba(37, 37, 37, 0.14);
   animation: blogImageFloat 6s ease-in-out 1s infinite;
 }
 
@@ -195,7 +229,7 @@
 
 /* LAPTOP */
 @media (max-width: 1150px) {
-  .blog-hero { min-height: auto; padding: 100px 0 48px; }
+  .blog-hero { min-height: 100svh; padding: 104px 0 48px; }
 
   .blog-hero-container {
     width: calc(100% - 48px);
@@ -209,7 +243,7 @@
 
 /* TABLET */
 @media (max-width: 800px) {
-  .blog-hero { padding: 90px 0 24px; }
+  .blog-hero { min-height: 100svh; padding: 100px 0 24px; }
 
   .blog-hero-container {
     width: calc(100% - 44px);
@@ -243,12 +277,15 @@
     margin: 0 auto;
   }
 
-  .blog-hero-image { max-width: 640px; }
+  .blog-hero-image { max-height: min(55vh, 420px); }
+  .blog-hero-float { padding: 9px 11px; font-size: 11px; }
+  .blog-hero-float-workshop { right: 0; }
+  .blog-hero-float-learning { left: 0; }
 }
 
 /* MOBILE */
 @media (max-width: 520px) {
-  .blog-hero { padding: 82px 0 18px; }
+  .blog-hero { min-height: 100svh; padding: 92px 0 18px; }
   .blog-hero-container { width: calc(100% - 32px); }
 
   .blog-hero-eyebrow {

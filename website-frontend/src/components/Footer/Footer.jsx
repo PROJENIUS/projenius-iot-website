@@ -5,18 +5,20 @@
  * PURPOSE: Site footer with unified branding, navigation, and contact details.
  */
 
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import {
-  Instagram,
+  ArrowRight,
+  Clock3,
+  ExternalLink,
   Facebook,
-  Youtube,
-  Linkedin,
-  MessageCircle,
-  Phone,
+  Instagram,
   Mail,
   MapPin,
-  ArrowRight,
-  ExternalLink,
+  MessageCircle,
+  Phone,
+  Youtube,
+  Linkedin,
 } from "lucide-react";
 
 import { siteConfig } from "../../config/site.js";
@@ -28,35 +30,82 @@ import logo from "../../assets/logo.png";
 
 import "./Footer.css";
 
-const socialLinks = {
-  instagram: "https://www.instagram.com/projenius_?stkn=OXEwaXF4Z3g4d3Zw",
-  facebook: "https://www.facebook.com/share/1DMJDDqupb/",
-  youtube: "https://youtube.com/@projenius-8?si=CXkflyhkB26A7jmT",
-  linkedin: "https://www.linkedin.com/company/projenius/",
-};
+const socialLinks = [
+  {
+    label: "Instagram",
+    href: "https://www.instagram.com/projenius_?stkn=OXEwaXF4Z3g4d3Zw",
+    Icon: Instagram,
+  },
+  {
+    label: "Facebook",
+    href: "https://www.facebook.com/share/1DMJDDqupb/",
+    Icon: Facebook,
+  },
+  {
+    label: "YouTube",
+    href: "https://youtube.com/@projenius-8?si=CXkflyhkB26A7jmT",
+    Icon: Youtube,
+  },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/company/projenius/",
+    Icon: Linkedin,
+  },
+];
+
+const companyLinks = [
+  { label: "Home", to: "/" },
+  { label: "About Us", to: "/about" },
+  { label: "Courses", to: "/courses" },
+  { label: "Products & Kits", to: "/products" },
+  { label: "For Institutions", to: "/institutions" },
+  { label: "Pricing", to: "/pricing" },
+  { label: "News & Insights", to: "/news" },
+  { label: "FAQs", to: "/faqs" },
+  { label: "Help Center", to: "/help" },
+  { label: "Contact Us", to: "/contact" },
+];
 
 export default function Footer() {
   const year = new Date().getFullYear();
+  const [newsletterEmail, setNewsletterEmail] = useState("");
+  const [newsletterStatus, setNewsletterStatus] = useState("");
+
+  const handleNewsletterSubmit = (event) => {
+    event.preventDefault();
+    const subject = encodeURIComponent("Newsletter subscription request");
+    const body = encodeURIComponent(
+      `Please add ${newsletterEmail.trim()} to the ProJenius newsletter.`
+    );
+    const mailtoUrl = `mailto:${siteConfig.email}?subject=${subject}&body=${body}`;
+
+    window.open(mailtoUrl, "_blank", "noopener,noreferrer");
+    setNewsletterStatus(
+      "Your email app will open with a subscription request ready to send."
+    );
+  };
 
   return (
     <footer className="footer">
       <div className="footer-grid">
-        <div className="footer-about">
-          <Link to="/" className="footer-brand">
+        <div className="footer-about" role="group" aria-label="About ProJenius">
+          <Link to="/" className="footer-brand" aria-label="ProJenius home">
             <img
               src={logo}
-              alt={`${siteConfig.companyName} Logo`}
+              alt=""
               className="footer-logo"
+              width="56"
+              height="56"
             />
-            <div className="footer-brand-content">
-              <span>{siteConfig.companyName}</span>
-              <small>Discover · Learn · Build · Innovate</small>
-            </div>
+            <span className="footer-brand-name">{siteConfig.companyName}</span>
           </Link>
 
-          <p>
-            Practical, hands-on technology education in Robotics, IoT, Programming,
-            AI, and Electronics for students, colleges, institutions, and professionals.
+          <p className="footer-company-name">{siteConfig.fullCompanyName}</p>
+          <p className="footer-tagline">Innovate. Build. Deliver.</p>
+          <p className="footer-description">
+            Practical, hands-on technology education in Robotics, IoT,
+            Programming, AI, and Electronics for students, colleges,
+            institutions, and professionals.
           </p>
 
           <a
@@ -75,74 +124,125 @@ export default function Footer() {
           </a>
 
           <h4 className="social-title">Follow Us</h4>
-
-          <div className="socials">
-            <a href={socialLinks.instagram} target="_blank" rel="noreferrer" aria-label="Instagram">
-              <Instagram size={18} />
-            </a>
-            <a href={socialLinks.facebook} target="_blank" rel="noreferrer" aria-label="Facebook">
-              <Facebook size={18} />
-            </a>
-            <a href={socialLinks.youtube} target="_blank" rel="noreferrer" aria-label="YouTube">
-              <Youtube size={18} />
-            </a>
-            <a href={socialLinks.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn">
-              <Linkedin size={18} />
-            </a>
+          <div className="socials" aria-label="Social media links">
+            {socialLinks.map(({ label, href, Icon }) => (
+              <a
+                key={label}
+                href={href}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={label}
+              >
+                <Icon size={18} aria-hidden="true" />
+              </a>
+            ))}
           </div>
         </div>
 
-        <div className="footer-col">
-          <h4>Platform</h4>
-          <ul>
-            <li><Link to="/">Home</Link></li>
-            <li><Link to="/about">About Us</Link></li>
-            <li><Link to="/courses">Courses</Link></li>
-            <li><Link to="/products">Products &amp; Kits</Link></li>
-            <li><Link to="/pricing">Pricing</Link></li>
+        <nav className="footer-col" aria-label="Company">
+          <h4>Company</h4>
+          <ul className="footer-nav-list">
+            {companyLinks.map(({ label, to }) => (
+              <li key={to}>
+                <Link to={to}>{label}</Link>
+              </li>
+            ))}
           </ul>
-        </div>
+        </nav>
 
-        <div className="footer-col">
-          <h4>Resources</h4>
-          <ul>
-            <li><Link to="/faqs">FAQs</Link></li>
-            <li><Link to="/help">Help Center</Link></li>
-            <li><Link to="/contact">Contact Us</Link></li>
-            <li><Link to="/contact?type=workshop">Book a Workshop</Link></li>
-          </ul>
-        </div>
-
-        <div className="footer-col">
-          <h4>Contact</h4>
+        <div className="footer-col footer-contact" role="group" aria-labelledby="footer-contact-title">
+          <h4 id="footer-contact-title">Get in Touch</h4>
           <ul className="footer-contact-list">
             <li>
-              <Phone size={16} aria-hidden="true" />
-              <a href={`tel:${siteConfig.phone.replace(/\s+/g, "")}`}>
-                {siteConfig.phone}
-              </a>
+              <span className="footer-contact-icon" aria-hidden="true">
+                <Phone size={17} />
+              </span>
+              <div>
+                <small>Call us</small>
+                <a href={`tel:${siteConfig.phone.replace(/\s+/g, "")}`}>
+                  {siteConfig.phone}
+                </a>
+              </div>
             </li>
             <li>
-              <Mail size={16} aria-hidden="true" />
-              <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>
+              <span className="footer-contact-icon" aria-hidden="true">
+                <Mail size={17} />
+              </span>
+              <div>
+                <small>Email</small>
+                <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>
+              </div>
             </li>
             <li>
-              <MapPin size={16} aria-hidden="true" />
-              <a href={siteConfig.locationUrl} target="_blank" rel="noreferrer">
-                {siteConfig.location} <ExternalLink size={12} aria-hidden="true" />
-              </a>
+              <span className="footer-contact-icon" aria-hidden="true">
+                <MapPin size={17} />
+              </span>
+              <div>
+                <small>Visit us</small>
+                <a
+                  href={siteConfig.locationUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  {siteConfig.location}
+                  <ExternalLink size={12} aria-hidden="true" />
+                </a>
+              </div>
             </li>
           </ul>
-          <p className="footer-hours">{siteConfig.workingHours}</p>
+
+          <div className="footer-hours">
+            <span className="footer-contact-icon" aria-hidden="true">
+              <Clock3 size={17} />
+            </span>
+            <div>
+              <small>Working Hours</small>
+              <span>{siteConfig.workingHours}</span>
+            </div>
+          </div>
+        </div>
+
+        <div className="footer-col footer-newsletter" role="group" aria-labelledby="footer-newsletter-title">
+          <h4 id="footer-newsletter-title">Join Our Newsletter</h4>
+          <p className="footer-newsletter-copy">
+            Get occasional updates about new courses, workshops, and projects.
+          </p>
+          <form className="footer-newsletter-form" onSubmit={handleNewsletterSubmit}>
+            <label className="sr-only" htmlFor="footer-newsletter-email">
+              Email address
+            </label>
+            <input
+              id="footer-newsletter-email"
+              type="email"
+              name="email"
+              autoComplete="email"
+              placeholder="Your email address"
+              value={newsletterEmail}
+              onChange={(event) => {
+                setNewsletterEmail(event.target.value);
+                setNewsletterStatus("");
+              }}
+              required
+            />
+            <button type="submit">
+              <span>Subscribe</span>
+              <ArrowRight size={16} aria-hidden="true" />
+            </button>
+          </form>
+          <p className="footer-newsletter-status" role="status" aria-live="polite">
+            {newsletterStatus}
+          </p>
         </div>
       </div>
 
       <div className="footer-bottom">
-        <p>© {year} {siteConfig.companyName}. All rights reserved.</p>
-        <div className="footer-legal">
+        <p className="footer-copyright">
+          © {year} {siteConfig.fullCompanyName}. All rights reserved.
+        </p>
+        <nav className="footer-legal" aria-label="Legal">
           <Link to="/privacy">Privacy Policy</Link>
-          <Link to="/terms">Terms of Service</Link>
-        </div>
+          <Link to="/terms">Terms &amp; Conditions</Link>
+        </nav>
       </div>
     </footer>
   );

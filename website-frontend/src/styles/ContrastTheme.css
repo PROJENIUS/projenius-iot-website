@@ -19,13 +19,15 @@
 .courses-page .course-hero-primary,
 .courses-page .course-discover__button-primary,
 .course-detail-page .course-detail-cta-button,
-.about-page .about-hero .about-hero-primary,
-.app .cta-section .cta-primary,
-.app .cta-section a:first-of-type {
+.about-page .about-hero .about-hero-primary {
   border-color: #252525 !important;
   background: linear-gradient(135deg, #252525 0%, #252525 100%) !important;
   color: #F9F6EE !important;
   box-shadow: 0 8px 22px rgba(37, 37, 37, 0.26) !important;
+}
+
+.home-page .popular-card .popular-actions > a:first-child :is(span, svg) {
+  color: #F9F6EE !important;
 }
 
 .home-page .hero-actions .primary-btn:hover,
@@ -36,13 +38,15 @@
 .courses-page .course-hero-primary:hover,
 .courses-page .course-discover__button-primary:hover,
 .course-detail-page .course-detail-cta-button:hover,
-.about-page .about-hero .about-hero-primary:hover,
-.app .cta-section .cta-primary:hover,
-.app .cta-section a:first-of-type:hover {
+.about-page .about-hero .about-hero-primary:hover {
   border-color: #252525 !important;
   background: linear-gradient(135deg, #252525 0%, #252525 100%) !important;
   color: #F9F6EE !important;
   box-shadow: 0 12px 26px rgba(37, 37, 37, 0.28) !important;
+}
+
+.home-page .popular-card .popular-actions > a:first-child:hover :is(span, svg) {
+  color: #F9F6EE !important;
 }
 
 /* Secondary / paired button in dual-button groups: Vibrant Amber Yellow */
@@ -55,8 +59,6 @@
 .courses-page .course-hero-secondary,
 .courses-page .course-discover__button-secondary,
 .about-page .about-hero .about-hero-secondary,
-.app .cta-section .cta-secondary,
-.app .cta-section a:nth-of-type(2),
 .app .footer-whatsapp {
   border-color: #FBAD16 !important;
   background: linear-gradient(135deg, #FBAD16 0%, #FBAD16 100%) !important;
@@ -73,13 +75,33 @@
 .courses-page .course-hero-secondary:hover,
 .courses-page .course-discover__button-secondary:hover,
 .about-page .about-hero .about-hero-secondary:hover,
-.app .cta-section .cta-secondary:hover,
-.app .cta-section a:nth-of-type(2):hover,
 .app .footer-whatsapp:hover {
   border-color: #252525 !important;
   background: linear-gradient(135deg, #252525 0%, #252525 100%) !important;
   color: #F9F6EE !important;
   box-shadow: 0 12px 26px rgba(37, 37, 37, 0.30) !important;
+}
+
+.app .cta-section .cta-enroll-btn,
+.app .cta-section .cta-enroll-btn:hover {
+  border-color: #252525 !important;
+  background: #FBAD16 !important;
+  color: #252525 !important;
+}
+
+.app .cta-section .cta-enroll-btn :is(span, svg) {
+  color: #252525 !important;
+}
+
+.app .cta-section .cta-call-btn,
+.app .cta-section .cta-call-btn:hover {
+  border-color: #252525 !important;
+  background: #252525 !important;
+  color: #F9F6EE !important;
+}
+
+.app .cta-section .cta-call-btn :is(span, svg) {
+  color: #F9F6EE !important;
 }
 
 /* ==========================================================================

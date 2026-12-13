@@ -7,6 +7,7 @@
 
 export const siteConfig = {
   companyName: "ProJenius",
+  fullCompanyName: "ProJenius Innovation Technology Private Limited",
   tagline: "Practical Technology Education",
   phone: "+91 89254 50473",
   email: "teamprojenius@gmail.com",
