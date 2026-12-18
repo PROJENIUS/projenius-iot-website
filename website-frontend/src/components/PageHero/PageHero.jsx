@@ -80,6 +80,7 @@ export default function PageHero({
   children = null,
   className = "",
   variant = "",
+  scene = null,
   sceneLabel = "ProJenius IoT and Robotics learning robot with connected devices",
 }) {
   const { pathname } = useLocation();
@@ -137,13 +138,15 @@ export default function PageHero({
                 <span>{label}</span>
               </div>
             ))}
-            <img
-              src={heroImage}
-              alt={sceneLabel}
-              className="page-hero-robo-img"
-              loading="eager"
-              decoding="async"
-            />
+            {scene || (
+              <img
+                src={heroImage}
+                alt={sceneLabel}
+                className="page-hero-robo-img"
+                loading="eager"
+                decoding="async"
+              />
+            )}
           </div>
         </div>
       </div>

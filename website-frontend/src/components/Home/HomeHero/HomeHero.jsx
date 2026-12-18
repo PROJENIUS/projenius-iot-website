@@ -1,7 +1,6 @@
 import { ArrowRight, Cpu, ShieldCheck, Sparkles, Wrench } from "lucide-react";
 import { Link } from "react-router-dom";
 import PageHero from "../../PageHero/PageHero.jsx";
-import { HomeScene } from "../../PageHero/HeroScenes.jsx";
 
 const highlights = [
   {
@@ -33,8 +32,6 @@ export default function HomeHero() {
       eyebrow="Kids · STEM · Connected Technology"
       title={<>Explore. Build. <span>Connect. Innovate.</span></>}
       description="Give your child hands-on experience with IoT, electronics, coding, robotics, and emerging technologies through fun, practical projects."
-      scene={<HomeScene />}
-      sceneLabel="Illustration of an IoT gateway connecting a classroom, smart lab, garden, and library"
       actions={
         <>
           <Link to="/courses" className="pj-btn pj-btn-primary">

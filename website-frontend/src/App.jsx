@@ -65,7 +65,33 @@ function isInsideAnimatedElement(element) {
   return Boolean(element.parentElement?.closest("[data-animate]"));
 }
 
+const SECTION_ANIMATIONS = [
+  "section-rise",
+  "section-slide-left",
+  "section-zoom-in",
+  "section-slide-right",
+  "section-tilt-up",
+  "section-blur-up",
+  "section-glide-down",
+  "section-turn-in",
+];
+
 function prepareRevealElements() {
+  const pageSections = Array.from(
+    document.querySelectorAll("section, article, footer, [data-reveal-section]")
+  ).filter(
+    (el) => !el.parentElement?.closest("section, article, footer, [data-reveal-section]")
+  );
+
+  pageSections.forEach((section, index) => {
+    if (!section.hasAttribute("data-section-animate")) {
+      section.setAttribute(
+        "data-section-animate",
+        SECTION_ANIMATIONS[index % SECTION_ANIMATIONS.length]
+      );
+    }
+  });
+
   const sections = document.querySelectorAll(
     "main, section, article, footer, [data-reveal-section]"
   );
@@ -120,7 +146,7 @@ function prepareRevealElements() {
     });
   });
 
-  return document.querySelectorAll("[data-animate]");
+  return document.querySelectorAll("[data-animate], [data-section-animate]");
 }
 
 function ScrollToTop() {
@@ -151,6 +177,11 @@ function ScrollAnimations() {
     let observer;
     let mutationObserver;
 
+    const isInOrAboveViewport = (element) => {
+      const rect = element.getBoundingClientRect();
+      return rect.top < window.innerHeight + 40 && rect.bottom > -40;
+    };
+
     const observeCurrentElements = () => {
       const elements = prepareRevealElements();
 
@@ -161,7 +192,11 @@ function ScrollAnimations() {
 
       elements.forEach((element) => {
         if (!element.classList.contains("is-visible")) {
-          observer.observe(element);
+          if (isInOrAboveViewport(element)) {
+            element.classList.add("is-visible", "section-anim-active");
+          } else {
+            observer.observe(element);
+          }
         }
       });
     };
@@ -175,14 +210,14 @@ function ScrollAnimations() {
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
+            entry.target.classList.add("is-visible", "section-anim-active");
             observer.unobserve(entry.target);
           }
         });
       },
       {
-        threshold: 0.04,
-        rootMargin: "0px 0px -16px 0px",
+        threshold: 0,
+        rootMargin: "40px 0px 40px 0px",
       }
     );
 

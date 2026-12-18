@@ -40,14 +40,14 @@
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 13px;
-  width: min(1150px, 100%);
+  width: min(1350px, 100%);
   margin: 0 auto;
 }
 
 .course-outcome-card {
   --outcome-accent: #252525;
   position: relative;
-  min-height: 212px;
+  min-height: 250px;
   padding: 21px;
   border: 1px solid color-mix(in srgb, var(--outcome-accent) 20%, #F9F6EE);
   border-radius: 20px 20px 20px 7px;
@@ -105,6 +105,10 @@
 
   .course-outcomes-grid {
     grid-template-columns: 1fr;
+  }
+
+  .course-outcome-card {
+    min-height: 210px;
   }
 }
 

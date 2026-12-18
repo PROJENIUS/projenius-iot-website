@@ -1,40 +1,49 @@
-import { useState } from "react";
-import { ArrowRight, Cpu, Package, Wifi, Wrench } from "lucide-react";
+import { ArrowRight, Cpu, Wrench } from "lucide-react";
 import PageHero from "../../PageHero/PageHero.jsx";
-import { ProductsScene } from "../../PageHero/HeroScenes.jsx";
-import heroKit from "../../../assets/Products/hero-kit.jpg";
-import heroKitFallback from "../../../assets/Products/hero-kit.webp";
+import productSessionOne from "../../../assets/Products/Hero/products-session-1.png";
+import productSessionTwo from "../../../assets/Products/Hero/products-session-2.png";
+import productSessionThree from "../../../assets/Products/Hero/products-session-3.png";
+import "./ProductsHero.css";
 
-function HeroKitImage() {
-  const [imageSource, setImageSource] = useState(heroKit);
-  const [imageFailed, setImageFailed] = useState(false);
-
-  function handleImageError() {
-    if (imageSource !== heroKitFallback) {
-      setImageSource(heroKitFallback);
-      return;
-    }
-
-    setImageFailed(true);
-  }
-
-  if (imageFailed) {
-    return (
-      <span className="product-scene-photo-fallback">
-        <Package size={46} aria-hidden="true" />
-      </span>
-    );
-  }
-
+function ProductsPhotoScene() {
   return (
-    <img
-      className="product-scene-photo"
-      src={imageSource}
-      alt="ProJenius IoT learning kit with robotics components and electronics"
-      loading="eager"
-      decoding="async"
-      onError={handleImageError}
-    />
+    <div className="products-photo-scene" aria-hidden="true">
+      <div className="products-photo-stage">
+        <svg className="products-circuit-links" viewBox="0 0 560 400" fill="none" preserveAspectRatio="none">
+          <path d="M205 112 C270 112 260 205 350 205" />
+          <path d="M205 288 C270 288 270 205 350 205" />
+          <circle cx="205" cy="112" r="5" />
+          <circle cx="205" cy="288" r="5" />
+          <circle cx="350" cy="205" r="7" />
+        </svg>
+
+        <figure className="products-photo-panel products-photo-panel-main">
+          <img src={productSessionOne} alt="" loading="eager" />
+          <figcaption>
+            <span>01</span>
+            Build station
+          </figcaption>
+        </figure>
+        <figure className="products-photo-panel products-photo-panel-sensor">
+          <img src={productSessionTwo} alt="" loading="eager" />
+          <figcaption>
+            <span>02</span>
+            PCB lab
+          </figcaption>
+        </figure>
+        <figure className="products-photo-panel products-photo-panel-device">
+          <img src={productSessionThree} alt="" loading="eager" />
+          <figcaption>
+            <span>03</span>
+            Device build
+          </figcaption>
+        </figure>
+        <div className="products-iot-node">
+          <span />
+          <strong>IoT</strong>
+        </div>
+      </div>
+    </div>
   );
 }
 
@@ -50,8 +59,8 @@ export default function ProductsHero() {
       eyebrow="IoT · Robotics · Embedded Systems"
       title={<>Turn ideas into <span>real-world technology.</span></>}
       description="Explore hands-on IoT kits and practical tools for learning, prototyping, and building connected projects."
-      scene={<ProductsScene><HeroKitImage /></ProductsScene>}
-      sceneLabel="IoT learning kit presented with separated sensor, signal, and controller components"
+      scene={<ProductsPhotoScene />}
+      sceneLabel="ProJenius product development and electronics workshop"
       actions={
         <>
           <a className="pj-btn pj-btn-primary" href="#product-catalog">

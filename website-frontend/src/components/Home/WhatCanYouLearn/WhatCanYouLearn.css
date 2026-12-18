@@ -39,8 +39,8 @@
 .what-learn-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 15px;
-  width: min(1120px, 100%);
+  gap: 18px;
+  width: min(1280px, 100%);
   margin: 0 auto;
 }
 
@@ -48,7 +48,7 @@
   --learn-accent: #252525;
   position: relative;
   display: grid;
-  min-height: 164px;
+  min-height: 200px;
   align-content: end;
   gap: 4px;
   padding: 21px;

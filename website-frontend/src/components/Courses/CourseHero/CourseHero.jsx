@@ -2,7 +2,37 @@ import { useEffect } from "react";
 import { ArrowRight, BookOpen, Cpu, GraduationCap, Play, Wrench } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 import PageHero from "../../PageHero/PageHero.jsx";
-import { CoursesScene } from "../../PageHero/HeroScenes.jsx";
+import courseSessionOne from "../../../assets/Courses/Hero/course-session-1.png";
+import courseSessionTwo from "../../../assets/Courses/Hero/course-session-2.png";
+import courseSessionThree from "../../../assets/Courses/Hero/course-session-3.png";
+import courseSessionFour from "../../../assets/Courses/Hero/course-session-4.png";
+import "./CourseHero.css";
+
+function CoursePhotoScene() {
+  return (
+    <div className="course-photo-scene" aria-hidden="true">
+      <div className="course-photo-grid">
+        <figure className="course-photo-card course-photo-card-main">
+          <img src={courseSessionFour} alt="" loading="eager" />
+          <figcaption>
+            <span>Live classroom</span>
+            <strong>Learning together</strong>
+          </figcaption>
+        </figure>
+        <figure className="course-photo-card course-photo-card-one">
+          <img src={courseSessionOne} alt="" loading="eager" />
+        </figure>
+        <figure className="course-photo-card course-photo-card-two">
+          <img src={courseSessionTwo} alt="" loading="eager" />
+        </figure>
+        <figure className="course-photo-card course-photo-card-three">
+          <img src={courseSessionThree} alt="" loading="eager" />
+        </figure>
+        <div className="course-photo-index">01—04</div>
+      </div>
+    </div>
+  );
+}
 
 const learningFeatures = [
   { label: "Learn by doing", description: "Practical activities", icon: BookOpen },
@@ -53,8 +83,8 @@ export default function CourseHero() {
       eyebrow="Explore · Learn · Build"
       title={<>Build skills. <span>Create projects.</span> Shape the future.</>}
       description="Learn IoT, electronics, robotics, coding, and AI through practical, project-based courses designed for curious young learners."
-      scene={<CoursesScene />}
-      sceneLabel="Illustration of a connected microcontroller, breadboard, sensor, and guided circuit project"
+      scene={<CoursePhotoScene />}
+      sceneLabel="Students learning electronics and connected technology in ProJenius courses"
       actions={
         <>
           <Link

@@ -403,6 +403,140 @@ html.has-scroll-animations [data-animate].is-visible {
   transform: translate3d(0, 0, 0) scale(1);
 }
 
+/* =========================================
+   DISTINCT SECTION-LEVEL SCROLL ANIMATIONS
+   Sections remain visible by default (never stuck at opacity: 0)
+   and play a smooth entrance animation when scrolled into view.
+========================================= */
+
+@keyframes pj-sec-rise {
+  from {
+    opacity: 0.15;
+    transform: translate3d(0, 32px, 0) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes pj-sec-slide-left {
+  from {
+    opacity: 0.15;
+    transform: translate3d(-32px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes pj-sec-slide-right {
+  from {
+    opacity: 0.15;
+    transform: translate3d(32px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes pj-sec-zoom-in {
+  from {
+    opacity: 0.15;
+    transform: scale(0.95) translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+@keyframes pj-sec-tilt-up {
+  from {
+    opacity: 0.15;
+    transform: perspective(1000px) rotateX(3.5deg) translate3d(0, 26px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: perspective(1000px) rotateX(0deg) translate3d(0, 0, 0);
+  }
+}
+
+@keyframes pj-sec-glide-down {
+  from {
+    opacity: 0.15;
+    transform: translate3d(0, -22px, 0) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes pj-sec-blur-up {
+  from {
+    opacity: 0.15;
+    filter: blur(4px);
+    transform: translate3d(0, 22px, 0);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes pj-sec-turn-in {
+  from {
+    opacity: 0.15;
+    transform: perspective(1000px) rotateY(-2.5deg) translate3d(18px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: perspective(1000px) rotateY(0deg) translate3d(0, 0, 0);
+  }
+}
+
+html.has-scroll-animations [data-section-animate].section-anim-active {
+  animation-duration: 720ms;
+  animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  animation-fill-mode: both;
+}
+
+html.has-scroll-animations [data-section-animate="section-rise"].section-anim-active {
+  animation-name: pj-sec-rise;
+}
+
+html.has-scroll-animations [data-section-animate="section-slide-left"].section-anim-active {
+  animation-name: pj-sec-slide-left;
+}
+
+html.has-scroll-animations [data-section-animate="section-slide-right"].section-anim-active {
+  animation-name: pj-sec-slide-right;
+}
+
+html.has-scroll-animations [data-section-animate="section-zoom-in"].section-anim-active {
+  animation-name: pj-sec-zoom-in;
+}
+
+html.has-scroll-animations [data-section-animate="section-tilt-up"].section-anim-active {
+  animation-name: pj-sec-tilt-up;
+}
+
+html.has-scroll-animations [data-section-animate="section-glide-down"].section-anim-active {
+  animation-name: pj-sec-glide-down;
+}
+
+html.has-scroll-animations [data-section-animate="section-blur-up"].section-anim-active {
+  animation-name: pj-sec-blur-up;
+}
+
+html.has-scroll-animations [data-section-animate="section-turn-in"].section-anim-active {
+  animation-name: pj-sec-turn-in;
+}
+
 html.has-scroll-animations [data-delay="1"] { transition-delay: 40ms; }
 html.has-scroll-animations [data-delay="2"] { transition-delay: 80ms; }
 html.has-scroll-animations [data-delay="3"] { transition-delay: 120ms; }
@@ -511,8 +645,10 @@ html.has-scroll-animations .reveal-stagger > *:nth-child(8) { --stagger-index: 7
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
-  html.has-scroll-animations [data-animate] {
+  html.has-scroll-animations [data-animate],
+  html.has-scroll-animations [data-section-animate] {
     opacity: 1;
+    filter: none;
     transform: none;
     transition: none;
     will-change: auto;

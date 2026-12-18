@@ -1,5 +1,5 @@
 .audience-pathways {
-  width: min(1240px, calc(100% - 48px));
+  width: min(1400px, calc(100% - 48px));
   margin: 0 auto;
   padding: clamp(54px, 7vw, 88px) 0;
 }
@@ -51,7 +51,7 @@
   --pathway-accent: #252525;
   position: relative;
   display: flex;
-  min-height: 260px;
+  min-height: 300px;
   flex-direction: column;
   padding: 23px;
   overflow: hidden;
